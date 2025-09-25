@@ -57,7 +57,7 @@
 * Discussed first sprint tasks
 
 **Action Items:**
-* Will do epic #2 for sprint 1
+* Will do epic #2(../../issues/2) for sprint 1
 
 ## Meeting 3 (Stakeholder)
 
