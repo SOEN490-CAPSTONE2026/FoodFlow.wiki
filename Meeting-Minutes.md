@@ -87,3 +87,33 @@
 
 **Action Items:**
 * Will send future epics to Yovann for approval 
+
+## Meeting 4
+
+**Date:** September 22nd, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Hawa-Afnane Said – 40263400 
+* Haifaa Janoudi – 40263748 
+* Anthony Anania – 40211167 
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+* Jonathan Della Penta - 40128210 
+* Patrick Fuoco - 40228908 
+* Alexandro Coccimiglio – 40246616 
+* Mahad Khattak – 40251021 
+
+**Absent:** 
+* Zineb Alaoui – 40215844 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over everyone's tasks for the sprint
+* Discussed tasks for iteration 2
+* Presented github issues and storyboard to the team for consistency
+
+**Action Items:**
+* Planned these tasks for iteration 2 [#36](../issues/36) [#37](../issues/37) [#38](../issues/38) [#39](../issues/39) [#40](../issues/40)
