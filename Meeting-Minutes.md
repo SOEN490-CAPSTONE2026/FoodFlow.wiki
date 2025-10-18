@@ -172,7 +172,7 @@
 
 **Notes:**
 * Went over progress updates for sprint tasks
-* Discussed potential epics for iteration 3
+* Planned epics for iteration 3
 
 **Action Items:**
 * Working on the following epics for iteration 3 [#9](../issues/9) [#89](../issues/89)
