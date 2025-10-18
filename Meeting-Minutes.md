@@ -146,3 +146,33 @@
 
 **Action Items:**
 * Considering the following epics for iteration 2 [#8](../issues/8) [#11](../issues/11)
+
+## Meeting 6
+
+**Date:** October 11th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Hawa-Afnane Said – 40263400 
+* Patrick Fuoco - 40228908 
+* Alexandro Coccimiglio – 40246616
+* Haifaa Janoudi – 40263748 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Zineb Alaoui – 40215844
+
+**Absent:** 
+* Radeef Chowdhury – 40222514 
+* Jonathan Della Penta - 40128210
+* Anthony Anania – 40211167 
+
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks
+* Discussed potential epics for iteration 3
+
+**Action Items:**
+* Working on the following epics for iteration 3 [#9](../issues/9) [#89](../issues/89)
