@@ -173,6 +173,37 @@
 **Notes:**
 * Went over progress updates for sprint tasks
 * Planned epics for iteration 3
+* Stakeholder yovann missed the stakeholder meeting scheduled today
+
+**Action Items:**
+* Working on the following epics for iteration 3 [#9](../issues/9) [#89](../issues/89)
+
+## Meeting 7
+
+**Date:** October 18th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Hawa-Afnane Said – 40263400 
+* Alexandro Coccimiglio – 40246616
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Radeef Chowdhury – 40222514 
+* Jonathan Della Penta - 40128210
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks
+* Also went over the release presentation and how to prepare for it
 
 **Action Items:**
 * Working on the following epics for iteration 3 [#9](../issues/9) [#89](../issues/89)
