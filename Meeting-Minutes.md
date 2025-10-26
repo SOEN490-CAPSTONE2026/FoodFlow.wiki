@@ -207,3 +207,29 @@
 
 **Action Items:**
 * Working on the following epics for iteration 3 [#9](../issues/9) [#89](../issues/89)
+
+## Meeting 8 (Stakeholder)
+
+**Date:** October 26nd, 2025  
+
+**Attendees:**
+* Zineb Alaoui – 40215844 
+* Yovann Pigenet – Stakeholder 
+
+
+**Absent:** 
+
+**Note taker:**
+* Zineb Alaoui – 40215844 
+
+**Notes:**
+* Met with the stakeholder, Yovann, to review and validate the acceptance criteria of the closed user stories and approve all the user stories for epics 8,11,16.
+* Discussed the stakeholder’s unfamiliarity with GitHub and the decision to use a validation document instead for tracking feedback.
+* Stakeholder validated all existing user stories and provided improvement suggestions for future iterations:
+* Stakeholder expressed overall satisfaction with the project direction and clarity of user stories.
+
+**Action Items:**
+* User Registration: Make the business license mandatory for donors and add verification fields for receivers to confirm they are redistribution associations.
+* Landing Page: Improve hero section design and adjust section heights for better visual impact.
+* Create Surplus Post: Consider AI-driven features later (ex : food safety checks, expiry prediction).
+* View My Posted Surplus Food: Add a donor impact dashboard (people fed, CO₂ saved, badges, etc.) in the future.
