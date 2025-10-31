@@ -233,3 +233,33 @@
 * Landing Page: Improve hero section design and adjust section heights for better visual impact.
 * Create Surplus Post: Consider AI-driven features later (ex : food safety checks, expiry prediction).
 * View My Posted Surplus Food: Add a donor impact dashboard (people fed, CO₂ saved, badges, etc.) in the future.
+
+## Meeting 9
+
+**Date:** October 25th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Hawa-Afnane Said – 40263400 
+* Alexandro Coccimiglio – 40246616
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Patrick Fuoco - 40228908 
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Jonathan Della Penta - 40128210
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks
+* Planned out epic 11 for iteration 4 release and documentation tasks
+
+**Action Items:**
+* Working on the following epic for iteration 4 [#12](../issues/12)
+* Also working on [#109](../issues/109), [#110](../issues/110), UAT, and documentation tasks
