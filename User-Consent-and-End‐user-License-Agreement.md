@@ -1,5 +1,4 @@
-# User Consent, License Agreement, Legal and Ethical Issues
-
+# User Consent and End‐user License Agreement
 ---
 
 ## 1. User Consent and End-User License Agreement (EULA)
