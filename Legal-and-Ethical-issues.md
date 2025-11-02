@@ -75,8 +75,8 @@ This EULA is governed by the laws of **Québec, Canada**.
 ---
 
 ### 1.5 Linked Documents
-- [Signed IP Opt-Out (Annex A – VPRGS-9)](../admin/VPRGS-9-Annex-A-5.pdf)  
-- [License (MIT License)](../LICENSE)  
+- [Signed IP Opt-Out (Annex A – VPRGS-9)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/VPRGS-9-Annex-A-4_signed.pdf)  
+- [License (MIT License)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/LICENSE)  
 
 ---
 
@@ -88,7 +88,7 @@ This project is licensed under the **MIT License**, a permissive open-source lic
 - Integrate it into personal or commercial projects, provided proper attribution is maintained.
 
 ### 2.2 Full License Notice
-This project is licensed under the **MIT License** — see the [LICENSE](../LICENSE) file for details.  
+This project is licensed under the **MIT License** — see the [LICENSE](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/LICENSE) file for details.  
 
 **Copyright © 2025 FoodFlow Team**
 
