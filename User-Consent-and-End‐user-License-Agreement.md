@@ -1,6 +1,3 @@
-# User Consent and End‐user License Agreement
----
-
 ## 1. User Consent and End-User License Agreement (EULA)
 
 ### 1.1 Overview
