@@ -1,12 +1,12 @@
 # Testing Plan and Continuous Integration
-## CI/CD Pipeline Structure
+## Testing Strategy
+## Continuous Integration
 Our project uses **GitHub Actions** to automate building, testing, and monitoring setup. 
 
 The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically when code is pushed or a pull request is opened.
 
 ***
 
-## Detailed Job Breakdown
 ### 1. Setup Job
 **Purpose:** Initialize the environment and install dependencies.   
 **Runs on:** `ubuntu-latest`
@@ -45,10 +45,10 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 2. **Set up Docker Compose** – Verifies Docker and Docker Compose versions.
 
-3. **Start Prometheus and Grafana**
-    * Creates a Docker network (`foodflow-ci`).   
-    * Runs a Prometheus container using `monitoring/prometheus.yml`.   
-    * Runs a Grafana container with admin credentials and disabled sign-up.   
+3. **Start Prometheus and Grafana:**    
+   * Creates a Docker network (`foodflow-ci`).   
+   * Runs a Prometheus container using `monitoring/prometheus.yml`.   
+   * Runs a Grafana container with admin credentials and disabled sign-up.   
 
 4. **Wait for Prometheus health check** – Polls `http://localhost:9090/-/ready` up to 10 times until ready.
 
@@ -58,8 +58,10 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 ***
 
-## Key Features
+### Key Features
 * **Multi-job pipeline:** Separates setup, testing, and monitoring steps for clarity and modularity.
 * **npm caching:** Speeds up builds by reusing cached dependencies.
 * **Docker-based monitoring validation:** Ensures Prometheus and Grafana configurations are functional
 * **Health checks:** Loops confirm that containers are healthy before continuing.
+
+## Containerization
