@@ -1,7 +1,3 @@
-# Deployment Plan and Infrastructure
-
----
-
 ## 1. Overview
 
 This section outlines how **FoodFlow** is deployed, how its services are organized, and the team’s plan for releasing and testing new versions.  
