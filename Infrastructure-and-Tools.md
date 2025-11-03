@@ -1,5 +1,7 @@
 The following table summarizes the main frameworks, libraries, SDKs, and tools used in **FoodFlow**.
 
+### Table of Technologies and Tools
+
 | Category | Tool / Library | Purpose |
 |-----------|----------------|----------|
 | **Frontend** | React (^19.1.1) | Core JavaScript library used for building the web client (components, state management, rendering). |
