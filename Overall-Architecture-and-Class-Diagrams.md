@@ -8,7 +8,8 @@ Below is a layered architecture diagram of the overall functionality:
 ## Frontend
 This diagram below illustrates the layered architecture of our frontend. It ensures a clean separation of concerns between UI, state management, and backend communication.
 All backend calls go through api.js in order to maintain consistency, and we are also making it easier to debug, and more scalable.
-<img width="3284" height="1276" alt="Untitled diagram-2025-11-04-042535" src="https://github.com/user-attachments/assets/78bdd2e4-b902-4b30-bd06-3269b872b2de" />
+
+<img width="1127" height="448" alt="Screenshot 2025-11-03 at 23 35 13" src="https://github.com/user-attachments/assets/012fad6c-ef1a-4b37-8951-4d6bade13960" />
 
 ## Backend
 
