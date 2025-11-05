@@ -1,4 +1,3 @@
-The following table summarizes the main frameworks, libraries, SDKs, and tools used in **FoodFlow**.
 
 ### Table of Technologies and Tools
 
