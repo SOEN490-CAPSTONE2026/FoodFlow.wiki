@@ -76,7 +76,9 @@ This command stops all running containers while preserving data stored in Docker
 
 ## 3. Infrastructure Diagram
 
-_A visual diagram of the FoodFlow architecture will be added here to illustrate how the frontend, backend, database, and monitoring components interact._
+_A visual diagram of the FoodFlow architecture is added here to illustrate how the frontend, backend, database, and monitoring components interact._
+
+<img width="1105" height="635" alt="Screenshot 2025-11-05 at 12 21 46" src="https://github.com/user-attachments/assets/116753b2-508c-47c4-bd7c-606d92f8755c" />
 
 ---
 
