@@ -103,7 +103,7 @@ The first semester focuses on stakeholder validation and small-scale usability t
 **Tools Used for Testing and Tracking:**
 - **GitHub Issues** – Track bugs, categorize by severity, and assign fixes.  
 - **Google Forms / Surveys** – Collect structured user feedback.  
-- **Notion Boards** – Organize priorities and testing outcomes.  
+- **ClickUp Boards** – Organize priorities and testing outcomes.  
 - **Grafana & Prometheus** – Monitor backend performance during Beta testing.  
 - **Google Docs** – Consolidate qualitative feedback and progress logs.
 
