@@ -1,4 +1,4 @@
-The biggest risk in our project would be having low delivery quality, whether that be coordination failures between donor and receiver, spoiled food being delivered, or race conditions. Precautions have been taken in implementation to counteract these situations as much as possible to eliminate the risk of low quality deliveries, ensuring that the donation process is smooth for both sides. 
+The biggest risk in our project would be having low delivery quality, whether that be coordination failures between donor and receiver or race conditions. Precautions have been taken in implementation to counteract these situations as much as possible to eliminate the risk of low quality deliveries, ensuring that the donation process is smooth for both sides. 
 
 For scheduling surplus posts, the SurplusPostSchedulerService contains important features that let us track the post status. A 6-digit OTP code is generated for every post so that only authorized pickups occur:
 
