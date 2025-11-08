@@ -1,3 +1,8 @@
+	•	Backup/rollback strategy
+	•	Automated testing integration in pipeline
+	•	Blue-green deployment or multi-env deployment strategy
+
+
 ## 1. Overview
 
 This section outlines how **FoodFlow** is deployed, how its services are organized, and the team’s plan for releasing and testing new versions.  
