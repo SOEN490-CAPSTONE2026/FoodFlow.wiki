@@ -8,7 +8,9 @@ While working on FoodFlow, team members found several areas that needed addition
 
 ## Technical and Domain Knowledge Gaps
 
-The team initially lacked experience with tools such as Grafana, Prometheus, Flyway, and the H2 database, which were essential for setting up monitoring systems and managing database migrations. There was also limited understanding of UAT tools and how to integrate them into development and deployment pipelines. In terms of design and front-end work, the team identified a need to improve responsive interface design and gain familiarity with Figma for prototyping and collaboration. On the backend and testing side, gaps were identified in unit testing practices, particularly around the use of stubbing, mocking, and test automation. Additionally, several members sought to strengthen their understanding of Spring Boot best practices and merge conflict resolution in version control workflows.
+The team initially lacked experience with tools such as Grafana and Prometheus, which were essential for setting up monitoring systems and tracking business metrics. They also needed to develop familiarity with Flyway and the H2 database for managing and automating database migrations. In addition, there was limited understanding of User Acceptance Testing (UAT) tools and how to integrate them into development and deployment pipelines.
+
+On the design and front-end side, the team identified a need to improve responsive interface design and build proficiency with Figma for prototyping and collaboration. On the backend and testing side, gaps were identified in unit testing practices, particularly in the use of stubbing, mocking, and test automation. Finally, several members aimed to strengthen their knowledge of Spring Boot best practices and merge conflict resolution within version control workflows.
 
 ## Independent Learning and Skill Development
 
@@ -21,7 +23,3 @@ In the area of interface design and responsiveness, the team made significant us
 For testing and backend development, the Mockito Reference Guide and Spring Boot official documentation were key resources in improving understanding of unit testing, mocking, and proper Spring Boot implementation. Cline was also leveraged to explore these resources in more depth.
 
 Finally, to strengthen collaboration and version control practices, the team used GitHub documentation and Copilot to learn effective strategies for managing merge conflicts and maintaining code consistency across branches.
-
-## Application of New Knowledge
-
-The knowledge acquired through these independent learning efforts was directly applied within the project. The team successfully configured system monitoring using Grafana and Prometheus, automated database migrations with Flyway and H2, implemented and analyzed UAT sessions using Hotjar and Maze, improved the responsiveness of the front-end interface, and applied better testing and version control practices. Collectively, these efforts enhanced the overall quality, maintainability, and user experience of the final product.
