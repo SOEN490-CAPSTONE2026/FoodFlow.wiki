@@ -1,4 +1,6 @@
 Welcome to the FoodFlow wiki!
+
+
 	•	One-paragraph summary of FoodFlow (problem → solution → impact)
 	•	Team members and roles
 	•	Stakeholder list and main users (Donors, Receivers, Admin)
