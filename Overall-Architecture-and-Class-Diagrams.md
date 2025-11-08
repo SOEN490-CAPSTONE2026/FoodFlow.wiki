@@ -1,8 +1,3 @@
-	•	Layered architecture diagram (UI → logic → facade → backend)
-	•	Class diagram or entity model
-	•	Explanation of key design decisions
-	•	Sequence diagram or flow diagram
-
 # Overall Architecture and Class Diagrams
 
 ## Overall
