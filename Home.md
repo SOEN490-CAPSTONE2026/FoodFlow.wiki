@@ -3,6 +3,9 @@
 
 Every year, **40% of all food produced globally goes to waste**, amounting to **2.5 billion tonnes** or roughly **80,000 kilograms every second** (WWF, 2021). Meanwhile, **733 million people** face hunger every day (FAO, 2024). **FoodFlow** bridges this gap by connecting donors and receivers in real time. Through a simple and reliable web platform, donors can quickly list surplus food, and nearby organizations can claim it efficiently. By digitizing coordination, automating reporting, and reducing waste, **FoodFlow helps communities fight hunger and build a more sustainable food system**, advancing **SDG 2 (Zero Hunger)** and **SDG 12 (Responsible Consumption & Production)**.
 
+<img width="614" height="410" alt="Screenshot 2025-11-08 at 15 36 31" src="https://github.com/user-attachments/assets/b9c0df82-c0e7-41e4-940d-6aed48a7069d" />
+
+
 ---
 
 ## Team Members & Roles
