@@ -248,17 +248,3 @@
 - **Prometheus/Grafana**: Production monitoring
 - **Flyway**: Database migration management
 
-
----
-
-## Summary
-
-FoodFlow's technology stack was carefully selected to balance:
-
-- **Team expertise** and learning opportunities
-- **Rapid development** with stable, mature tools
-- **Production readiness** with monitoring and testing
-- **Scalability** for future growth
-- **Open source** to minimize costs
-
-The layered architecture ensures separation of concerns, making the codebase maintainable and testable. The CI/CD pipeline provides confidence in deployments, while monitoring tools give visibility into production health.
