@@ -41,3 +41,5 @@ FoodFlow addresses performance through several key optimizations:
   - Short transaction duration to prevent locks
 
 ---
+
+(Cline helped with markdown generation)
