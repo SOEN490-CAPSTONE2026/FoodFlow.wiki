@@ -1,63 +1,264 @@
-	•	Tools list: React, Firebase, Node/Flask, Tailwind, etc.
-	•	Why chosen (team expertise, reliability)
-	•	Architecture layers (UI → logic → API façade)
-	•	Alternatives considered
-	•	Tool contribution log
-	•	Diagram of tool interactions or CI/CD automation example
 
-### Table of Technologies and Tools
+##  Tools & Technologies Overview
 
-| Category | Tool / Library | Purpose |
-|-----------|----------------|----------|
-| **Frontend** | React (^19.1.1) | Core JavaScript library used for building the web client (components, state management, rendering). |
-|  | React Router DOM (^6.30.1) | Enables navigation and routing between different pages. |
-|  | Axios (^1.12.2) | Handles HTTP requests to communicate with the backend. |
-|  | React Select (^5.10.2) | Dropdown and multi-select components for forms. |
-|  | React Datepicker (^8.7.0) | Date input component for scheduling and form entries. |
-|  | Lucide React (^0.545.0) | Icon library used across the dashboard and navigation bar. |
-|  | React Icons (^5.5.0) | Additional icon set (Font Awesome) for general UI elements. |
-|  | React Confetti (^6.4.0) | Simple confetti animation used in success screens. |
-|  | @react-google-maps/api (^2.20.7) | React wrapper for Google Maps JavaScript API. |
-|  | use-places-autocomplete (^4.0.1) | Adds address and place autocomplete using Google Places API. |
-|  | STOMP.js (^7.2.1) | WebSocket client for real-time notifications using STOMP protocol. |
-|  | SockJS Client (^1.6.1) | WebSocket fallback transport used with STOMP. |
-|  | Jest (^27.5.1) | JavaScript test runner used for unit testing. |
-|  | React Testing Library (^16.3.0) | Testing utilities for React components. |
-| **Backend** | Spring Boot (3.5.6) | Main backend framework providing REST APIs, scheduling, and security. |
-|  | Spring Data JPA | ORM (Hibernate) for database access and management. |
-|  | Spring Security + JWT (io.jsonwebtoken 0.11.5) | Authentication and authorization using JSON Web Tokens. |
-|  | Spring WebSocket + STOMP | Provides backend support for real-time messaging. |
-|  | Spring Validation | Validates user input and API request payloads. |
-|  | Flyway (core + PostgreSQL) | Manages and applies database migrations. |
-|  | Micrometer Core + Prometheus Registry | Collects and exposes backend metrics. |
-|  | Logback + Logstash Encoder (v7.4) | Logging framework for structured and formatted logs. |
-|  | Lombok (1.18.42) | Reduces Java boilerplate with annotations like `@Data`, `@Getter`, etc. |
-|  | Maven | Dependency management and build automation for the backend. |
-| **Database** | PostgreSQL (image: postgres:15) | Primary relational database used for persistent storage. |
-|  | H2 Database | In-memory database used for unit and integration tests. |
-| **DevOps & Deployment** | Docker / Docker Compose (v3.8) | Containerization and orchestration for backend, frontend, and database. |
-|  | Nginx (alpine) | Serves the production build of the React frontend. |
-|  | GitHub Actions | Continuous Integration (CI) pipeline for testing and deployment. |
-| **Monitoring** | Prometheus (prom/prometheus) | Monitors backend metrics via Spring Boot Actuator endpoints. |
-|  | Grafana (grafana/grafana) | Displays visual dashboards for Prometheus metrics. |
-| **External APIs** | Google Maps JavaScript API | Provides map rendering and geocoding. |
-|  | Google Places API | Adds address autocomplete for donor and receiver forms. |
-| **Project Tools** | Git & GitHub | Version control, collaboration, and issue tracking platform. |
+### Frontend Stack
+
+| Technology           | Version | Purpose                                                   |
+| -------------------- | ------- | --------------------------------------------------------- |
+| **React**            | 19.1.1  | UI framework for building component-based user interfaces |
+| **React Router**     | 6.30.1  | Client-side routing and navigation                        |
+| **Axios**            | 1.12.2  | HTTP client for API communication                         |
+| **React Icons**      | 5.5.0   | Icon library for UI elements                              |
+| **Lucide React**     | 0.545.0 | Modern icon system                                        |
+| **React DatePicker** | 8.7.0   | Date selection component                                  |
+| **React Select**     | 5.10.2  | Enhanced select inputs                                    |
+| **React Confetti**   | 6.4.0   | Celebration animations                                    |
+| **Google Maps API**  | 2.20.7  | Location services and map visualization                   |
+| **SockJS Client**    | 1.6.1   | WebSocket fallback for real-time communication            |
+| **STOMP.js**         | 7.2.1   | WebSocket messaging protocol                              |
+
+### Backend Stack
+
+| Technology            | Version | Purpose                               |
+| --------------------- | ------- | ------------------------------------- |
+| **Spring Boot**       | 3.5.6   | Java application framework            |
+| **Spring Data JPA**   | -       | Database ORM and data access          |
+| **Spring Security**   | -       | Authentication and authorization      |
+| **Spring WebSocket**  | -       | Real-time bidirectional communication |
+| **PostgreSQL**        | 15      | Relational database                   |
+| **JWT (jjwt)**        | 0.11.5  | Token-based authentication            |
+| **Flyway**            | -       | Database migration management         |
+| **Lombok**            | 1.18.42 | Boilerplate code reduction            |
+| **Spring Validation** | -       | Input validation                      |
+
+### DevOps & Infrastructure
+
+| Technology         | Version | Purpose                                   |
+| ------------------ | ------- | ----------------------------------------- |
+| **Docker**         | Latest  | Containerization                          |
+| **Docker Compose** | 3.8     | Multi-container orchestration             |
+| **Maven**          | 3.8+    | Java dependency management and build tool |
+| **npm**            | -       | Frontend package management               |
+| **Nginx**          | Latest  | Frontend web server                       |
+
+### Monitoring & Observability
+
+| Technology           | Version | Purpose                                  |
+| -------------------- | ------- | ---------------------------------------- |
+| **Prometheus**       | Latest  | Metrics collection and storage           |
+| **Grafana**          | Latest  | Metrics visualization and dashboards     |
+| **Spring Actuator**  | -       | Application health and metrics endpoints |
+| **Micrometer**       | -       | Application metrics instrumentation      |
+| **Logback**          | -       | Structured logging                       |
+| **Logstash Encoder** | 7.4     | JSON-formatted log output                |
+
+### Testing & Quality
+
+| Technology                | Version     | Purpose                                |
+| ------------------------- | ----------- | -------------------------------------- |
+| **JUnit**                 | 5 (Jupiter) | Backend unit testing                   |
+| **Mockito**               | -           | Mocking framework for tests            |
+| **Testcontainers**        | -           | Integration testing with real database |
+| **H2 Database**           | -           | In-memory testing database             |
+| **Jest**                  | 27.5.1      | Frontend unit testing                  |
+| **React Testing Library** | 16.3.0      | Component testing                      |
+| **JaCoCo**                | 0.8.8       | Backend code coverage                  |
+| **GitHub Actions**        | -           | CI/CD automation                       |
 
 ---
 
-### Summary
+## Technology Selection Rationale
 
-* FoodFlow is built with a **React** frontend and a **Spring Boot** backend, supported by a **PostgreSQL** database for secure and reliable data storage.  
+### Why React?
 
-* The application runs inside a **Docker Compose** environment, simplifying deployment and allowing all services to run together seamlessly.  
+- **Team Expertise**: Core team members have extensive React experience from previous projects
+- **Component Reusability**: Modular architecture allows for reusable UI components (NavigationBar, Footer, Dashboard components)
+- **Ecosystem Maturity**: Vast library of third-party packages and community support
+- **Modern Development**: Hooks and functional components align with current best practices
 
-* System performance is tracked using **Prometheus** and visualized through **Grafana**, ensuring clear monitoring and insights.  
+### Why Spring Boot?
 
-* **Google Maps** and **Google Places APIs** are integrated to provide map visualization and address autocomplete features.  
+- **Enterprise Ready**: Proven framework for production-grade applications
+- **Team Familiarity**: Java expertise within the team
+- **Built-in Security**: Spring Security provides robust authentication/authorization
+- **Database Integration**: Seamless JPA/Hibernate integration with PostgreSQL
+- **Microservices Ready**: Easily scalable architecture for future growth
+- **Auto-configuration**: Reduces boilerplate and speeds up development
 
-* Real-time communication between users is powered by **WebSockets** using **STOMP** and **SockJS**, enabling instant updates and notifications.  
+### Why PostgreSQL?
 
-* The development workflow relies on **GitHub Actions** for continuous integration and testing, with **Jest**, **React Testing Library**, and **Spring Boot’s** testing framework ensuring code quality and reliability.  
+- **ACID Compliance**: Critical for handling food donation transactions
+- **Reliability**: Industry-proven stability and data integrity
+- **JSON Support**: Flexible data storage for dynamic food metadata
+- **Open Source**: No licensing costs, active community
+- **Geospatial Support**: PostGIS extension for location-based matching (future enhancement)
+
+### Why Docker?
+
+- **Environment Consistency**: Eliminates "works on my machine" issues
+- **Easy Onboarding**: New developers can start with `docker-compose up`
+- **Production Parity**: Development environment matches production
+- **Isolation**: Each service runs in its own container
+
+### Why Prometheus & Grafana?
+
+- **Real-time Monitoring**: Track application health and performance
+- **Custom Metrics**: Monitor donation success rates, response times
+- **Alerting**: Proactive issue detection
+- **Free & Open Source**: No licensing costs
+
+### Why WebSockets (SockJS/STOMP)?
+
+- **Real-time Updates**: Instant notifications for new donations and messages
+- **Bidirectional Communication**: Server can push updates to clients
+- **Fallback Support**: SockJS provides polling fallback for older browsers
+- **Standard Protocol**: STOMP provides messaging semantics over WebSocket
 
 ---
+
+## Alternatives Considered
+
+### Frontend Framework
+
+| Technology  | Why Not Chosen                                            |
+| ----------- | --------------------------------------------------------- |
+| **Vue.js**  | Less team experience, smaller ecosystem                   |          
+| **Next.js** | SSR not required for this application, added complexity   |
+
+### Backend Framework
+
+| Technology          | Why Not Chosen                                       |
+| ------------------- | ---------------------------------------------------- |
+| **Flask (Python)**  | Considered but Java expertise stronger in team       |
+| **Django**          | Monolithic structure less flexible for microservices |
+
+
+### Database
+
+| Technology             | Why Not Chosen                                           |
+| ---------------------- | -------------------------------------------------------- |
+| **MySQL**              | PostgreSQL has better JSON support and extensibility     |
+| **MongoDB**            | Need for strong relational integrity (donations ↔ users) |
+| **Firebase Firestore** | Vendor lock-in, cost concerns at scale                   |
+
+---
+
+## Tool Contribution Log
+
+### Core Application Features
+
+| Tool/Technology      | Contribution           | Files/Components                           |
+| -------------------- | ---------------------- | ------------------------------------------ |
+| **React**            | UI component framework | All `src/components/*`                     |
+| **React Router**     | Page navigation        | `App.js`, `PrivateRoutes.js`               |
+| **React Context**    | State management       | `AuthContext.js`, `NotificationContext.js` |
+| **Axios**            | API communication      | `services/api.js`                          |
+| **React Icons**      | UI iconography         | All dashboard components                   |
+| **React DatePicker** | Donation scheduling    | `DonorDashboard/CreateDonation.js`         |
+| **Google Maps API**  | Location services      | `useGoogleMaps.js`, map components         |
+
+### Backend Services
+
+| Tool/Technology      | Contribution                 | Components                                 |
+| -------------------- | ---------------------------- | ------------------------------------------ |
+| **Spring Boot**      | Application framework        | Entire backend structure                   |
+| **Spring Security**  | Authentication/Authorization | `security/`, `filter/`, JWT implementation |
+| **Spring Data JPA**  | Database access              | `repository/*Repository.java`              |
+| **Spring WebSocket** | Real-time messaging          | `websocket/`, `MessageController`          |
+| **PostgreSQL**       | Data persistence             | Database schema, relationships             |
+| **Flyway**           | Database versioning          | `db/migrations/*.sql`                      |
+| **JWT**              | Stateless authentication     | `JwtUtils.java`, token generation          |
+| **Lombok**           | Code simplification          | All model classes, DTOs                    |
+
+
+### Monitoring & Observability
+
+| Tool/Technology     | Contribution            | Configuration                           |
+| ------------------- | ----------------------- | --------------------------------------- |
+| **Prometheus**      | Metrics collection      | `monitoring/prometheus.yml`             |
+| **Grafana**         | Visualization           | `monitoring/grafana/provisioning/`      |
+| **Spring Actuator** | Health endpoints        | `/actuator/health`, `/actuator/metrics` |
+| **Micrometer**      | Metrics instrumentation | Backend services                        |
+| **Logback**         | Structured logging      | `logback-spring.xml`                    |
+
+
+##  CI/CD Pipeline
+
+### GitHub Actions Workflow
+
+```
+┌─────────────────────────────────────────────────────────────┐
+│                    GitHub Push/PR                            │
+│                  (main or cicd branch)                       │
+└────────────────────┬────────────────────────────────────────┘
+                     │
+                     ▼
+┌─────────────────────────────────────────────────────────────┐
+│                   SETUP JOB                                  │
+│  • Checkout code                                            │
+│  • Setup Node.js 20.x                                       │
+│  • Cache npm dependencies                                   │
+│  • Install frontend dependencies                            │
+└────────────────────┬────────────────────────────────────────┘
+                     │
+         ┌───────────┴───────────┬─────────────────────┐
+         │                       │                     │
+         ▼                       ▼                     ▼
+┌─────────────────┐  ┌──────────────────┐  ┌──────────────────┐
+│  FRONTEND JOB   │  │   BACKEND JOB    │  │ MONITORING JOB   │
+│                 │  │                  │  │                  │
+│ • Run Jest tests│  │ • Setup Java 17  │  │ • Start Docker   │
+│ • Test coverage │  │ • Setup Maven    │  │ • Run Prometheus │
+│                 │  │ • Run JUnit tests│  │ • Run Grafana    │
+│                 │  │ • JaCoCo coverage│  │ • Health checks  │
+│                 │  │                  │  │                  │
+└────────┬────────┘  └────────┬─────────┘  └────────┬─────────┘
+         │                    │                     │
+         └────────────────────┴─────────────────────┘
+                              │
+                              ▼
+                  ┌───────────────────────┐
+                  │   All tests pass?     │
+                  └───────┬───────────────┘
+                          │
+                    Yes   │   No
+                  ┌───────┴────────┐
+                  ▼                ▼
+          ┌──────────────┐  ┌──────────┐
+          │   SUCCESS    │  │  FAILURE │
+          │   ✅ Build   │  │  ❌ Stop  │
+          │   passes     │  │  CI/CD   │
+          └──────────────┘  └──────────┘
+```
+
+
+## Team Learning & Expertise
+
+### Existing Expertise
+
+- **React Development**: 5+ team members with production experience
+- **Java/Spring Boot**: Strong backend development skills
+- **PostgreSQL**: Database design and optimization
+- **Docker**: Containerization and deployment
+- **Git/GitHub**: Version control and collaboration
+- **GitHub Actions**: CI/CD pipeline automation
+
+### Technologies Learned During Project
+
+- **Prometheus/Grafana**: Production monitoring
+- **Flyway**: Database migration management
+
+
+---
+
+## Summary
+
+FoodFlow's technology stack was carefully selected to balance:
+
+- **Team expertise** and learning opportunities
+- **Rapid development** with stable, mature tools
+- **Production readiness** with monitoring and testing
+- **Scalability** for future growth
+- **Open source** to minimize costs
+
+The layered architecture ensures separation of concerns, making the codebase maintainable and testable. The CI/CD pipeline provides confidence in deployments, while monitoring tools give visibility into production health.
