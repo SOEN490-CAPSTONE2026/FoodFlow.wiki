@@ -5,9 +5,9 @@
 ## 1.1 Legal Considerations
 
 ### Data Protection & Privacy
-* FoodFlow follows the principles of **PIPEDA (Personal Information Protection and Electronic Documents Act)**, which governs how personal data is collected, stored, and shared in Canada.  
+* FoodFlow follows the principles of **PIPEDA (Personal Information Protection and Electronic Documents Act)**, which governs how personal data is collected, stored, and shared in Canada.
 * User data (name, email, contact information, and donation history) is stored securely in a PostgreSQL database. Passwords are hashed, and access is restricted to authorized personnel only.  
-* Information is collected solely for operational purposes—coordinating donations and pickups—and is **never sold, shared, or used for marketing**.  
+* Information is collected solely for operational purposes, coordinating donations and pickups, and is **never sold, shared, or used for marketing**.  
 * Users can **delete their account** at any time, which permanently removes all associated personal data from the system.  
 * Only **aggregated, anonymized metrics** (e.g., total kilograms of food saved per week) are used for reports or visual dashboards.
 
