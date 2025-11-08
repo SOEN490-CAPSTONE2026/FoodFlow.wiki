@@ -1,3 +1,9 @@
+	•	Food safety & data privacy discussion (e.g., donor data, expiry dates)
+	•	License used (MIT)
+	•	IP ownership, opt-out statement
+	•	Security of personal info
+	•	Risk-mitigation examples (data anonymization, consent form snippet)
+
 # 1. Legal and Ethical Issues
 
 ---
