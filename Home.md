@@ -67,7 +67,7 @@ A world where no good food goes to waste — where technology enables every surp
 
 ## Project Links
 
-- **Repository:** [GitHub – FoodFlow](https://github.com/your-repo-link)  
+- **Repository:** [GitHub – FoodFlow](https://github.com/SOEN490-CAPSTONE2026/FoodFlow)  
 - **Live Demo:** [View Demo](https://your-demo-link.com)  
 
 ---
