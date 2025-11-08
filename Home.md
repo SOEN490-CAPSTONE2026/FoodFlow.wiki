@@ -54,10 +54,10 @@ Manages authentication, data protection, and compliance.
 ## Mission & Vision
 
 **Mission**  
-To create a transparent, efficient, and scalable platform that minimizes food waste and hunger by connecting donors and receivers in real time.
+To create a transparent, efficient, and scalable platform that minimizes food waste and hunger by connecting donors and receivers.
 
 **Vision**  
-A world where no good food goes to waste — where technology enables every surplus meal to reach someone who needs it.
+A world where no good food goes to waste and where technology enables every surplus meal to reach someone who needs it.
 
 **Aligned Sustainable Development Goals (SDGs)**  
 - **SDG 2 – Zero Hunger:** Promote equitable food distribution and accessibility.  
@@ -94,7 +94,3 @@ A world where no good food goes to waste — where technology enables every surp
 > — *Yovann Pigenet, Founder of Delivraide (Stakeholder & Field Advisor)*
 
 ---
-
-### Summary
-
-The **FoodFlow Wiki** serves as the central hub for documentation, updates, and stakeholder communication. It reflects our commitment to technical quality, accessibility, and social impact — ensuring every feature we build supports efficiency, sustainability, and community well-being.
