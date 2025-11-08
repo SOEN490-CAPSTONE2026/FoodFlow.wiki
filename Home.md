@@ -90,7 +90,7 @@ A world where no good food goes to waste and where technology enables every surp
 
 ## Stakeholder Validation
 
-> ""  
+> "If we had a platform like FoodFlow from the start, getting surplus food to Delivraide would have been faster, easier, and far more reliable"  
 > — *Yovann Pigenet, Founder of Delivraide (Stakeholder & Field Advisor)*
 
 ---
