@@ -5,7 +5,7 @@
 
 # Overall Architecture and Class Diagrams
 
-## Backend
+## Overall
 
 Below is a layered architecture diagram of the overall functionality:
 <img width="1818" height="551" alt="image" src="https://github.com/user-attachments/assets/cfbf4c58-ae70-4626-b779-d78f47a62cb5" />
@@ -16,3 +16,6 @@ All backend calls go through api.js in order to maintain consistency, and we are
 
 <img width="1127" height="448" alt="Screenshot 2025-11-03 at 23 35 13" src="https://github.com/user-attachments/assets/012fad6c-ef1a-4b37-8951-4d6bade13960" />
 
+## Backend
+
+<img width="1101" height="745" alt="image" src="https://github.com/user-attachments/assets/c6f20478-9168-43f6-94e5-7c3d2aaab7c7" />
