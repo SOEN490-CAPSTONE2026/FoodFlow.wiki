@@ -1,6 +1,7 @@
-# FoodFlow — Connecting Surplus to Need
+# FoodFlow
 
 Every day, restaurants, grocery stores, and event venues throw away perfectly good food while shelters and community kitchens face shortages. FoodFlow closes this gap by connecting food donors with receivers in real time. Through a simple and reliable web platform, donors can quickly list surplus food, and receivers can claim it efficiently. By digitizing coordination, automating reporting, and minimizing waste, FoodFlow empowers communities to fight hunger and build a more sustainable food system.
+
 ---
 
 ## Team Members & Roles
@@ -89,7 +90,7 @@ A world where no good food goes to waste — where technology enables every surp
 
 ## Stakeholder Validation
 
-> "If we can trust the data and timing, we can feed twice as many people."  
+> ""  
 > — *Yovann Pigenet, Founder of Delivraide (Stakeholder & Field Advisor)*
 
 ---
