@@ -17,3 +17,7 @@ All backend calls go through api.js in order to maintain consistency, and we are
 ## Backend
 
 <img width="1101" height="745" alt="image" src="https://github.com/user-attachments/assets/c6f20478-9168-43f6-94e5-7c3d2aaab7c7" />
+
+## High Level Architecture
+
+<img width="686" height="753" alt="image" src="https://github.com/user-attachments/assets/9e9ed94a-39d5-4284-aec5-daa85ec66556" />
