@@ -1,7 +1,6 @@
 # FoodFlow — Connecting Surplus to Need
 
-Every day, restaurants, grocery stores, and event venues discard edible food while shelters and community kitchens struggle to meet demand. **FoodFlow** bridges this gap by connecting donors with receivers in real time.
-
+Every day, restaurants, grocery stores, and event venues throw away perfectly good food while shelters and community kitchens face shortages. FoodFlow closes this gap by connecting food donors with receivers in real time. Through a simple and reliable web platform, donors can quickly list surplus food, and receivers can claim it efficiently. By digitizing coordination, automating reporting, and minimizing waste, FoodFlow empowers communities to fight hunger and build a more sustainable food system.
 ---
 
 ## Team Members & Roles
