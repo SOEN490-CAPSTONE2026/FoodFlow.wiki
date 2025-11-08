@@ -1,5 +1,21 @@
 # Testing Plan and Continuous Integration
+
 ## Testing Strategy
+Our goal is to ensure that all core logic and endpoints are tested.
+
+### Backend (Spring Boot)
+- Unit tests using **JUnit 5** and **Mockito** for mocking dependencies.
+- Coverage reports are generated using **JaCoCo**.
+- Target coverage: >= 80%
+
+### Frontend (React)
+- Unit test using **Jest**.
+- Coverage reports are generated using **Clover**.
+- Target coverage: >= 80%
+
+### Automated Weekly Coverage Reports
+A GitHub Actions pipeline (`.github/workflows/weekly-coverage.yml`) was implemented to automatically generate and upload code coverage reports on a weekly schedule. This allows for consistent visibility into code quality and improved maintainability. The reports generated weekly can be directly accessed from the GitHub Actions artifacts section.
+
 ## Continuous Integration
 Our project uses **GitHub Actions** to automate building, testing, and monitoring setup. 
 
