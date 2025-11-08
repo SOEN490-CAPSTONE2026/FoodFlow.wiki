@@ -8,408 +8,303 @@
 <img width="528" height="707" alt="image" src="https://github.com/user-attachments/assets/571333d1-1dca-4c6f-9018-96ea352deb3c" />
 
 
-### The epics (issues) related to this persona:
+### The epics (issues) related to this persona :
 
-1. [#11 - 10. Admin Moderation & Audit Tool](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/11) 
 
-`Addresses: `
+### [#11 – Admin Moderation & Audit Tool](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/11)
 
-"Reliable moderation tools for diverse users"
+**Addresses:**
+- Reliable moderation tools for diverse users  
+- Resolve technical or ethical issues quickly  
+- Ensure compliance with food safety  
 
-"Resolve technical or ethical issues quickly"
+**Features:**
+- Monitor all donations with compliance data  
+- Flag or remove non-compliant donations  
+- Review activity logs  
+- Dispute resolution system  
+- Complete audit trail for all admin actions  
 
-"Ensure compliance with food safety"
+---
 
-`Features:`
+### [#2 – Account Creation & Login](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/2)
 
-Monitor all donations with compliance data
+**Addresses:**
+- Maintain verified user database  
+- Ensure all participants are verified  
 
-Flag/remove non-compliant donations
+**Features:**
+- User registration with role validation  
+- Secure authentication (JWT-based)  
+- Password hashing and storage security  
 
-Review activity logs
+---
 
-Dispute resolution
+### [#20 – Notifications & Alerts](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/20)
 
-Audit trail for all admin actions
+**Addresses:**
+- Monitors platform 24/7 with alert system  
+- Communicates with users via in-app messaging  
 
-2. [#2 - 1. Account Creation & Login](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/2) 
+**Features:**
+- Real-time notifications for key events  
+- Admin announcements and updates  
+- Notification panel with user preferences  
 
-`Addresses:`
+---
 
-"Maintain verified user database"
+### [#4 – Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4)
 
-"Ensure all participants are verified"
+**Addresses:**
+- Need for balanced matching algorithms  
+- Monitor system usage and fairness  
 
-`Features:`
+**Features:**
+- Real-time matching based on location and food type  
+- Respects receiver capacity and availability  
+- Matching dashboard for admin monitoring  
 
-User registration with role validation
+---
 
-Secure authentication (JWT-based)
+### [#6 – Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/6)
 
-Password hashing and security
+**Addresses:**
+- Monitor system usage and social impact  
+- Provide administrative analytics and metrics  
 
-3. [#20 - 15. Notifications & Alerts](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/20) 
-
-`Addresses:`
-
-"Monitors platform 24/7 with alert system"
-
-"Communicates with users via in-app messaging"
-
-`Features:`
-
-Real-time notifications for key events
-
-Admin updates to users
-
-Notification panel and preferences
-
-4. [#4 - 3. Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4) 
-
-`Addresses:`
-
-"Need for balanced matching algorithms"
-
-"Monitor system usage"
-
-`Features:`
-
-Real-time matching based on location/food type
-
-Respects receiver capacity
-
-Matching algorithm for admin to monitor
-
-5. [#6 - 5. Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/6)
-
-`Addresses:`
-
-"Monitor system usage and social impact"
-
-"Uses admin dashboard with analytics"
-
-`Features:`
-
-Metrics: meals donated, people supported
-
-Export data for reports
-
-Dynamic updates from database
-
+**Features:**
+- Displays metrics such as meals donated and people supported  
+- Exportable data for reports and audits  
+- Dynamic updates connected to the live database  
 ## Personas 2 & 3: Donors 
 
 <img width="1060" height="687" alt="image" src="https://github.com/user-attachments/assets/67912b3d-0f1d-4e10-a7f1-a2c677c2ffe3" />
 
-### The epics (issues) related to these personas: 
+### The epics (issues) related to these personas : 
 
-1. [#3 - 2. Post Food Surplus](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/3) 
+### [#3 – Post Food Surplus](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/3)
 
-`Addresses:`
+**Addresses:**
+- Automate donation process to save staff time  
+- Post surplus food that nearby shelters can instantly claim  
 
-"Automate donation process to save staff time"
+**Features:**
+- Quick posting of surplus (type, quantity, expiry, pickup time)  
+- Real-time visibility to receivers  
+- Server-side validation to ensure completeness  
 
-"Post surplus food that nearby shelters can instantly claim"
+---
 
-`Features:`
+### [#5 – Food Safety Logging](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/5)
 
-Quick posting of surplus (type, quantity, expiry, pickup time)
+**Addresses:**
+- Fear of liability discourages donations  
+- Maintain health compliance and safety standards  
 
-Real-time visibility to receivers
+**Features:**
+- Log expiry date, temperature, and pickup times  
+- Dashboard displays safety compliance indicators  
+- Validation prevents incomplete or unsafe entries  
 
-Server-side validation
+---
 
+### [#9 – Pickup Coordination & Proof of Handoff](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/9)
 
-2. [#5 - 4. Food Safety Logging](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/5) 
+**Addresses:**
+- Pickups are often unreliable  
+- Fear of liability (proof-of-handoff documentation)  
 
-`Addresses:`
+**Features:**
+- Status tracking (Posted → Claimed → Ready → Completed)  
+- OTP/QR code verification for pickup confirmation  
+- Event logs maintain a full audit trail  
 
-"Fear of liability discourages donations"
+**Child Tasks:** [#72](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/72), [#73](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/73), [#74](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/74)
 
-"Maintain health compliance and safety standards"
+---
 
-`Features:`
+### [#6 – Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/6)
 
-Log expiry date, temperature, pickup times
+**Addresses:**
+- Lack of impact tracking and reporting  
+- Strengthen the restaurant’s reputation by showcasing social impact  
 
-Dashboard shows safety compliance
+**Features:**
+- Metrics include meals donated and people supported  
+- Interactive charts and visualizations  
 
-Validation prevents incomplete entries
+---
 
+### [#12 – Logistics & Pickup Scheduling](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/12)
 
-3. [#9 - 8. Pickup Coordination & Proof of Handoff](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/9) 
+**Addresses:**
+- Pickups are often unreliable  
+- Works late evenings (needs flexible scheduling)  
+- Automate donation process  
 
-`Addresses:`
+**Features:**
+- Donor proposes pickup time slots  
+- Receiver confirms or reschedules slots  
+- System prevents overlapping or conflicting bookings  
 
-"Pickups are often unreliable"
+---
 
-"Fear of liability" (proof-of-handoff documentation)
+### [#4 – Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4)
 
-`Features:`
+**Addresses:**
+- Charities are hard to reach at night (auto-match to available charities)  
+- Nearby shelters can instantly claim donations  
 
-Status tracking (Posted → Claimed → Ready → Completed)
+**Features:**
+- Real-time matching based on location and food type  
+- Instant notifications to receivers  
+- Respects receiver capacity and availability  
 
-OTP/QR verification for pickup
+---
 
-Event logs for audit trail
+### [#89 – Donor–Receiver Messaging System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/89)
 
+**Addresses:**
+- Charities are hard to reach (enable direct communication)  
+- Coordinate pickup details efficiently  
 
-Child Tasks: #72, #73, #74
+**Features:**
+- Real-time in-app messaging between donors and receivers  
+- Message history stored per donation for transparency  
 
-4. [#6 - 5. Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/6) 
-
-
-`Addresses:`
-
-"Lack of impact tracking and reporting"
-
-"Make the restaurant's reputation stronger" (show social impact)
-
-`Features:`
-
-Metrics: meals donated, people supported
-
-Charts and visualizations
-
-
-5. [#12 - 11. Logistics & Pickup Scheduling](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/12) 
-
-
-`Addresses:`
-
-"Pickups are often unreliable"
-
-"Works late evenings" (schedule pickups that work for him)
-
-"Automate donation process"
-
-`Features:`
-
-Propose pickup time slots
-
-Receiver confirms slots
-
-Prevent scheduling conflicts
-
-
-6. [#4 - 3. Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4) 
-
-`Addresses:`
-
-"Charities are hard to reach at night" (auto-matches to available charities)
-
-"Nearby shelters can instantly claim"
-
-`Features:`
-
-Real-time matching based on location and food type
-
-Instant notifications to receivers
-
-Respects receiver capacity
-
-
-7. [#89 - 16. Donor–Receiver Messaging System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/89) 
-
-`Addresses:`
-
-"Charities are hard to reach" (direct messaging)
-
-"Coordinate pickup details"
-
-`Features:`
-
-Real-time messaging
-
-Message history per donation
-
-
-Child Tasks: #90, #91, #92
+**Child Tasks:** [#90](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/90), [#91](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/91), [#92](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/92)
 
 ## Personas 4 & 5: Receivers 
 
 <img width="1050" height="672" alt="image" src="https://github.com/user-attachments/assets/4299b135-036b-4161-9832-0eb23430dfc8" />
 
-### The epics (issues) related to these personas: 
+### The epics (issues) related to these personas : 
 
-1. [#7 - 6. Receiver Browsing and Claiming](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/7) 
+### [#7 – Receiver Browsing and Claiming](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/7)
 
-`Addresses:`
+**Addresses:**
+- Receive reliable notifications of available food nearby  
+- Replaces over-reliance on manual phone calls  
+- Provides real-time feed of surplus posts  
 
-"Receive reliable notifications of available food nearby"
+**Features:**
+- Real-time feed of surplus donations  
+- Filters by food type, expiry, and location  
+- “Claim” button with instant updates to donors and receivers  
 
-Replaces "over-reliance on manual phone calls"
+**Child Tasks:** [#38](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/38), [#39](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/39), [#40](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/40)
 
-Real-time feed of surplus posts
+---
 
-`Features:`
+### [#8 – Food Safety (Receiver)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/8)
 
-Real-time feed of surplus donations
+**Addresses:**
+- Ensure safety (expiry, packaging, temperature) before accepting  
+- Donations occasionally spoil during transport  
+- Lack of standard verification across donors  
 
-Filter by food type, expiry, location
+**Features:**
+- View expiry date, pickup window, and temperature for each donation  
+- Display packaging and traceability data (batch ID, container info)  
+- Prevent acceptance of donations missing safety data  
+- Compliance information displayed in receiver dashboard  
 
-Claim button with instant updates
+---
 
+### [#9 – Pickup Coordination & Proof of Handoff](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/9)
 
-Child Tasks: #38, #39, #40
+**Addresses:**
+- Lack of standard verification across donors  
+- “If I can trust the data and timing” (proof-of-handoff assurance)  
 
-2. [#8 - 7. Food Safety (Receiver)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/8)
+**Features:**
+- Status tracking (Claimed → Ready → Completed)  
+- Timestamp documentation for each stage  
+- Event logs for complete audit trail  
 
-`Addresses:`
+**Child Tasks:** [#72](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/72), [#73](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/73), [#74](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/74)
 
-"Ensure safety (expiry, packaging, temperature) before accepting"
+---
 
-"Donations occasionally spoil during transport"
+### [#4 – Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4)
 
-"Lack of standard verification across donors"
+**Addresses:**
+- Receive reliable notifications of available food nearby  
+- Automates matching versus manual phone calls  
+- Respects nonprofit capacity (e.g., 400 meals/day)  
 
-`Features:`
+**Features:**
+- Real-time matching based on location and food type  
+- Receiver preferences and capacity integrated into algorithm  
+- Instant notifications for matched donations  
 
-View expiry date, pickup window, temperature for each donation
+---
 
-Packaging/traceability data (batch ID, container info)
+### [#12 – Logistics & Pickup Scheduling](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/12)
 
-Cannot accept donations missing safety data
+**Addresses:**
+- “Small van for pickups” (schedule efficiently)  
+- “Works mostly mornings” (confirm compatible time slots)  
+- Prevent “donations occasionally spoil” (improved timing coordination)  
 
-Compliance information in receiver dashboard
+**Features:**
+- View proposed pickup time slots from donors  
+- Confirm or reschedule pickups that fit receiver availability  
+- Prevent scheduling conflicts  
+- Display confirmed pickup details  
 
+---
 
-3. [#9 - 8. Pickup Coordination & Proof of Handoff](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/9) 
+### [#10 – Receiver Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/10)
 
-`Addresses:`
+**Addresses:**
+- “If I can trust the data... I can feed twice as many people.”  
+- Show social impact of donations received  
 
-"Lack of standard verification across donors"
+**Features:**
+- Metrics for total meals received and people supported  
+- Dynamic charts and visualizations  
+- Automatic updates from database  
 
-"If I can trust the data and timing" (proof-of-handoff)
+---
 
-`Features:`
+### [#20 – Notifications & Alerts](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/20)
 
+**Addresses:**
+- Receive reliable notifications  
+- Replace over-reliance on manual phone calls  
+- Simplify system for users with limited IT staff  
 
-Status tracking (Claimed → Ready → Completed)
+**Features:**
+- Real-time notifications for new donations  
+- Pickup reminders and updates  
+- Configurable alert preferences  
 
-Timestamp documentation
+---
 
-Event logs for audit trail
+### [#89 – Donor–Receiver Messaging System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/89)
 
+**Addresses:**
+- Replace over-reliance on manual phone calls  
+- Coordinate pickup details directly  
+- Clarify safety or packaging questions  
 
-Child Tasks: #72, #73, #74
+**Features:**
+- Real-time messaging between donors and receivers  
+- Message history saved per donation  
 
-4. [#4 - 3. Smart Matching System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/4)
+**Child Tasks:** [#90](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/90), [#91](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/91), [#92](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/92)
 
+---
 
-`Addresses:`
+### [#15 – Donation History & Activity Timeline](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/15)
 
-"Receive reliable notifications of available food nearby"
+**Addresses:**
+- Improve tracking compared to spreadsheets or Google Forms  
+- Enable grant accountability and trust in data accuracy  
+- “If I can trust the data and timing”  
 
-Automated matching vs. manual phone calls
-
- Respects nonprofit capacity (400 meals/day)
-
-`Features:`
-
-Real-time matching based on location and food type
-
-Receiver preferences & capacity
-
-Instant notifications 
-
-
-5. [#12 - 11. Logistics & Pickup Scheduling](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/12)
-
-`Addresses:`
-
-"Small van for pickups" (schedule efficiently)
-
-"Works mostly mornings" (confirm compatible time slots)
-
-
-Prevent "donations occasionally spoil" (better timing)
-
-`Features:`
-
-View proposed pickup time slots
-
-Confirm slots that work for morning prep
-
-Prevent scheduling conflicts
-
-Display confirmations
-
-
-
-6. [#10 - 9. Receiver Impact Dashboard](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/10)\
-
-`Addresses:`
-
-"If I can trust the data... I can feed twice as many people"
-
-Show social impact of donations received
-
-`Features:`
-
-Metrics: total meals received, people supported
-
-Charts and visualizations
-
-Dynamic updates
-
-
-7. [#20 - 15. Notifications & Alerts](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/20) 
-
-
-`Addresses:`
-
-"Receive reliable notifications"
-
-Replace "over-reliance on manual phone calls"
-
-"Limited IT staff" (simple notification system)
-
-`Features:`
-
-Real-time notifications for new donations
-
-Pickup reminders
-
-
-
-8. [#89 - 16. Donor–Receiver Messaging System](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/89) 
-
-`Addresses:`
-
-Replace "over-reliance on manual phone calls"
-
-Coordinate pickup details directly
-
-Clarify safety/packaging questions
-
-`Features:`
-
-Real-time messaging with donors
-
-Message history per donation
-
-
-Child Tasks: #90, #91, #92
-9. [#15 - 14. Donation History & Activity Timeline](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/15)
-
-`Addresses:`
-
-
-Better tracking than "spreadsheets and Google Forms"
-
-
-Grant accountability
-
-
-"If I can trust the data and timing"
-
-`Features:`
-
-Chronological list of all claims
-
-Filter by date range and status
-
-activity logs
-
-
-
+**Features:**
+- Chronological list of all claimed donations  
+- Filters by date range and status  
+- Detailed activity logs for transparency  
