@@ -1,9 +1,5 @@
 # Personas
 
-	•	4-5 personas (Donor, Receiver, Admin)
-	•	Needs, pain points, environment, goals
-	•	Links to feature justification
-
 ## Persona 1: Admin 
 <img width="528" height="707" alt="image" src="https://github.com/user-attachments/assets/571333d1-1dca-4c6f-9018-96ea352deb3c" />
 
