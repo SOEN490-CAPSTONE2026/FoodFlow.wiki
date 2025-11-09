@@ -1,6 +1,7 @@
-
+### Link to Personas Figma page:
+https://www.figma.com/design/kKKEIqyTvKkVA68LBHYInE/FoodFlow?node-id=1389-2&t=tGhDSIjRTxntKioz-1
 ## Persona 1: Admin 
-<img width="528" height="707" alt="image" src="https://github.com/user-attachments/assets/571333d1-1dca-4c6f-9018-96ea352deb3c" />
+<img width="622" height="799" alt="image" src="https://github.com/user-attachments/assets/0ffcf3b7-d53b-4395-930d-d0a8c8f34862" />
 
 
 ### The epics (issues) related to this persona :
@@ -71,9 +72,9 @@
 - Displays metrics such as meals donated and people supported  
 - Exportable data for reports and audits  
 - Dynamic updates connected to the live database  
-## Personas 2 & 3: Donors 
 
-<img width="1060" height="687" alt="image" src="https://github.com/user-attachments/assets/67912b3d-0f1d-4e10-a7f1-a2c677c2ffe3" />
+## Personas 2 & 3: Donors 
+<img width="1258" height="797" alt="image" src="https://github.com/user-attachments/assets/d96658d4-b310-48ff-94f1-3112dc4b8e1f" />
 
 ### The epics (issues) related to these personas : 
 
@@ -170,8 +171,7 @@
 **Child Tasks:** [#90](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/90), [#91](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/91), [#92](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/issues/92)
 
 ## Personas 4 & 5: Receivers 
-
-<img width="1050" height="672" alt="image" src="https://github.com/user-attachments/assets/4299b135-036b-4161-9832-0eb23430dfc8" />
+<img width="1265" height="785" alt="image" src="https://github.com/user-attachments/assets/9dccd58d-7eb7-428c-b9fb-6fd9f01fa648" />
 
 ### The epics (issues) related to these personas : 
 
