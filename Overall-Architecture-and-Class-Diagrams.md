@@ -22,3 +22,25 @@ All backend calls go through api.js in order to maintain consistency, and we are
 
 <img width="1127" height="448" alt="Screenshot 2025-11-03 at 23 35 13" src="https://github.com/user-attachments/assets/012fad6c-ef1a-4b37-8951-4d6bade13960" />
 
+### Figma Workspace
+---
+Our Figma workspace is organized to track the design of each user story for each iteration. This ensures consistency and aligment between the design and the development.
+
+#### Sprint Pages
+
+Each **Sprint Page** contains designs for each user story covered during the sprint. This helps us track our designs and keep it synchronized with our developement.
+
+#### Wireframes
+
+Low-fidelity layouts were created to show:
+- Page Structure
+- Navigation Flow
+- Element placement
+Wireframes was also used for rapid iteration and feedback before high-fidelity design.
+
+#### Persona
+
+Personas were designed to represent our target audience and help guide design decisions throughout each iteration.
+
+#### Figma Workspace Link
+[Figma Workspace](https://www.figma.com/design/kKKEIqyTvKkVA68LBHYInE/FoodFlow?node-id=5-3&t=RKr8Whtuyn2JD3Y6-1)
