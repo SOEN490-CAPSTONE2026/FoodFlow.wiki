@@ -1,8 +1,3 @@
-	•	Backup/rollback strategy
-	•	Automated testing integration in pipeline
-	•	Blue-green deployment or multi-env deployment strategy
-
-
 ## 1. Overview
 
 This section outlines how **FoodFlow** is deployed, how its services are organized, and the team’s plan for releasing and testing new versions.  
@@ -113,6 +108,7 @@ The first semester focuses on stakeholder validation and small-scale usability t
 - **ClickUp Boards** – Organize priorities and testing outcomes.  
 - **Grafana & Prometheus** – Monitor backend performance during Beta testing.  
 - **Google Docs** – Consolidate qualitative feedback and progress logs.
+- **Maze.co** - Conduct usability tests and analyze user interaction data to validate design decisions and improve UX flow.
 
 ---
 
@@ -141,10 +137,138 @@ Ultimately, this structured yet flexible release approach ensures that by the ti
 
 ---
 
-## 6. Future Deployment Plans
+## 5. Deployment &amp; Infrastructure
+### 5.1 Deployment Overview
+The **FoodFlow** application is deployed on [Railway](https://railway.app/), a cloud platform that automates builds, deployments, and database hosting.<br>
+To maintain greater control over what is deployed, a dedicated branch named `deployment-cd` is used for Continuous Deployment (CD).
 
-- **Cloud Deployment:** The current Docker Compose setup can easily be moved to platforms such as AWS, Azure, or Render.  
-- **Continuous Integration:** GitHub Actions can automate builds and future deployments to cloud environments.  
+Branch | Purpose
+-- | --
+main | Active development branch used for daily commits, testing, and feature integration.
+deployment-cd | Stable deployment branch directly linked to Railway. Only merged from main when a version is ready for production.
+
+
+**Deployment Flow**
+1. Developers work and test in the `main` branch.
+2. Once the version is verified and stable, it is manually merged into `deployment-cd`.
+3. Railway automatically detects updates on `deployment-cd`, rebuilds, and redeploys the latest version of the app.</ol>
+<p>This approach ensures:</p>
+<ul>
+<li>
+<p><strong>Predictable and stable deployments.</strong></p>
+</li>
+<li>
+<p><strong>Separation</strong> between experimental and production-ready code.</p>
+</li>
+<li>
+<p><strong>Easy rollback</strong> to previous versions by reverting the <code inline="">deployment-cd</code> branch to an earlier commit.</p>
+</li>
+</ul>
+<hr>
+<h3><strong>5.2 Backup &amp; Rollout Strategy</strong></h3>
+<p>Railway provides <strong>automated daily backups</strong> of the PostgreSQL database, ensuring data safety and quick recovery in case of unexpected issues.<br>
+These backups serve as the primary disaster recovery mechanism for the current deployment setup.</p>
+<p>If a deployment introduces instability or critical bugs:</p>
+<ul>
+<li>
+<p>The team can <strong>revert <code inline="">deployment-cd</code></strong> to the previous stable commit to restore the application.</p>
+</li>
+<li>
+<p>The <strong>most recent Railway database backup</strong> can be restored if necessary.</p>
+</li>
+</ul>
+<h4><strong>Future Improvements</strong></h4>
+<ul>
+<li>
+<p>Implement <strong>automated pre-deployment tests</strong> (via GitHub Actions) to verify builds before merging to <code inline="">deployment-cd</code>.</p>
+</li>
+<li>
+<p>Add <strong>manual approval gates</strong> for production pushes, ensuring stakeholder validation before deployment.</p>
+</li>
+<li>
+<p>Configure <strong>monitoring alerts</strong> in Grafana to notify the team of performance or uptime issues.</p>
+</li>
+</ul>
+<hr>
+<h3><strong>5.3 Summary</strong></h3>
+<p>By combining Railway’s automated deployment pipeline with a controlled branch structure, FoodFlow achieves:</p>
+<ul>
+<li>
+<p><strong>Reliable, reversible deployments</strong></p>
+</li>
+<li>
+<p><strong>Automated data backups</strong></p>
+</li>
+<li>
+<p><strong>Safe, incremental release cycles</strong></p>
+</li>
+</ul>
+<p>This ensures that new versions are deployed only when stable — minimizing risk while maintaining continuous improvement.</p>
+<hr>
+<p>Would you like me to also add a short note in this section that links it back to your <strong>Release Strategy</strong> (section 4)?<br>
+For example, a one-line reference like:</p>
+<blockquote>
+<p>“Each deployment corresponds to a validated build from the release cycle described in Section 4.”</p>
+</blockquote></body></html>Perfect 👍 — here’s the **Deployment & Infrastructure** section written in clean `.md` (Markdown) format, ready to paste into your GitHub Wiki:
+
+---
+
+## **5. Deployment & Infrastructure**
+
+### **5.1 Deployment Overview**
+
+The **FoodFlow** application is deployed on **[[Railway](https://railway.app/)](https://railway.app)**, a cloud platform that automates builds, deployments, and database hosting.
+To maintain greater **control over what is deployed**, a dedicated branch named **`deployment-cd`** is used for Continuous Deployment (CD).
+
+| **Branch**      | **Purpose**                                                                                                          |
+| --------------- | -------------------------------------------------------------------------------------------------------------------- |
+| `main`          | Active development branch used for daily commits, testing, and feature integration.                                  |
+| `deployment-cd` | Stable deployment branch directly linked to Railway. Only merged from `main` when a version is ready for production. |
+
+#### **Deployment Flow**
+
+1. Developers work and test in the `main` branch.
+2. Once the version is verified and stable, it is manually merged into `deployment-cd`.
+3. Railway automatically detects updates on `deployment-cd`, rebuilds, and redeploys the latest version of the app.
+
+This approach ensures:
+
+* **Predictable and stable deployments.**
+* **Separation** between experimental and production-ready code.
+* **Easy rollback** to previous versions by reverting the `deployment-cd` branch to an earlier commit.
+
+---
+
+### **5.2 Backup & Rollout Strategy**
+
+Railway provides **automated daily backups** of the PostgreSQL database, ensuring data safety and quick recovery in case of unexpected issues.
+These backups serve as the primary disaster recovery mechanism for the current deployment setup.
+
+If a deployment introduces instability or critical bugs:
+
+* The team can **revert `deployment-cd`** to the previous stable commit to restore the application.
+* The **most recent Railway database backup** can be restored if necessary.
+
+#### **Future Improvements**
+
+* Implement **automated pre-deployment tests** (via GitHub Actions) to verify builds before merging to `deployment-cd`.
+* Add **manual approval gates** for production pushes, ensuring stakeholder validation before deployment.
+* Configure **monitoring alerts** in Grafana to notify the team of performance or uptime issues.
+
+---
+
+### **5.3 Summary**
+
+By combining Railway’s automated deployment pipeline with a controlled branch structure, FoodFlow achieves:
+
+* **Reliable, reversible deployments**
+* **Automated data backups**
+* **Safe, incremental release cycles**
+
+This ensures that new versions are deployed only when stable — minimizing risk while maintaining continuous improvement.
+
+
+## 6. Future Deployment Plans
 - **Security & Scaling:** Later iterations may include HTTPS, load balancing, and user-level access logging.  
 
 ---
