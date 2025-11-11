@@ -1,7 +1,3 @@
-	•	Diversity and inclusion statement for team collaboration
-	•	Accessibility focus in UI (contrast, language, ARIA)
-	•	Inclusive data handling (no bias in recommendation)
-	•	Actual accessibility testing or translation support (French/English)
 
 # Diversity, Equity, and Inclusion Statement for FoodFlow
 
