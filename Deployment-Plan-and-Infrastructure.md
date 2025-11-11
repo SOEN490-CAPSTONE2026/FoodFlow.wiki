@@ -255,9 +255,9 @@ If a deployment introduces instability or critical bugs:
 
 By combining Railway’s automated deployment pipeline with a controlled branch structure, FoodFlow achieves:
 
-* **Reliable, reversible deployments**
-* **Automated data backups**
-* **Safe, incremental release cycles**
+* Reliable, reversible deployments
+* Automated data backups
+* Safe, incremental release cycles
 
 This ensures that new versions are deployed only when stable — minimizing risk while maintaining continuous improvement.
 
