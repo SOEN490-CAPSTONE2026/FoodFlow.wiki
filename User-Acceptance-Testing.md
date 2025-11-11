@@ -190,6 +190,28 @@ Result Report: https://app.maze.co/report/Release-1-User-Acceptance-Testing/gggn
 
 ***
 ## Summary 
-The Maze User Acceptance Testing (UAT) results show that while the FoodFlow platform demonstrates a clear concept and logical flow, several usability issues prevent users from completing tasks efficiently. Across the five tested flows, completion rates ranged between 33% and 75%, with an average time on task of approximately 55 seconds. The highest success rate was observed for View Pickup Details (75%), followed by Contact the Donor (66.7%), while the lowest was Claim a Donation as a Receiver (33.3%). Despite this, most participants described the platform as clear, easy to understand, and well-structured, confirming that the design foundations are solid but require refinement in execution.
+The Maze User Acceptance Testing (UAT) results show that while the FoodFlow platform demonstrates a clear concept and logical flow, several usability issues prevent users from completing tasks efficiently.
 
-Participant feedback highlights specific areas for improvement. Users reported that logging out was not clear, form completion felt long, and registration states between donors and receivers overlapped, causing confusion. Several suggested adding clear required-field indicators, multi-day pickup options, and the ability to group multiple food items under one donation. Messaging functionality worked but lacked immediate feedback when starting new chats, and some users requested a dedicated “Message Donor” shortcut from claimed items. Although 43–75% of missions were completed, the unfinished attempts reflect a need for improved feedback visibility and clearer task cues. Overall, the results suggest that FoodFlow’s user experience is promising, the next iteration should focus on simplifying user flows, improving responsiveness, and ensuring every task can be completed intuitively end-to-end.
+Across the five tested flows, completion rates ranged between 33% and 75%, with an average time on task of approximately 55 seconds.
+The highest success rate was observed for View Pickup Details (75%), followed by Contact the Donor (66.7%), while the lowest was Claim a Donation as a Receiver (33.3%).
+
+Despite this, most participants described the platform as clear, easy to understand, and well-structured, confirming that the design foundations are solid but require refinement in execution.
+
+Participant feedback highlights specific areas for improvement:
+
+* Logging out was not clear.
+
+* Form completion felt long.
+
+* Registration states between donors and receivers overlapped, causing confusion.
+
+* Users suggested adding clear required-field indicators, multi-day pickup options, and the ability to group multiple food items under one donation.
+
+* Messaging functionality worked but lacked immediate feedback when starting new chats.
+
+* Some users requested a dedicated “Message Donor” shortcut from claimed items.
+
+Although 43–75% of missions were completed, the unfinished attempts reflect a need for improved feedback visibility and clearer task cues.
+
+Overall, the results suggest that FoodFlow’s user experience is promising.
+The next iteration should focus on simplifying user flows, improving responsiveness, and ensuring every task can be completed intuitively end-to-end.
