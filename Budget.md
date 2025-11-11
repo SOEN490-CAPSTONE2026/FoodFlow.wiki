@@ -73,3 +73,23 @@ FoodFlow’s budget strategy reinforces its **social and environmental mission**
 - Uses **low-emission cloud infrastructure** (Railway runs on carbon-neutral AWS regions).  
 - Ensures that cost efficiency translates directly into **greater social reach**.
 
+## 8. Professional Employment Scenario
+
+If FoodFlow were developed and deployed professionally, the total estimated project value for the **full Capstone development period (September to April)** would be **approximately $223,000 CAD**.  
+This estimate represents the cost of developing, testing, and deploying FoodFlow as a complete, production-ready system over eight months.
+
+### Breakdown of the $223K Estimate
+
+| Category | Description | Estimated Cost (CAD) |
+|-----------|--------------|----------------------|
+| **Development Labor** | Equivalent of **11 part-time developers** (≈ 20 hours/week × 8 months × $30/hour). Covers frontend, backend, database, UI/UX design, and QA work completed during the Capstone period. | **≈ $211,000** |
+| **Operational & Legal Costs** | Annual recurring expenses for **licenses, compliance, and insurance**. Includes: software license, data-privacy audit, and liability insurance for food hand-offs. | **≈ $4,000 – $5,000 / year** |
+| **Infrastructure & Monitoring** | Secure **cloud storage**, **daily database backups**, and **system monitoring tools** for reliability and data protection. | **≈ $2,000 – $3,000 / year** |
+| **Maintenance & Support** | Ongoing updates, bug fixes, and user support handled by **1–2 part-time developers** after deployment. | **≈ $5,000 – $7,000 / year** |
+| **Agile Management & QA** | Transition from academic sprints to a **professional agile workflow**, adding roles such as **Product Owner**, **Project Manager**, and **QA Engineer** for structured release cycles. | **Included in labor estimate** |
+
+### Interpretation
+
+- The **$223K total** reflects the **entire value of the Capstone project** if it had been developed by paid professionals over eight months.  
+- After deployment, FoodFlow could operate sustainably at around **$12K – $15K per year**, covering hosting, compliance, and continuous improvements.  
+- This professional projection highlights the real-world scale of FoodFlow’s development effort, demonstrating its potential as a sustainable and socially impactful platform.
