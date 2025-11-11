@@ -12,7 +12,7 @@ Every year, **40% of all food produced globally goes to waste**, amounting to **
 
 | Name | Role(s) | Responsibilities |
 |------|----------|------------------|
-| **Zineb Alaoui** | Frontend Developer · Stakeholder Liaison | Develops responsive React UI, ensures design consistency, communicates with stakeholder, and logs feedback. |
+| **Zineb Alaoui** | Frontend Lead · Stakeholder Liaison | Develops responsive React UI, ensures design consistency, communicates with stakeholder, and logs feedback. |
 | **Haifa** | Frontend Developer · Documentation Lead | Builds components, maintains wiki documentation, reviews PRs, enforces repo standards. |
 | **Hawa** | Frontend Developer · UX & Accessibility Lead | Conducts usability testing, gathers user feedback, ensures WCAG compliance. |
 | **Mahad** | Backend Developer · API Lead | Designs REST APIs, documents endpoints, maintains backend standards. |
@@ -21,7 +21,7 @@ Every year, **40% of all food produced globally goes to waste**, amounting to **
 | **John** | Backend Developer · CI/CD Lead | Builds and maintains automated pipelines for testing and deployment. |
 | **Anthony** | DevOps Engineer · Testing Support | Handles Docker deployment, assists with test automation. |
 | **Alexandro C.** | QA Lead | Builds testing framework (unit, integration, E2E) and ensures high coverage. |
-| **Alex P.** | DevOps & Deployment Lead | Manages hosting, scalability, uptime monitoring, and infrastructure. |
+| **Alex P.** | DevOps & Deployment and Backend Lead | Manages hosting, scalability, uptime monitoring, and infrastructure. |
 | **Marchelino** | Integration Lead · CI/CD Co-Lead | Oversees API Gateway integration between frontend and backend, supports any team as needed. |
 
 ---
