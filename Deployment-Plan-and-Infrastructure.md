@@ -218,7 +218,7 @@ For example, a one-line reference like:</p>
 ### **5.1 Deployment Overview**
 
 The **FoodFlow** application is deployed on **[[Railway](https://railway.app/)](https://railway.app)**, a cloud platform that automates builds, deployments, and database hosting.
-To maintain greater **control over what is deployed**, a dedicated branch named **`deployment-cd`** is used for Continuous Deployment (CD).
+To maintain greater control over what is deployed, a dedicated branch named **`deployment-cd`** is used for Continuous Deployment (CD).
 
 | **Branch**      | **Purpose**                                                                                                          |
 | --------------- | -------------------------------------------------------------------------------------------------------------------- |
@@ -233,27 +233,21 @@ To maintain greater **control over what is deployed**, a dedicated branch named 
 
 This approach ensures:
 
-* **Predictable and stable deployments.**
-* **Separation** between experimental and production-ready code.
-* **Easy rollback** to previous versions by reverting the `deployment-cd` branch to an earlier commit.
+* Predictable and stable deployments.
+* Separation between experimental and production-ready code.
+* Easy rollback to previous versions by reverting the `deployment-cd` branch to an earlier commit.
 
 ---
 
 ### **5.2 Backup & Rollout Strategy**
 
-Railway provides **automated daily backups** of the PostgreSQL database, ensuring data safety and quick recovery in case of unexpected issues.
+Railway provides automated daily backups of the PostgreSQL database, ensuring data safety and quick recovery in case of unexpected issues.
 These backups serve as the primary disaster recovery mechanism for the current deployment setup.
 
 If a deployment introduces instability or critical bugs:
 
-* The team can **revert `deployment-cd`** to the previous stable commit to restore the application.
-* The **most recent Railway database backup** can be restored if necessary.
-
-#### **Future Improvements**
-
-* Implement **automated pre-deployment tests** (via GitHub Actions) to verify builds before merging to `deployment-cd`.
-* Add **manual approval gates** for production pushes, ensuring stakeholder validation before deployment.
-* Configure **monitoring alerts** in Grafana to notify the team of performance or uptime issues.
+* The team can revert `deployment-cd` to the previous stable commit to restore the application.
+* The most recent Railway database backup can be restored if necessary.
 
 ---
 
