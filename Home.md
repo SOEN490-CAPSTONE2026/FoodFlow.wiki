@@ -86,8 +86,7 @@ A world where no good food goes to waste and where technology enables every surp
 
 ## Demo Preview
 
-[![FoodFlow Demo](link-to-demo-thumbnail)](https://drive.google.com/file/d/1QMPNL1EYaqpbYQZB4Q4PgDAAiZX4eoUZ/view)  
-*(Click the image to watch the demo video or view the embedded GIF below.)*
+[FoodFlow Demo](https://drive.google.com/file/d/1QMPNL1EYaqpbYQZB4Q4PgDAAiZX4eoUZ/view)  
 
 ---
 
