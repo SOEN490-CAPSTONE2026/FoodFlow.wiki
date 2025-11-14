@@ -12,8 +12,8 @@ Every year, **40% of all food produced globally goes to waste**, amounting to **
 
 | Name | Role(s) | Responsibilities |
 |------|----------|------------------|
-| **Zineb Alaoui** | Frontend Lead · Stakeholder Liaison | Develops responsive React UI, ensures design consistency, communicates with stakeholder, and logs feedback. |
-| **Haifa** | Frontend Developer · Documentation Lead | Builds components, maintains wiki documentation, reviews PRs, enforces repo standards. |
+| **Zineb** | Frontend Lead · Stakeholder Liaison | Develops responsive React UI, ensures design consistency, communicates with stakeholder, and logs feedback. |
+| **Haifaa** | Frontend Developer · Documentation Lead | Builds components, maintains wiki documentation, reviews PRs, enforces repo standards. |
 | **Hawa** | Frontend Developer · UX & Accessibility Lead | Conducts usability testing, gathers user feedback, ensures WCAG compliance. |
 | **Mahad** | Backend Developer · API Lead | Designs REST APIs, documents endpoints, maintains backend standards. |
 | **Patrick** | Backend Developer · DBA & AI | Defines database schema, ensures data integrity, later leads AI-driven smart matching. |
