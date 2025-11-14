@@ -28,7 +28,7 @@ Every year, **40% of all food produced globally goes to waste**, amounting to **
 
 ## Core Team Structure
 
-**Frontend Team – Haifa, Zineb, Hawa**  
+**Frontend Team – Haifaa, Zineb, Hawa**  
 Builds the user interface with React, ensures responsive and accessible design.
 
 **Backend Team – Mahad, Patrick, Radeef, John**  
