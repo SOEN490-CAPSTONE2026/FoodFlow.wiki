@@ -293,3 +293,34 @@
 **Action Items:**
 * Working on the following epic for iteration 4 [#12](../issues/12)
 * Also working on [#109](../issues/109), [#110](../issues/110), UAT, and documentation tasks
+
+## Meeting 11
+
+**Date:** November 8th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Jonathan Della Penta - 40128210
+* Hawa-Afnane Said – 40263400 
+* Alexandro Coccimiglio – 40246616
+* Radeef Chowdhury – 40222514 
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks (almost everything is completed, just a few things to clean up)
+* Preparing for release presentation demo the day after
+* Discussed epics assigned for iteration 5
+
+**Action Items:**
+* Finished working on the following epic for iteration 4 [#12](../issues/12)
+* Planned working on [#4](../issues/4), [#176](../issues/176), as well as bug fixing for iteration 5
