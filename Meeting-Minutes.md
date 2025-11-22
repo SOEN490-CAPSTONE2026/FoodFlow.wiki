@@ -324,3 +324,31 @@
 **Action Items:**
 * Finished working on the following epic for iteration 4 [#12](../issues/12)
 * Planned working on [#4](../issues/4), [#176](../issues/176), as well as bug fixing for iteration 5
+
+## Meeting 12
+
+**Date:** November 8th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Alexandro Coccimiglio – 40246616
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908 
+
+**Absent:** 
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Radeef Chowdhury – 40222514 
+* Jonathan Della Penta - 40128210
+* Hawa-Afnane Said – 40263400 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks for iteration 5
+
+**Action Items:**
+* Rediscussed implementation of [#177](../issues/177)
