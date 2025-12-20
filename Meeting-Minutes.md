@@ -327,7 +327,7 @@
 
 ## Meeting 12
 
-**Date:** November 8th, 2025  
+**Date:** November 15th, 2025  
 
 **Attendees:**
 * Alexandre Payumo - 40249777 
@@ -352,3 +352,60 @@
 
 **Action Items:**
 * Rediscussed implementation of [#177](../issues/177)
+
+## Meeting 13
+
+**Date:** November 22nd, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Alexandro Coccimiglio – 40246616
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Radeef Chowdhury – 40222514 
+* Jonathan Della Penta - 40128210
+* Hawa-Afnane Said – 40263400 
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Went over progress updates for sprint tasks for iteration 6
+* Discussed language selector
+* Planning backend sync
+
+**Action Items:**
+
+## Meeting 14
+
+**Date:** December 13th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Haifaa Janoudi – 40263748 
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+* Jonathan Della Penta - 40128210
+* Alexandro Coccimiglio – 40246616
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Discussed current progress of iteration 6 features
+
+**Action Items:**
+* n/a
