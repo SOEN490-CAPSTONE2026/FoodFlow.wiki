@@ -409,3 +409,60 @@
 
 **Action Items:**
 * n/a
+
+## Meeting 15
+
+**Date:** December 20th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Alexandro Coccimiglio – 40246616
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Haifaa Janoudi – 40263748 
+* Mahad Khattak – 40251021
+* Jonathan Della Penta - 40128210
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Discussed current progress of iteration 6 features
+
+**Action Items:**
+* n/a
+
+## Meeting 16
+
+**Date:** December 27th, 2025  
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908
+* Haifaa Janoudi – 40263748 
+* Mahad Khattak – 40251021
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Jonathan Della Penta - 40128210
+* Alexandro Coccimiglio – 40246616
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Discussed current progress of iteration 6 features
+* Planned tasks for next sprint including working on release 1 feedback
+
+**Action Items:**
+* Moving [#220](../issues/220) and [#221](../issues/221) to next sprint
