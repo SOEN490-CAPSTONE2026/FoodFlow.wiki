@@ -466,3 +466,33 @@
 
 **Action Items:**
 * Moving [#220](../issues/220) and [#221](../issues/221) to next sprint
+
+## Meeting 17
+
+**Date:** January 3rd, 2026
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Jonathan Della Penta - 40128210
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Alexandro Coccimiglio – 40246616
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908
+* Haifaa Janoudi – 40263748 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Discussed current progress of iteration 7 features
+* Discussed adding the actual SMS/email implementation to [#223}(../issues/223)
+* Discussed availabilities for next semester to increase meeting attendance
+
+**Action Items:**
+* Created when2meet to plan next semester meetings
