@@ -23,12 +23,12 @@ FoodFlow addresses performance through comprehensive optimizations across the en
 
 - **JPA Specification Executor**: `SurplusPostRepository` extends `JpaSpecificationExecutor` for dynamic, composable queries
 - **JOIN FETCH Queries**: Prevent N+1 problems in claim queries:
-  ```java
+  ```
   @Query("SELECT c FROM Claim c " +
          "JOIN FETCH c.surplusPost sp " +
          "JOIN FETCH sp.donor " +
          "WHERE c.receiver.id = :receiverId")
-```
+  ```
 
 - __Spring Data JPA__: Repository methods generate optimized parameterized queries
 - __No Raw SQL__: All queries use JPA's prepared statement mechanism
