@@ -28,7 +28,7 @@ FoodFlow addresses performance through comprehensive optimizations across the en
          "JOIN FETCH c.surplusPost sp " +
          "JOIN FETCH sp.donor " +
          "WHERE c.receiver.id = :receiverId")
-````
+```
 
 - __Spring Data JPA__: Repository methods generate optimized parameterized queries
 - __No Raw SQL__: All queries use JPA's prepared statement mechanism
