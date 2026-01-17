@@ -1,4 +1,3 @@
-````markdown
 # Performance
 
 ## Our Performance Optimization Strategy
