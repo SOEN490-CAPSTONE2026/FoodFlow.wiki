@@ -3,7 +3,7 @@
 ## Overall
 
 Below is a layered architecture diagram of the overall functionality:
-<img width="1818" height="551" alt="image" src="https://github.com/user-attachments/assets/cfbf4c58-ae70-4626-b779-d78f47a62cb5" />
+<img width="2691" height="8192" alt="release_2_layered_architecture" src="https://github.com/user-attachments/assets/53d5bec8-a412-47e6-93f9-2f793683f037" />
 
 Below is the domain model of the overall fuctionality:
 <img width="2138" height="706" alt="image" src="https://github.com/user-attachments/assets/c2847da3-716a-431a-aa72-8d120fca6d22" />
