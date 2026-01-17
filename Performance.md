@@ -176,8 +176,6 @@ __Database Metrics__:
 
 | Component | File Location | |-----------|---------------| | WebSocket Config | `config/WebSocketConfig.java` | | Metrics Config | `config/MetricsConfig.java` | | Hibernate Metrics | `config/HibernateMetricsConfig.java` | | Transaction Timing | `config/TransactionTimingAspect.java` | | Request Correlation | `filter/RequestCorrelationFilter.java` | | Post Scheduler | `service/SurplusPostSchedulerService.java` | | DB Migrations | `resources/db/migrations/*.sql` |
 
-```
-
 ---
 
 (Cline helped with markdown generation)
