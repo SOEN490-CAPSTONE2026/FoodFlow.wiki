@@ -2,55 +2,36 @@
 
 ## Our Security Implementation
 
-FoodFlow implements multiple security layers to protect user data and prevent unauthorized access:
+FoodFlow implements a comprehensive multi-layered security architecture to protect user data and prevent unauthorized access:
 
 ### 1. Authentication & Authorization
 
-- JWT Token-Based Authentication: Implemented using `JwtAuthenticationFilter` and `JwtTokenProvider`
+#### JWT Token-Based Authentication
+Implemented using `JwtAuthenticationFilter` and `JwtTokenProvider`:
 
-  - Tokens expire after a set period
-  - All protected routes require valid JWT tokens
+- **Token Generation**: Uses HS256 signing algorithm with configurable secret key
+- **Token Expiration**: Configurable expiration period via `JwtConfig`
+- **Token Claims**: Embeds user email and role in token payload
+- **Token Validation**: Validates signature and expiration on every protected request
+- **Stateless Sessions**: `SessionCreationPolicy.STATELESS` ensures no server-side session storage
 
-- Role-Based Access Control (RBAC): Three user roles with different permissions:
+#### Role-Based Access Control (RBAC)
+Three user roles with granular permissions:
 
-  - `DONOR` - Can create surplus posts, manage donations
-  - `RECEIVER` - Can claim posts, view available donations
-  - `ADMIN` - Full system access
+| Role | Permissions |
+|------|-------------|
+| **DONOR** | Create surplus posts, manage donations, view claims on their posts, messaging |
+| **RECEIVER** | Browse/claim posts, manage claims, set preferences, messaging |
+| **ADMIN** | Full system access, user management, donations oversight, analytics |
+
+#### Endpoint Protection Matrix
+- **Public Endpoints**: `/api/auth/**`, `/api/public/**`, `/actuator/**`
+- **Donor Only**: `POST /api/surplus`, `GET /api/surplus/my-posts`, `DELETE /api/surplus/**`
+- **Receiver Only**: `GET /api/surplus`, `/api/claims/**`, `/api/receiver/preferences/**`, `/api/feed/**`
+- **Both Donor & Receiver**: `/api/conversations/**`, `/api/messages/**`, `GET /api/claims/post/**`
+- **Admin Only**: `/api/admin/**`
+- **Authenticated Users**: `/api/profile/**`
 
 ### 2. Password Security
 
-- BCrypt Hashing: All passwords hashed with BCrypt (10 rounds) before storage
-
-  - Never stored in plain text
-  - One-way hashing prevents password recovery
-
-### 3. Input Validation & Sanitization
-
-- Server-Side Validation: All API endpoints validate inputs
-
-  - Email format validation
-  - Required field checks
-  - Quantity and date validation
-
-- SQL Injection Prevention: Using JPA/Hibernate with parameterized queries
-
-  - No raw SQL string concatenation
-  - All database queries use prepared statements
-
-### 4. Secrets Management
-
-- Environment Variables: Sensitive data stored in `.env` file
-
-  - Database credentials
-  - JWT secret keys
-  - API keys
-  - `.env` file excluded from version control via `.gitignore`
-
-### 5. API Security
-
-- CORS Configuration: Controlled cross-origin requests
-- Route Protection: Public routes (login/register) vs protected routes
-- Transaction Locking: Pessimistic locking prevents race conditions in claims
-
----
-(Claude sonnet helped generated the markdown)
+- **BCrypt Hashing**: All passwords hashed usi
