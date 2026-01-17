@@ -99,3 +99,5 @@ Implemented via `RequestCorrelationFilter`:
 - **MDC Context**: Correlation ID, User ID, IP Address, Request Path, Method stored in MDC
 - **Response Headers**: Correlation ID returned to client for debugging
 - **Proxy-Aware**: Handles `X-Forwarded-For` and `X-Real-IP` for accurate IP extraction
+
+(Cline helped with the generation of this markdown)
