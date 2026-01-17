@@ -34,4 +34,68 @@ Three user roles with granular permissions:
 
 ### 2. Password Security
 
-- **BCrypt Hashing**: All passwords hashed usi
+- **BCrypt Hashing**: All passwords hashed using BCrypt via Spring Security's `BCryptPasswordEncoder`
+- **One-Way Hashing**: Passwords cannot be recovered, only verified
+- **Never Stored Plain**: Raw passwords are never persisted to the database
+
+### 3. Input Validation & Sanitization
+
+#### Server-Side Validation
+All API endpoints validate inputs:
+- Email format validation
+- Required field checks
+- Quantity and date validation
+- DTO-level validation annotations
+
+#### SQL Injection Prevention
+- **JPA/Hibernate**: All database queries use parameterized queries
+- **No Raw SQL**: String concatenation never used for query construction
+- **Prepared Statements**: All repository methods use Spring Data JPA's prepared statements
+
+### 4. Secrets Management
+
+#### Environment Variables
+Sensitive data stored securely:
+- Database credentials
+- JWT secret keys
+- API keys (Google Maps, email service)
+- WebSocket configuration
+
+#### Security Measures
+- `.env` file excluded from version control via `.gitignore`
+- Separate configuration files for different environments (`application-local.properties`, `application-test.properties`)
+
+### 5. API Security
+
+#### CORS Configuration
+- Configurable allowed origins
+- Supports all standard HTTP methods: `GET`, `POST`, `PUT`, `DELETE`, `OPTIONS`, `PATCH`
+- Credentials support enabled
+
+#### Route Protection
+- Public routes (login/register) accessible without authentication
+- Protected routes require valid JWT token
+- Method-level security via `@EnableMethodSecurity`
+
+#### WebSocket Security
+- JWT authentication for WebSocket connections via `JwtHandshakeInterceptor`
+- Dedicated principal handling via `PrincipalHandshakeHandler`
+- STOMP protocol support for real-time messaging
+
+### 6. Audit Logging
+
+#### Database & File Dual Logging
+Implemented via `AuditLoggerImpl`:
+- **Audit Log Entity**: Persisted to database with user, action, entity type, entity ID
+- **File Logging**: Parallel logging to files for backup
+- **Configurable**: Can be enabled/disabled via `AUDIT_LOG_ENABLED` environment variable
+- **Tracked Events**: User actions, entity changes, security events
+
+### 7. Request Tracking & Traceability
+
+#### Correlation ID System
+Implemented via `RequestCorrelationFilter`:
+- **Unique Request IDs**: UUID generated for each request (or uses client-provided `X-Correlation-ID`)
+- **MDC Context**: Correlation ID, User ID, IP Address, Request Path, Method stored in MDC
+- **Response Headers**: Correlation ID returned to client for debugging
+- **Proxy-Aware**: Handles `X-Forwarded-For` and `X-Real-IP` for accurate IP extraction
