@@ -31,6 +31,9 @@ By registering and using FoodFlow, users explicitly consent to:
 - **Legal Compliance**  
   Users agree to comply with all applicable laws and regulations governing food handling, donation, and transportation.
 
+- **Platform Monitoring and Enforcement**  
+  Users acknowledge that FoodFlow administrators may monitor platform activity through an internal admin dashboard to ensure compliance, investigate misuse, and maintain system integrity.
+
 ---
 
 ### 1.3 End-User License Agreement (EULA)
@@ -39,7 +42,7 @@ By registering and using FoodFlow, users explicitly consent to:
 This EULA defines the rights and obligations of FoodFlow users, outlining how the software may be accessed and used.
 
 #### Grant of License
-- FoodFlow is provided under the **MIT License** for educational and non-commercial purposes as part of Concordia University’s Capstone Program.  
+- The FoodFlow source code is released under the **MIT License** as part of Concordia University’s Capstone Program. Access to and use of the deployed FoodFlow platform is governed by this End-User License Agreement (EULA).
 - Users receive a **limited, non-exclusive, non-transferable license** to use the system for coordinating food donations and pickups.
 
 #### Restrictions
@@ -51,6 +54,8 @@ Users may **not**:
 #### Limitation of Liability
 - The software is provided **“as is”** without warranty.  
 - The FoodFlow team and Concordia University are not liable for any damages, data loss, or incidents resulting from misuse of the system.
+- FoodFlow does not guarantee the quality, safety, or suitability of donated food and assumes no responsibility for food handling, storage, transport, or consumption.
+- FoodFlow does not guarantee the quality, safety, or suitability of donated food and assumes no responsibility for food handling, storage, transport, or consumption.
 
 #### Termination
 Access or license may be terminated without notice if:
