@@ -526,3 +526,32 @@
 
 **Action Items:**
 * Discussed the documentation tasks that need to be added to next sprint, as well as [#279}(../issues/279) and [#283}(../issues/283)
+
+## Meeting 19
+
+**Date:** January 17th, 2026
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Alexandro Coccimiglio – 40246616
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+* Zineb Alaoui – 40215844
+
+**Absent:** 
+* Jonathan Della Penta - 40128210
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908
+* Haifaa Janoudi – 40263748 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Preparing for release 2 presentation
+* Progress update of release 2 tasks
+
+**Action Items:**
+* Progress update of release 2 tasks of all members present
