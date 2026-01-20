@@ -1,5 +1,12 @@
 # Infrastructure and Tools
 
+### Scope of This Documentation
+
+This section documents the tools and infrastructure **actively implemented and used in Release 2** of FoodFlow.  
+Tools or services that were evaluated but not implemented are explicitly listed in the *Alternatives Considered* section.
+
+Future releases may introduce additional components (exemple : caching layers or message queues), but they are intentionally excluded from the current documentation to maintain accuracy and traceability.
+
 ---
 
 ## Tools & Technologies Overview
