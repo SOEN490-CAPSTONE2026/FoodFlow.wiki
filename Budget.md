@@ -5,47 +5,141 @@
 ## 1. Overview
 
 The project is developed with **open-source frameworks** and deployed using **Railway**, a cloud platform that simplifies containerized deployment and includes PostgreSQL hosting.  
-By minimizing paid dependencies and leveraging student benefits, FoodFlow remains cost-effective, ensuring that every resource is directed toward building real community impact rather than infrastructure overhead.  
+By minimizing paid dependencies and leveraging student benefits, FoodFlow remains cost-effective, ensuring that every resource is directed toward building real community impact rather than infrastructure overhead.
+
 This approach aligns with **UN SDG 2 (Zero Hunger)** and **SDG 12 (Responsible Consumption & Production)**.
 
 ---
 
-## 2. Estimated Cost Breakdown (in CAD)
+## 2. Development Effort Breakdown (by Features, User Stories, and Hours)
+
+To provide transparency on development effort, this section breaks down the **main implemented features**, their scope, and the **estimated engineering hours** required to deliver them.
+
+Hours are based on:
+- task breakdowns written in GitHub issues,
+- story points (1 SP ≈ 3–5 hours, average ≈ 4),
+- pull request size, complexity, and test coverage.
+
+The table also shows the **equivalent professional cost** using a conservative **$30 CAD/hour** junior developer rate.
+
+| Epic / Feature | Related User Stories | Engineering Tasks | Est. Hours | Cost at $30/hr (CAD) | Evidence |
+|---------------|----------------------|-----------------------------|------------|----------------------|----------|
+| **Account Creation & Login** | #2, #16–#19, #210, #211 | User schema, JWT authentication, registration & login flows, password reset, profile updates, unit & integration tests | ≈ 240 | $7,200 | PRs #21, #25, #30, #238, #252, #311 |
+| **Post Food Surplus** | #3, #36, #37, #188 | Surplus post schema, multi-step form, validation logic, image upload, edit flow, automated tests | ≈ 180 | $5,400 | PRs #54, #70, #245, #267 |
+| **Receiver Browsing & Claiming** | #7, #38–#40, #83 | Browse feed, filters, claim flow, WebSocket updates, donor sync, test coverage | ≈ 200 | $6,000 | PRs #66, #68, #83, #101, #140 |
+| **Pickup Coordination & Proof of Handoff** | #9, #72–#77 | Status transitions, OTP confirmation, pickup scheduling, timeline logging, validation | ≈ 160 | $4,800 | PRs #133, #170, #264, #268 |
+| **Messaging System** | #89–#92, #189 | Real-time chat, conversation handling, unread indicators, message history, tests | ≈ 220 | $6,600 | PRs #102, #130, #243, #259 |
+| **Smart Matching System** | #4, #174, #175, #206 | Receiver preferences, matching logic, recommendations, smart notifications | ≈ 120 | $3,600 | PRs #194, #196, #199, #206 |
+| **Admin Moderation & Audit** | #11, #218–#220, #285 | Admin dashboards, user control, dispute handling, audit logs, admin actions | ≈ 200 | $6,000 | PRs #230, #236, #246, #250 |
+| **Feedback & Rating System** | #14, #221, #222 | Ratings, feedback flow, admin thresholds, UI integration, tests | ≈ 100 | $3,000 | PRs #249, #275 |
+| **Food Safety & Compliance** | #5, #214–#216 | Expiry rules, temperature & packaging data, pickup evidence validation | ≈ 90 | $2,700 | PRs #245, #247 |
+| **Notifications & Alerts** | #20, #208, #223 | Notification preferences, email/SMS triggers, real-time alerts | ≈ 100 | $3,000 | PRs #199, #248 |
+| **Infrastructure & DevOps** | CI/CD, Docker, DB, metrics | CI pipelines, Docker setup, database migrations, monitoring & metrics | ≈ 120 | $3,600 | PRs #26, #35, #159 |
+| **UI/UX & Frontend Enhancements** | Dashboards, navigation, help | Layouts, responsive UI, language switcher preparation, component tests | ≈ 160 | $4,800 | PRs #43, #57, #316 |
+| **Documentation & Wiki** | Architecture, testing, UAT | Diagrams, testing plan, deployment docs, risks, budget documentation | ≈ 80 | $2,400 | Issues #294–#310 |
+| **Bug Fixes & Refactors** | Various | Bug fixes, migration fixes, validation updates, code cleanup | ≈ 100 | $3,000 | PRs #255–#271 |
+
+**Total Estimated Development Time:** **≈ 1,970 hours**  
+**Equivalent Professional Cost (@ $30/hr):** **≈ $59,100 CAD**
+
+> This estimate reflects **productive engineering time only** and is intentionally conservative.
+
+---
+
+## 2.1 Interpretation of Development Cost Estimates
+
+The feature-based cost above represents **direct implementation work** (coding, testing, fixing bugs).  
+In professional environments, projects are **not budgeted only on productive coding hours**.
+
+Paid time also includes:
+- planning and sprint meetings  
+- coordination between teams and stakeholders  
+- code reviews and design discussions  
+- QA cycles, regression testing, and rework  
+- documentation, onboarding, and handover  
+- delays, blockers, and context switching  
+
+As a result, **only 50–65% of paid time is typically productive engineering work**.
+
+### Adjusting for Realistic Paid Time
+
+Using a standard **60% productivity assumption** (Sommerville, 2016; Boehm et al., 2000):
+
+- Productive engineering time: ≈ **1,950 hours**  
+- Equivalent paid hours:  
+Equivalent paid hours = 1,950 / 0.60 ≈ 3,250 paid hours
+
+At **$30 CAD/hour**, this already yields:
+
+- **≈ $97,500 CAD** in paid development time
+
+### Role-Based Cost Structure
+
+The feature-based estimate assumes a **single flat developer rate**, which is not realistic in industry.  
+Professional teams include multiple roles with different rates:
+
+- developers (junior/mid)  
+- senior developers / technical leads  
+- QA and testing roles  
+- project management  
+- DevOps and infrastructure support  
+
+Using a **conservative blended rate** of **$40–45 CAD/hour** for the same ~3,250 paid hours results in:
+
+- **≈ $130,000 – $145,000 CAD** in development cost
+
+### Non-Development Professional Costs
+
+A production-ready system would also require:
+
+- security and privacy reviews  
+- legal and liability considerations related to food handling  
+- insurance and compliance checks  
+- monitoring, backups, and reliability tooling  
+- contingency for launch and early maintenance  
+
+These costs are **standard in real deployments** and are **not reflected** in the feature-based estimate.
+
+---
+
+## 3. Estimated Operational Cost Breakdown (in CAD)
+
+This section details the **actual operational costs** required to run FoodFlow.
 
 | Category | Description | Estimated Cost (per month) | Reference / Justification |
 |-----------|--------------|-----------------------------|----------------------------|
-| **Hosting / Cloud Services** | Deployment and hosting through **Railway** (includes containers and PostgreSQL database). | **$10–$25** | Railway’s Hobby Plan supports backend and database containers. [Railway Pricing](https://railway.app/pricing) |
-| **Database (PostgreSQL)** | Integrated with Railway — no separate instance required. | **Included** | PostgreSQL database hosted inside Railway’s same environment. |
-| **APIs & Integrations** | **Google Maps API** for location-based matching and distance calculation. | **$0–$10** | Google Maps provides a $300 CAD annual free credit and 28,000 map loads/month at no cost. |
-| **Frontend Framework** | **React.js** (open source). | **$0** | React is open source under the MIT license; no usage cost. |
-| **Backend Framework** | **Spring Boot (Java)** for core logic and API services. | **$0** | Open source under Apache 2.0 license. |
-| **Design Tools** | **Figma Education Plan** and **Canva Education License** for UI/UX design. | **$0** | Free for verified student accounts and educational projects. [Figma for Education](https://www.figma.com/education/) |
-| **Domain & SSL** | Custom domain (e.g., *foodflow.ca*) with SSL certificate. | **$20/year (~$1.67/month)** | Domain purchased via Namecheap or Google Domains with free SSL via Let’s Encrypt. |
-| **Miscellaneous / Testing Tools** | **Postman**, **Jest**, **GitHub Actions (CI/CD)**, and local testing environments. | **$0** | All are open-source or free under GitHub Education. |
+| **Hosting / Cloud Services** | Deployment and hosting through **Railway** (includes containers and PostgreSQL database). | **$10–$25** | Railway Hobby Plan supports backend and database containers. |
+| **Database (PostgreSQL)** | Integrated with Railway — no separate instance required. | **Included** | PostgreSQL database hosted in the same environment. |
+| **APIs & Integrations** | **Google Maps API** for location-based matching and distance calculation. | **$0–$10** | $300 CAD annual free credit and generous free usage. |
+| **Frontend Framework** | **React.js** (open source). | **$0** | MIT license. |
+| **Backend Framework** | **Spring Boot (Java)**. | **$0** | Apache 2.0 license. |
+| **Design Tools** | **Figma Education Plan** and **Canva Education License**. | **$0** | Free for educational projects. |
+| **Domain & SSL** | Custom domain + SSL certificate. | **$20/year (~$1.67/month)** | Free SSL via Let’s Encrypt. |
+| **Miscellaneous / Testing Tools** | Postman, Jest, GitHub Actions, local testing. | **$0** | Open-source or GitHub Education. |
 
 **Total Estimated Monthly Cost (MVP):** **≈ $15–$35 CAD**  
-**Total Estimated Annual Cost (Full Deployment):** **≈ $180–$420 CAD**
+**Total Estimated Annual Cost:** **≈ $180–$420 CAD**
 
 ---
 
-## 3. Cost Justification
+## 4. Cost Justification
 
-* **Railway Integration:** Combines hosting and database into one cost-effective service, no need for multiple providers.  
-* **Open-Source Stack:** React, Spring Boot, and PostgreSQL all run on open licenses (MIT, Apache 2.0, PostgreSQL License).  
-* **Free Educational Tools:** Figma and Canva cover design needs under the Education Plan.  
-* **API Free Quotas:** Google Maps provides a generous monthly free quota suitable for the platform’s early user base.  
-
----
-
-## 4. Hardware & Volunteer Contributions
-
-* Development uses **personal laptops**; no dedicated hardware purchase required.  
-* **Stakeholder collaboration** and user testing are performed voluntarily.  
-* The team contributes development, documentation, and testing time without any financial compensation, keeping total costs minimal.  
+- **Railway Integration:** Hosting and database combined into one low-cost service.  
+- **Open-Source Stack:** No licensing fees (React, Spring Boot, PostgreSQL).  
+- **Educational Tools:** Design and CI tools are free through student plans.  
+- **API Free Quotas:** Google Maps free tier supports early usage.
 
 ---
 
-## 5. Comparative Budget
+## 5. Hardware & Volunteer Contributions
+
+- Development uses **personal laptops** only.  
+- Stakeholder feedback and user testing are **voluntary**.  
+- All development, documentation, and testing work is **unpaid**, keeping financial costs minimal.
+
+---
+
+## 6. Comparative Budget
 
 | Stage | Scope | Monthly Estimate (CAD) | Description / Justification |
 |--------|--------|------------------------|------------------------------|
@@ -55,41 +149,60 @@ This approach aligns with **UN SDG 2 (Zero Hunger)** and **SDG 12 (Responsible C
 
 ---
 
-## 6. Cost Mitigation Plan
+## 7. Cost Mitigation Plan
 
-* **Use of GitHub Education Credits** and Railway’s free-tier usage during development.  
-* **Efficient container deployment** to reduce idle resource usage and cost.  
-* **Limit API requests** by caching frequent queries and using bounding boxes for location searches.  
-* **Open-source CI/CD tools** (GitHub Actions) to automate testing without paid services.  
-* **Volunteer-based QA testing** and stakeholder reviews instead of external contractors.  
+- Use **GitHub Education Credits** and Railway free tiers during development.  
+- Optimize container usage to reduce idle resource cost.  
+- Cache API calls and limit unnecessary requests.  
+- Use **open-source CI/CD tools** and volunteer testing.
 
 ---
 
+## 8. Sustainability Alignment
 
-## 7. Sustainability Alignment
+FoodFlow’s budget strategy:
+- Keeps deployment affordable for community organizations.  
+- Uses efficient cloud infrastructure.  
+- Ensures savings directly support social impact rather than overhead.
 
-FoodFlow’s budget strategy reinforces its **social and environmental mission**:
-- Keeps deployment affordable so community organizations can participate without high IT costs.  
-- Uses **low-emission cloud infrastructure** (Railway runs on carbon-neutral AWS regions).  
-- Ensures that cost efficiency translates directly into **greater social reach**.
+---
 
-## 8. Professional Employment Scenario
+## 9. Professional Employment Scenario (Reconciled)
 
-If FoodFlow were developed and deployed professionally, the total estimated project value for the **full Capstone development period (September to April)** would be **approximately $223,000 CAD**.  
-This estimate represents the cost of developing, testing, and deploying FoodFlow as a complete, production-ready system over eight months.
+This section estimates the **value of FoodFlow if built by paid professionals**, reconciling the feature-based estimate with a full professional project budget.
 
-### Breakdown of the $223K Estimate
+### Capstone Reality
 
-| Category | Description | Estimated Cost (CAD) |
-|-----------|--------------|----------------------|
-| **Development Labor** | Equivalent of **11 part-time developers** (≈ 20 hours/week × 8 months × $30/hour). Covers frontend, backend, database, UI/UX design, and QA work completed during the Capstone period. | **≈ $211,000** |
-| **Operational & Legal Costs** | Annual recurring expenses for **licenses, compliance, and insurance**. Includes: software license, data-privacy audit, and liability insurance for food hand-offs. | **≈ $4,000 – $5,000 / year** |
-| **Infrastructure & Monitoring** | Secure **cloud storage**, **daily database backups**, and **system monitoring tools** for reliability and data protection. | **≈ $2,000 – $3,000 / year** |
-| **Maintenance & Support** | Ongoing updates, bug fixes, and user support handled by **1–2 part-time developers** after deployment. | **≈ $5,000 – $7,000 / year** |
-| **Agile Management & QA** | Transition from academic sprints to a **professional agile workflow**, adding roles such as **Product Owner**, **Project Manager**, and **QA Engineer** for structured release cycles. | **Included in labor estimate** |
+- **Team:** 11 students  
+- **Duration:** September–April (~8 months)  
+- **Required workload:** 11.25 hrs/week/student  
+- **Total effort:** ≈ 2,600 person-hours  
+- **Estimated productive work:** ≈ **1,950 hours**
+
+---
+
+### Professional Cost Interpretation
+
+When realistic productivity, role diversity, and mandatory professional overhead are included:
+
+- **Adjusted paid development cost:** ≈ **$130,000 – $145,000 CAD**  
+- **Security, legal, compliance, insurance:** ≈ **$50,000 – $60,000 CAD**  
+- **Contingency and launch overhead:** ≈ **$15,000 – $20,000 CAD**
+
+### Total Professional Project Value
+
+**≈ $210,000 – $230,000 CAD**, which aligns with the original **$223,000 CAD** estimate for a full professional delivery.
+
+---
 
 ### Interpretation
 
-- The **$223K total** reflects the **entire value of the Capstone project** if it had been developed by paid professionals over eight months.  
-- After deployment, FoodFlow could operate sustainably at around **$12K – $15K per year**, covering hosting, compliance, and continuous improvements.  
-- This professional projection highlights the real-world scale of FoodFlow’s development effort, demonstrating its potential as a sustainable and socially impactful platform.
+- The feature-based estimate shows **what was built and the direct engineering effort required**.  
+- The professional estimate reflects **how such a system would be budgeted in industry**.  
+- Operational costs remain low compared to development cost, making FoodFlow realistic to deploy and scale.
+
+## References
+
+1. Sommerville, I. (2016). *Software Engineering* (10th ed.). Pearson Education.
+2. Boehm, B., Abts, C., Brown, A. W., Chulani, S., Clark, B. K., Horowitz, E., Madachy, R., Reifer, D., & Steece, B. (2000). *Software Cost Estimation with COCOMO II*. Prentice Hall.
+
