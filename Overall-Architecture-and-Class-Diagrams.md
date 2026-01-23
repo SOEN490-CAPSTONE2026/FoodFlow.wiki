@@ -12,6 +12,8 @@ Below is the domain model of the overall fuctionality:
 
 <img width="686" height="753" alt="image" src="https://github.com/user-attachments/assets/9e9ed94a-39d5-4284-aec5-daa85ec66556" />
 
+<img width="1342" height="650" alt="image" src="https://github.com/user-attachments/assets/bde8dea3-8d38-4254-b6a7-b50d6b002bfd" />
+
 ## Backend
 
 <img width="1101" height="745" alt="image" src="https://github.com/user-attachments/assets/c6f20478-9168-43f6-94e5-7c3d2aaab7c7" />
