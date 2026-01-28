@@ -2,7 +2,7 @@
 
 ## Overall
 
-Below is a layered architecture diagram of the overall functionality:
+Below is a layered architecture diagram of the overall functionality (please open the image below in a new tab to view it properly):
 <img width="2691" height="8192" alt="release_2_layered_architecture" src="https://github.com/user-attachments/assets/53d5bec8-a412-47e6-93f9-2f793683f037" />
 
 Below is the domain model of the overall fuctionality:
