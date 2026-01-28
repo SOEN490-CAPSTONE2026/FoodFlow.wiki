@@ -6,7 +6,10 @@ Below is a layered architecture diagram of the overall functionality (please ope
 <img width="2691" height="8192" alt="release_2_layered_architecture" src="https://github.com/user-attachments/assets/53d5bec8-a412-47e6-93f9-2f793683f037" />
 
 Below is the domain model of the overall fuctionality:
-<img width="2138" height="706" alt="image" src="https://github.com/user-attachments/assets/c2847da3-716a-431a-aa72-8d120fca6d22" />
+
+<img width="1393" height="702" alt="Screenshot 2026-01-28 at 17 00 42" src="https://github.com/user-attachments/assets/dd616e48-2162-4d83-9e3f-d535ea2b5b9b" />
+
+
 
 ## High Level Architecture
 
