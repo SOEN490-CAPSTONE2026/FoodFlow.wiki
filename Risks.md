@@ -40,7 +40,42 @@ These changes minimize our biggest risk, which is having low quality deliveries 
 
 The biggest risks identified in this release involved power imbalances between donors and receivers, the possible issue of donation monopolization by receiver companies that are more tech-savvy or advanced, and the possibility of our verification system excluding real but informal receiver companies from being able to receive food. Many features added in Release 2 deal with these issues to minimize them so that their impact is minimal on our product.
 
-Power imbalances are dealt with using the admin system we have implemented in our software. These can cause receivers to become desperate in what donations they decide to take, which would give donors too much power when deciding what to donate and what not to. The risk of receiving and accepting old, rotten, or unsafe food can easily be developed with this problem. The solution implemented in this release was the admin system with the report functionality. Receivers can report donors, and each report is manually handled by an admin user that can decide on the consequences. This would give more power back to the receivers so that donors are held accountable for all donations that they offer. User Story 10.1 was where the Admin Control Panel was created, and 10.2 was created to manage donations from the admin panel, while the report system was made in 10.3. These are issues #218, #219, and #220 respectively.
+Power imbalances are dealt with using the admin system we have implemented in our software. These can cause receivers to become desperate in what donations they decide to take, which would give donors too much power when deciding what to donate and what not to. The risk of receiving and accepting old, rotten, or unsafe food can easily be developed with this problem. The solution implemented in this release was the admin system with the report functionality. Receivers can report donors, and each report is manually handled by an admin user that can decide on the consequences. This would give more power back to the receivers so that donors are held accountable for all donations that they offer. User Story 10.1 was where the Admin Control Panel was created, and 10.2 was created to manage donations from the admin panel, while the report system was made in 10.3. These are issues #218, #219, and #220 respectively. Another feature mitigating this risk is the feedback feature. This feature allows donors to build up reputation on the website so that people avoid bad donors and gravitate towards better ones. The function that is pertinent in regards to this is:
+```
+        @Transactional(readOnly = true)
+    public UserRatingDTO getUserRating(User user) {
+        UserRatingDTO userRating = new UserRatingDTO();
+        userRating.setUserId(user.getId());
+        userRating.setUserName(getUserDisplayName(user));
+
+        // Get average rating and total reviews
+        Double averageRating = feedbackRepository.getAverageRatingForUser(user);
+        Long totalReviews = feedbackRepository.getTotalReviewsForUser(user);
+
+        userRating.setAverageRating(averageRating != null ? Math.round(averageRating * 10.0) / 10.0 : 0.0);
+        userRating.setTotalReviews(totalReviews != null ? totalReviews.intValue() : 0);
+
+        // Get rating distribution
+        List<Object[]> distribution = feedbackRepository.getRatingDistributionForUser(user);
+        Map<Integer, Integer> ratingCounts = new HashMap<>();
+
+        for (Object[] row : distribution) {
+            Integer rating = (Integer) row[0];
+            Long count = (Long) row[1];
+            ratingCounts.put(rating, count.intValue());
+        }
+
+        userRating.setFiveStarCount(ratingCounts.getOrDefault(5, 0));
+        userRating.setFourStarCount(ratingCounts.getOrDefault(4, 0));
+        userRating.setThreeStarCount(ratingCounts.getOrDefault(3, 0));
+        userRating.setTwoStarCount(ratingCounts.getOrDefault(2, 0));
+        userRating.setOneStarCount(ratingCounts.getOrDefault(1, 0));
+
+        return userRating;
+    }
+    }
+```
+in FeedbackService.java which aggregates all the reviews for a user. Users which have lower than a certain average rating (<2.0 with 3+ reviews) will (in release 3) have alerts sent to admins to know that there may be a bad actor.
 
 The second risk, donation monopolization, is dealt with by having user verification in our admin system. The issue in more detail is that a receiver company could start hoarding donations to themselves because they may be faster or have an automated way to claim donations. We already had implemented a capacity amount set by the organization themselves in order to limit the donations they can receive, however, this amount can be changed. The admin system that was added in Issue #218, US 10.1 - View and Manage All Users, lets admins deactivate and approve accounts, which means that accounts that may engage in malicious behavior such as the above will not be permitted to do so going forward. This issue could also be dealt with without the need of manual intervention by having capacities limited to a certain variable amount for each organization, but this assignment could become arbitrary and a problem later on.
 
