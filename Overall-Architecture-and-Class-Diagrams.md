@@ -22,8 +22,7 @@ Below is the domain model of the overall fuctionality:
 This diagram below illustrates the layered architecture of our frontend. It ensures a clean separation of concerns between UI, state management, and backend communication.
 All backend calls go through api.js in order to maintain consistency, and we are also making it easier to debug, and more scalable.
 
-<img width="1327" height="683" alt="Screenshot 2026-01-28 at 14 11 22" src="https://github.com/user-attachments/assets/d2e30526-93c6-4b15-a373-9e9e583103c1" />
-
+<img width="1327" height="691" alt="Screenshot 2026-01-28 at 14 16 05" src="https://github.com/user-attachments/assets/d3438628-aeb0-4ff9-826c-27094c264ff4" />
 
 
 ### Figma Workspace
