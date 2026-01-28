@@ -49,7 +49,9 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 3. **Install dependencies** – Installs all frontend dependencies again to ensure a clean environment.
 
-4. **Run tests** – Executes `npm test` in the `frontend` directory to run automated test suites.
+4. **Run frontend linting and formatting** - Executes `npm run validate` to run both ESLint and Prettier checks, ensuring code quality and formatting consistency.
+
+5. **Run tests** – Executes `npm test` in the `frontend` directory to run automated test suites.
 
 ***
 
