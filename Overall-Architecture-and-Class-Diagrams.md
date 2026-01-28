@@ -16,7 +16,9 @@ Below is the domain model of the overall fuctionality:
 
 ## Backend
 
-<img width="8192" height="3829" alt="release_2_backend_domain_model" src="https://github.com/user-attachments/assets/bd9f632f-0273-4c82-b943-69500a953e04" />
+Please open the image below in a new tab
+
+<img width="4096" height="1914" alt="release_2_backend_domain_model" src="https://github.com/user-attachments/assets/bd9f632f-0273-4c82-b943-69500a953e04" />
 
 ## Frontend
 This diagram below illustrates the layered architecture of our frontend. It ensures a clean separation of concerns between UI, state management, and backend communication.
