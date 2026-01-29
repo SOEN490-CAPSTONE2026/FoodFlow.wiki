@@ -206,7 +206,7 @@ Participants provided specific improvement suggestions:
 - **Pickup Confirmation Method**: The pickup code system is seen as cumbersome and unintuitive; users request a more streamlined confirmation process
 - **Button Layout**: Navigation and action buttons need more intuitive placement and clearer visual hierarchy
 
-### Recommendations for Release 3
+### Improvements for Release 3
 
 Based on these results, the following improvements are critical:
 
@@ -222,6 +222,8 @@ Based on these results, the following improvements are critical:
 
 While FoodFlow demonstrates a solid conceptual foundation for food donation management, Release 2 testing reveals that the platform is not yet ready for production use. The 6.3/10 average ease-of-use rating and sub-60% completion rates across most flows indicate that significant UX refinement is needed. The next release should prioritize simplifying the pickup confirmation process, improving donor onboarding, and ensuring consistent, clear feedback throughout all user interactions.
 
+---
+---
 
 # Release 1 UAT
 ## Testing Plan and metrics 
