@@ -80,8 +80,8 @@ A world where no good food goes to waste and where technology enables every surp
 
 | Interface | Preview |
 |----------|---------|
-| **Donor Dashboard** | ![Donor Dashboard Screenshot](https://github.com/user-attachments/assets/9494ed34-1e94-4ae9-8a88-28348075dafb) |
-| **Receiver Feed** | ![Receiver Feed Screenshot](https://github.com/user-attachments/assets/ed6b371c-5951-4f44-89c8-ec4b22916f77) |
+| **Donor Dashboard** | ![Donor Dashboard Screenshot](https://github.com/user-attachments/assets/e3354582-db90-4268-b9fd-cf6749e188c8) |
+| **Receiver Feed** | ![Receiver Feed Screenshot](https://github.com/user-attachments/assets/2879e38f-df46-4951-b6d0-1fb5e8a2e8b2) |
 | **Admin Dashboard** | ![Admin Dashboard Screenshot](https://github.com/user-attachments/assets/5980394c-7363-4c54-8921-74228396bad3)|
 ---
 
