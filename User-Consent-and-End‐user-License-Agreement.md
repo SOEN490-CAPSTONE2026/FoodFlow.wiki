@@ -33,6 +33,36 @@ By registering and using FoodFlow, users explicitly consent to:
 
 - **Platform Monitoring and Enforcement**  
   Users acknowledge that FoodFlow administrators may monitor platform activity through an internal admin dashboard to ensure compliance, investigate misuse, and maintain system integrity.
+---
+
+## 1.2.1 Consent Capture and Verification Flow
+Foodflow enforces user consent and data accuracy through explicit UI confirmation steps during the registration process:
+### **Mandatory Confirmation Checkboxes**<br/>
+During registration, users must confirm the following statements: <br/>
+
+* **"I confirm that the information provided is accurate."**
+* **"I consent to data storage as outlined in the Privacy Policy."**<br/>
+Registration cannot be completed unless both checkboxes are selected.<br/>
+
+### **Consent Enforcement**<br/>
+The registration submission remains disabled until all the required confirmations are provided, ensuring informed consent.<br/>
+
+### **Consent Logging**<br/>
+If the submission is successful:<br/>
+* A consent timestamp is recorded in the database.<br/>
+* Consent is linked to the user account for audit and compliance purposes.<br/>
+
+### **Verification Pending State**<br/>
+After registration, the user's account is placed in a **Verification Pending** state:<br/>
+* The user is informed that their application is under review.<br/>
+* Access to restricted platform features is limited until verification is completed.<br/>
+* Users receive an email notification once verification is approved.<br/>
+
+### **Administrative Review**<br/>
+The Foodflow administrators will verify the submitted organization details via the internal admin dashboard before granting the organization full access.<br/>
+
+This flow ensures that legal consent and organizational verification are enforced before the user gains full access to the platform.
+
 
 ---
 
