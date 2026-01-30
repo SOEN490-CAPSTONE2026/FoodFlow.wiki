@@ -556,7 +556,34 @@
 **Action Items:**
 * Progress update of release 2 tasks of all members present
 
-## Meeting 20
+## Meeting 20 (Stakeholder)
+
+**Date:** January 21st, 2026  
+
+**Attendees:**
+* Zineb Alaoui – 40215844  
+* Yovann Pigenet – Stakeholder  
+
+**Absent:**  
+* None  
+
+**Note taker:**
+* Zineb Alaoui – 40215844  
+
+**Notes:**
+* Met with the stakeholder to review and validate **Release 2** user stories and acceptance criteria.
+* Majority of user stories were **approved**, with minor improvements requested around security, compliance, and consistency.
+* Stakeholder validated features related to authentication, receiver matching, safety workflows, notifications, multilingual support, admin controls, and impact tracking.
+* Strong interest and positive feedback were expressed regarding the **Impact Dashboard** (food recovered, CO₂ saved, people fed).
+
+**Action Items:**
+* Handle expired email verification links clearly.
+* Enforce strong password rules and rate-limit password reset requests.
+* Fix localization-based filtering for receiver matching.
+* Ensure auditability of consent timestamps and profile changes.
+* Verify language consistency across UI, emails, and notifications.
+
+## Meeting 21
 
 **Date:** January 27th, 2026
 
