@@ -612,3 +612,30 @@
 
 **Action Items:**
 * Identified a bug with a feature that was fixed promptly before the release presentation recording: https://github.com/SOEN490-CAPSTONE2026/FoodFlow/pull/349
+
+## Meeting 22
+
+**Date:** February 3rd, 2026
+
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Alexandro Coccimiglio – 40246616
+* Radeef Chowdhury – 40222514 
+* Zineb Alaoui – 40215844
+* Haifaa Janoudi – 40263748 
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Patrick Fuoco - 40228908
+* Jonathan Della Penta - 40128210
+* Hawa-Afnane Said – 40263400 
+
+**Note taker:**
+* Alexandre Payumo - 40249777 
+
+**Notes:**
+* Sync on current progress of iteration 9 tasks
+
+**Action Items:**
