@@ -639,3 +639,66 @@
 * Sync on current progress of iteration 9 tasks
 
 **Action Items:**
+
+## Meeting 23
+
+**Date:** February 10th, 2026
+
+**Attendees:**
+
+* Mahad Khattak – 40251021
+* Alexandro Coccimiglio – 40246616
+* Radeef Chowdhury – 40222514 
+* Zineb Alaoui – 40215844
+* Haifaa Janoudi – 40263748 
+* Anthony Anania – 40211167 
+* Hawa-Afnane Said – 40263400 
+
+**Absent:** 
+* Marchelino Habchi – 40259668 
+* Patrick Fuoco - 40228908
+* Jonathan Della Penta - 40128210
+* Alexandre Payumo - 40249777 
+
+**Note taker:**
+*Haifaa Janoudi – 40263748 
+
+**Notes:**
+* Reviewed and consolidated the planned feature updates and registration/security improvements for Release 3.
+
+* Labels & badges: Add item badges such as allergen-free, halal, kosher to improve clarity for users.
+
+* Photos: Upgrade the backend photo component to support a larger photo library and bigger/clearer photo viewing.
+
+* Document submission (registration): Fix the document upload/submission step during registration.
+
+* Registration password security: Add stronger password requirements and enforcement.
+
+* Language preferences: Verify that language preferences are correctly applied to emails and notifications.
+
+* Restrict sensitive changes: Restrict or control changes to company name and license number.
+
+* Audit logs: Ensure all changes are timestamped and available in admin audit logs.
+
+* Forgot email: Add a feature to handle users who forgot the email they registered with.
+
+* Verification step actions: Add action buttons on the verification step (e.g., Forgot email, Wrong email)
+
+**Action Items:**
+* Implement labels/badges (allergen-free, halal, kosher).
+
+* Upgrade backend photo library to support larger sets + bigger photo viewing.
+
+* Fix document submission during registration.
+
+* Enforce stronger password rules at registration.
+
+* Confirm language preference is applied on emails and notifications.
+
+* Restrict changes to company name and license number.
+
+* Implement admin audit logs with timestamps for all changes.
+
+* Add “forgot email” feature.
+
+* Add verification-step action buttons (“Forgot email”, “Wrong email”).
