@@ -661,7 +661,7 @@
 * Alexandre Payumo - 40249777 
 
 **Note taker:**
-*Haifaa Janoudi – 40263748 
+* Haifaa Janoudi – 40263748 
 
 **Notes:**
 * Reviewed and consolidated the planned feature updates and registration/security improvements for Release 3.
