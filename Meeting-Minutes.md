@@ -736,6 +736,8 @@
 
 **Notes:**
 * Discussed current progress of iteration 11 features
+* Discussed Release 2 grade and what to improve 
 
 **Action Items:**
-* n/a
+* reviewed the assigned tasks
+* took notes of release 2 marking feedback, and applied the improvements for the upcoming iterations
