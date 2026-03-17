@@ -721,6 +721,7 @@
 **Date:** February 24th, 2026
 
 **Attendees:**
+
 * Alexandre Payumo - 40249777 
 * Marchelino Habchi – 40259668 
 * Mahad Khattak – 40251021
@@ -748,6 +749,7 @@
 **Date:** March 3rd, 2026
 
 **Attendees:**
+
 * Alexandre Payumo - 40249777 
 * Marchelino Habchi – 40259668 
 * Mahad Khattak – 40251021
