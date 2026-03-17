@@ -719,6 +719,7 @@
 ## Meeting 25
 
 **Date:** February 24th, 2026
+
 **Attendees:**
 * Alexandre Payumo - 40249777 
 * Marchelino Habchi – 40259668 
@@ -745,6 +746,7 @@
 ## Meeting 26
 
 **Date:** March 3rd, 2026
+
 **Attendees:**
 * Alexandre Payumo - 40249777 
 * Marchelino Habchi – 40259668 
@@ -773,6 +775,7 @@
 ## Meeting 27
 
 **Date:** March 10th, 2026
+
 **Attendees:**
 * Alexandre Payumo - 40249777 
 * Mahad Khattak – 40251021
