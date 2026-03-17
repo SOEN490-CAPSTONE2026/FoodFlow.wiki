@@ -777,6 +777,7 @@
 **Date:** March 10th, 2026
 
 **Attendees:**
+
 * Alexandre Payumo - 40249777 
 * Mahad Khattak – 40251021
 * Zineb Alaoui – 40215844
