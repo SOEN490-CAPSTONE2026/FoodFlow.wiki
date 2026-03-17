@@ -741,3 +741,60 @@
 **Action Items:**
 * reviewed the assigned tasks
 * took notes of release 2 marking feedback, and applied the improvements for the upcoming iterations
+
+## Meeting 26
+
+**Date:** March 3rd, 2026
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Marchelino Habchi – 40259668 
+* Mahad Khattak – 40251021
+* Hawa-Afnane Said – 40263400 
+* Radeef Chowdhury – 40222514 
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908 
+* Alexandro Coccimiglio – 40246616
+* Jonathan Della Penta - 40128210
+
+**Absent:** 
+* Anthony Anania – 40211167 
+* Haifaa Janoudi – 40263748
+
+**Note taker:**
+* Alexandre Payumo - 40249777
+
+**Notes:**
+* Discussed current progress of iteration 11 features
+* Planned out iteration 12 tasks
+
+**Action Items:**
+* Planned out tasks for iteration 12
+
+## Meeting 27
+
+**Date:** March 10th, 2026
+**Attendees:**
+* Alexandre Payumo - 40249777 
+* Mahad Khattak – 40251021
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908 
+* Alexandro Coccimiglio – 40246616
+* Haifaa Janoudi – 40263748
+
+**Absent:** 
+* Anthony Anania – 40211167
+* Hawa-Afnane Said – 40263400
+* Jonathan Della Penta - 40128210
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+
+**Note taker:**
+* Alexandre Payumo - 40249777
+
+**Notes:**
+* Discussed current progress of iteration 12 features
+* Started prepping for the poster presentation
+
+**Action Items:**
+* Prepping for the poster presentation
+
