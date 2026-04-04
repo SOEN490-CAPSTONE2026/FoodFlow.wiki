@@ -100,4 +100,37 @@ Implemented via `RequestCorrelationFilter`:
 - **Response Headers**: Correlation ID returned to client for debugging
 - **Proxy-Aware**: Handles `X-Forwarded-For` and `X-Real-IP` for accurate IP extraction
 
+### 8. Password Policy Enforcement
+Beyond BCrypt hashing, `PasswordValidator` enforces configurable rules.
+- Minimum length (default: 10)
+- Requires uppercase, lowercase, digits, and special characters
+- Blocks top-100 common passwords
+- Password history: prevents reuse of last N passwords (default: 3)
+
+### 9. Email Verification & Password Reset
+Email Verification `EmailVerificationToken`:
+- UUID token generated on registration, expires after 24 hours
+- Users remain in `PENDING_VERIFICATION` state until verified
+- Resend endpoint: `POST /api/auth/resend-verification-email`
+
+Password Reset (SMS-Based):
+- Three-step flow: `/forgot-password` -> `/verify-reset-code` -> `/reset-password`
+- Reset code expires in 15 minutes
+- Stores in memory with `ConcurrentHashMap`; one-time use only
+
+Change Password:
+- Requires current password verification before accepting new password
+- New password validated against full policy and history
+
+### 10. File Upload Security
+- Image format/size validation before any processing
+- Base64 encoding
+- Fixed prompt template with structured JSON output instructions
+- Error responses are sanitized, no internal details exposed to the client
+
+### 11. Google Calendar Integration
+- Code-for-token exchange using client credentials
+- Refresh tokens stored in the database with expiry tracking
+- Token revocation on calendar disconnect
+
 (Cline helped with the generation of this markdown)
