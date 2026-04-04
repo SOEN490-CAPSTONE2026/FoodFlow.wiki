@@ -18,6 +18,8 @@ Below is the domain model of the overall fuctionality:
 
 <img width="1342" height="650" alt="image" src="https://github.com/user-attachments/assets/bde8dea3-8d38-4254-b6a7-b50d6b002bfd" />
 
+<img width="8192" height="3546" alt="high_level_architecture" src="https://github.com/user-attachments/assets/a5ab3345-20ce-4570-844f-61c041a4c1d5" />
+
 ## Backend
 
 Please open the image below in a new tab
