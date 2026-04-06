@@ -92,19 +92,19 @@ Satisfaction score at least 8 out of 10
 
 ## Analysis
 
-The onboarding tutorial was generally perceived as helpful by participants and most users were able to complete it without difficulty. Several participants mentioned that the tutorial gave them a clear understanding of the platform’s purpose before interacting with the rest of the interface. In particular, participants appreciated that the tutorial quickly explained the concept of donating surplus food and how the platform connects donors with receivers.
+The onboarding tutorial was generally well received by participants and most users were able to complete it quickly without assistance. Participants reported that the tutorial provided a clear introduction to the platform and helped them understand the purpose of FoodFlow before interacting with the rest of the interface.
 
-Many participants stated that they liked the short length of the tutorial and felt that it did not interrupt their workflow. Some participants explicitly mentioned that tutorials on other platforms are often too long and are skipped entirely, whereas the FoodFlow tutorial felt concise enough to read.
+Several users appreciated that the tutorial was short and did not interrupt their workflow. Participants mentioned that long tutorials on other platforms are often skipped entirely, whereas the concise format of the FoodFlow tutorial made them more willing to read through all the steps.
 
-However, several usability observations emerged during the sessions. A few participants mentioned that the tutorial cards were slightly small, which made them harder to read on smaller screens. Increasing the card size or spacing between text elements could improve readability.
+During the testing sessions, however, participants also identified several usability improvements. A common comment was that the tutorial cards appeared slightly small and could benefit from larger text and improved spacing to make them easier to read. Some participants also mentioned that the order of the tutorial steps felt slightly confusing, as certain sections of the platform were introduced before explaining the general structure of the interface.
 
-Participants also commented on the order in which certain features were introduced. For example, some users felt that the tutorial jumped too quickly into the donation workflow before explaining other important sections such as settings or notifications. Participants suggested presenting the overall platform structure first before focusing on specific actions.
+Another recurring observation concerned the Settings section. Participants suggested introducing this section earlier in the tutorial so that new users understand where to configure their account before starting the donation workflow. In addition, some participants noticed the Achievements feature later while exploring the platform but did not remember seeing it explained during onboarding. This created uncertainty about its purpose.
 
-Another point of confusion was the Achievements feature. Some users noticed the achievement icons later while exploring the dashboard but did not recall seeing them explained during the tutorial. This led to uncertainty about what achievements represent or how they are earned.
+One participant also unintentionally clicked the "Skip Tutorial" button early in the process. This indicated that the skip interaction could be triggered too easily and might cause users to miss important onboarding information.
 
-One participant also accidentally clicked the "Skip Tutorial" button early in the process, which required restarting the tutorial during the session. This suggests that the skip option might be too easy to trigger unintentionally.
+All of these issues were addressed in Release 3. The tutorial cards were redesigned with improved layout, larger text, and better spacing to increase readability. The order of tutorial steps was reorganized to better match the natural workflow of the platform. A new step explaining the Achievements feature was added, and the Settings section was introduced earlier in the tutorial sequence. In addition, the interaction for skipping the tutorial was adjusted to reduce the risk of accidental skipping.
 
-Overall, participants agreed that the tutorial was useful and helped them understand how the platform works. The main improvements suggested focused on improving readability, slightly reorganizing the tutorial flow, and adding a clearer explanation of some secondary platform features.
+These improvements ensure that new users receive clearer guidance when first accessing the platform.
 
 # Task 2 Create Donation Using AI
 
@@ -143,27 +143,21 @@ Satisfaction score at least 8 out of 10
 
 ## Analysis
 
-The AI assisted donation creation feature received the most positive feedback among all donor tasks. All participants were able to successfully create and submit a donation using the AI workflow, and most users immediately understood how the feature worked.
+The AI assisted donation creation feature received the most positive feedback from participants. All users were able to successfully generate and submit a donation using the AI workflow, and most participants quickly understood how the feature works.
 
-Participants strongly appreciated the ability to generate a donation description automatically from an image of the food item. Several participants commented that writing descriptions manually would normally be tedious and time consuming, especially in busy environments such as restaurants or cafés. The AI feature was therefore seen as a practical tool that could save time during daily operations.
+Participants strongly appreciated the ability to generate donation descriptions automatically from an image. Several participants explained that writing descriptions manually would be inconvenient in real food service environments where staff often have limited time. The AI feature was therefore perceived as a practical tool that could significantly reduce effort when creating donation listings.
 
-Many participants expressed surprise at how quickly the system generated a structured description of the food item. The automatically generated text was generally considered clear and usable without significant modifications. Several users mentioned that they would likely rely on the AI generated description rather than writing their own.
+Users also reacted positively to the speed at which the system generated the donation information. The automatically generated descriptions were generally clear and required minimal modification.
 
-Despite the overall positive reception, the testing sessions revealed several areas where the AI predictions could be improved. Structured fields generated by the system often required manual adjustments.
+However, the testing sessions revealed several areas where improvements were needed. Structured fields generated by the AI sometimes required manual corrections. For example, the predicted quantity of food often needed to be adjusted because packaging sizes and portion estimates vary widely in real kitchen environments. Units of measurement also required modification in some cases so that they better reflected how the food was stored or packaged.
 
-The most frequently edited field was the quantity of food. Participants explained that estimating quantity from an image can be difficult because packaging and portion sizes vary significantly between restaurants and suppliers. As a result, users typically adjusted the predicted amount to better reflect the actual quantity available for donation.
+Participants also noticed that food category and temperature classifications were occasionally inaccurate or too generic. Some users explained that the classification system could better match how food items are typically categorized in professional kitchens or grocery environments.
 
-Units of measurement were also edited frequently. For example, participants sometimes preferred to express quantities in trays, boxes, or portions rather than generic units generated by the system.
+Another issue raised during testing concerned error handling. When an error occurred during the generation process, the form sometimes cleared previously entered information. Participants found this frustrating because it forced them to re enter data that had already been completed.
 
-Food category predictions were occasionally inaccurate or too broad. Some participants indicated that they would prefer a clearer classification system that better matches how food items are categorized in professional kitchens or grocery environments.
+All of these issues were addressed during Release 3. The AI feature label was renamed from "Create with AI" to "Donate with AI" in order to better reflect the intended action. Improvements were made to the AI prompt structure to generate clearer titles and more accurate predictions for categories, quantities, and temperature classifications. Validation rules were added to improve structured outputs, and the system was updated to preserve form data when errors occur so that users do not lose previously entered information.
 
-Temperature classification also required occasional correction. Some participants noted that foods that appear visually similar may actually require different storage conditions depending on preparation methods.
-
-Another issue reported by several participants was related to error handling. When an error occurred during the process, the form sometimes cleared previously entered information. Participants found this behavior frustrating because it forced them to re enter data that had already been completed.
-
-Despite these issues, every participant indicated that they would prefer using the AI assisted workflow rather than manually creating donation listings. Participants consistently described the feature as useful, time saving, and aligned with the practical needs of food service environments.
-
-Overall, the results suggest that the AI feature already provides significant usability benefits but could be further improved by increasing the accuracy of structured predictions and ensuring that user input is preserved when errors occur.
+Error messages were also improved to make failures easier to understand. These improvements significantly increase the reliability of the AI assisted donation workflow while maintaining the efficiency benefits identified during testing.
 
 # Task 3 Export Impact Dashboard CSV Report
 
@@ -199,21 +193,24 @@ Users should be able to understand the exported report structure easily
 
 ## Analysis
 
-Participants were able to locate and use the CSV export functionality quickly, and all users successfully generated the report during the testing session. The average completion time of approximately 23 seconds indicates that the export feature itself is easy to access and execute.
+Participants were able to successfully locate and use the export functionality, and all users generated the report within a short amount of time. The average completion time of approximately 23 seconds indicates that the export mechanism itself is efficient and easy to access.
 
-However, once participants opened the exported file, several usability issues became apparent. Many participants mentioned that the report did not immediately communicate the meaning of the data presented. Some users initially struggled to understand what the different numerical values represented without additional context.
+However, once participants opened the exported file, several usability concerns became apparent. Many users reported that the structure of the CSV file was not immediately clear and required some effort to interpret. While the data was present, the formatting made the report difficult to read at first glance.
 
-One common observation was that the formatting of the CSV file made it difficult to read. Participants noted that numerical values were not aligned clearly, which made scanning the report visually more difficult. Some rows also appeared inconsistent in spacing and formatting, which reduced readability.
+Participants frequently mentioned that numerical values appeared misaligned, which made the report harder to scan visually in spreadsheet software. Some columns also appeared inconsistent in formatting, which reduced readability.
 
-Participants also mentioned that the report lacked explanatory information. For example, several users suggested that adding a short description of each metric or a header explaining the purpose of the report would make the data easier to interpret.
+Another common observation was that the report lacked contextual information explaining the meaning of the data. Several participants suggested including metadata such as the report generation date, a clear title, and the platform name so that the exported document could be understood immediately without additional explanation.
 
-Another recurring comment was related to the visual presentation of the file. Participants felt that the exported report looked unfinished or informal. Several users suggested that adding basic branding elements, such as the FoodFlow name or report title, would make the document appear more professional.
+Participants also commented that the exported file looked unfinished because it did not include any branding or visual identifiers related to the FoodFlow platform. Adding a structured header and clearer column labels was suggested to make the report appear more professional and easier to understand.
 
-Two participants initially looked for the export functionality in the settings section rather than on the dashboard. This suggests that the feature location may not be immediately intuitive for new users.
+During the testing sessions, two participants initially searched for the export functionality in the Settings section instead of the dashboard, suggesting that the discoverability of the feature could be improved.
 
-Participants also recommended adding contextual metadata such as the export date, the donor account name, or a short explanation of the impact metrics included in the report.
+All of these issues were addressed during Release 3. The export system was improved to generate better structured reports with clearer column headers, aligned numerical values, and consistent formatting. Metadata fields such as the report generation date and platform name were added to provide additional context.
 
-Overall, while the export feature itself functioned efficiently, the usability of the exported report could be significantly improved by enhancing formatting, improving alignment, adding contextual information, and presenting the data in a clearer structure.
+In addition to improving the CSV export, a **PDF export option was introduced**. This allows users to generate a formatted report that is easier to read and share without requiring spreadsheet software. The PDF format also makes it easier for organizations to attach the report to internal documentation or share it with partners and stakeholders.
+
+Branding elements and clearer report headers were also added to improve the professional appearance of exported documents. These improvements significantly increase the usability and clarity of the reporting feature while maintaining the efficiency of the export process.
+
 # Integration of Feedback and Iterative Improvements
 
 In addition to the predefined tasks participants were encouraged to share general feedback about the platform interface and usability during the testing sessions.
