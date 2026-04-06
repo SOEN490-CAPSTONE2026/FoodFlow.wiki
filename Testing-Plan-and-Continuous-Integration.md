@@ -148,6 +148,11 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 5. **Run tests** – Executes `npm test` in the `frontend` directory to run automated test suites.
 
+6. **Generate coverage report** – Jest automatically generates coverage reports during test execution.
+
+- **Upload coverage artifacts** – Stores coverage HTML reports for later review.
+
+
 ***
 
 ### 3. Prometheus & Grafana Job
