@@ -12,7 +12,7 @@ Administrator tasks
 
 This structure allowed the platform to be evaluated from multiple perspectives while ensuring that each role’s main responsibilities were properly tested.
 
-# Donor User Acceptance Testing
+# Donor - UAT
 
 ## Methodology
 
