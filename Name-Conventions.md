@@ -8,12 +8,36 @@ We follow these naming conventions based on the technology stack being used:
 
 Reference: https://www.oracle.com/java/technologies/javase/codeconventions-namingconventions.html
 
+DTOs (Data Transfer Objects):
+
+Request DTOs: *Request suffix (e.g., ClaimRequest, RegisterDonorRequest)
+Response DTOs: *Response suffix (e.g., ClaimResponse, SurplusResponse)
+Location: com.example.foodflow.model.dto package
+
+Test Files:
+
+- Unit test classes: `*Test.java` (e.g., `ClaimServiceTest.java`)
+- Integration test classes: `*IntegrationTest.java` (e.g., `AuthIntegrationTest.java`)
+- Test package structure mirrors main code structure (e.g., `src/test/java/com/example/foodflow/service/`)
+
+Package Organization:
+
+- Controllers: `controller/` (with specialized subpackages like `controller/admin/`)
+- Services: `service/` (with subpackages for features like `service/calendar/`)
+- Repositories: `repository/`
+- Helper classes: `helpers/`
+- Interceptors: `interceptor/`
+- WebSocket handlers: `websocket/`
+- Security: `security/`
+
+
 ## JavaScript (Frontend - React)
 - Components: PascalCase
 - Functions, hooks, and variables: camelCase
 - Constants: ALL_CAPS_WITH_UNDERSCORES
 
 Reference: https://github.com/airbnb/javascript
+
 
 ## Branch Naming & Commit Messages
 
