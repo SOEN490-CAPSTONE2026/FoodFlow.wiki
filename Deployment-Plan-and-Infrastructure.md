@@ -143,7 +143,7 @@ Ultimately, this structured yet flexible release approach ensures that by the ti
 
 The **FoodFlow** application is deployed on **[Railway](https://railway.app/)**, a cloud platform that automates builds, deployments, and database hosting.
 
-It can be accessed here: https://foodflow-org.up.railway.app/
+It can be accessed here: http://foodflow-app.com/
 
 To maintain greater control over what is deployed, a dedicated branch named **`deployment-cd`** is used for Continuous Deployment (CD).
 
