@@ -38,9 +38,13 @@ The table also shows the **equivalent professional cost** using a conservative *
 | **UI/UX & Frontend Enhancements** | Dashboards, navigation, help | Layouts, responsive UI, language switcher preparation, component tests | ≈ 160 | $4,800 | PRs #43, #57, #316 |
 | **Documentation & Wiki** | Architecture, testing, UAT | Diagrams, testing plan, deployment docs, risks, budget documentation | ≈ 80 | $2,400 | Issues #294–#310 |
 | **Bug Fixes & Refactors** | Various | Bug fixes, migration fixes, validation updates, code cleanup | ≈ 100 | $3,000 | PRs #255–#271 |
+| **Gamification & Achievement System** | Epic #320 (stories listed as #491-1 … #491-7 in epic) | Achievement schema, points engine, badge unlock logic, dashboards (donor/receiver), achievements page + leaderboard, notifications, tests | ≈ 200 | $6,000 | Epic #320 |
+| **Donation AI Automation (Matching / Scheduling / Categorization)** | Epic #381 (2 sub-issues referenced on epic) | AI matching + recommendations design, integrate model/API, store AI actions, backend endpoints, frontend UI for suggestions, tests | ≈ 120 | $3,600 | Epic #381 |
+| **SEO + Production Deployment** | #421, #422, #423 | robots.txt + sitemap + canonical/meta + noindex, Search Console verification, GA4 integration + event tracking + docs, production readiness validation | ≈ 30 | $900 | Epic #421; Stories #422, #423 |
+| **Platform Monetization** | #434, #435, #436 | Stripe/payment infrastructure, webhooks, invoices/refunds, payment history UI; “Donate Now” UX, donation stats/history, badges, impact metrics, QA/testing | ≈ 70 | $2,100 | Epic #434; Stories #435, #436 |
 
-**Total Estimated Development Time:** **≈ 1,970 hours**  
-**Equivalent Professional Cost (@ $30/hr):** **≈ $59,100 CAD**
+**Total Estimated Development Time:** **≈ 2,320 hours**  
+**Equivalent Professional Cost (@ $30/hr):** **≈ $69,600 CAD**
 
 > This estimate reflects **productive engineering time only** and is intentionally conservative.
 
