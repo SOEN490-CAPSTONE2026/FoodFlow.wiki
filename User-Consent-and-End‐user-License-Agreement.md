@@ -10,14 +10,19 @@ By registering and using FoodFlow, you explicitly consent to the following:
 
 | Topic | Details |
 |---|---|
-| **Data Collection & Use** | Collected only to enable donation coordination and improve system functionality. |
-| **Storage & Security** | Stored in a PostgreSQL database. Passwords are hashed and never stored in plain text. Access is restricted and monitored. |
-| **Transparency & Limited Use** | Data will *not* be shared with third parties for marketing or unrelated purposes. Aggregate or anonymized data may be used for analytics. |
-| **Withdrawal of Consent** | Users may delete their account at any time. Upon request, all personal data is permanently removed within a reasonable period. |
+| **Data Collection & Use** | User data (name, email, business info, donation records, transaction history, message content, uploaded images, gamification activity, referral data, etc.) is collected only to enable donation coordination, facilitate payments, enable communication, and improve system functionality. |
+| **Storage & Security** | Stored in a PostgreSQL database. Passwords are hashed and never stored in plain text. Payment credentials are not stored directly by FoodFlow — they are securely managed by Stripe. Access to all data is restricted and monitored. |
+| **Transparency & Limited Use** | Data will *not* be shared with third parties for marketing or unrelated purposes. Aggregate or anonymized data may be used for analytics. Certain data is shared with third-party service providers solely to deliver platform features (see Third-Party Services below). |
+| **Third-Party Services** | FoodFlow integrates with the following providers. By using relevant features, you consent to data being processed under their own privacy policies: **Stripe** (payments), **Google Calendar** (optional OAuth integration), **Brevo/Sendinblue** (transactional emails), **Google Maps** (donation location display). |
+| **Withdrawal of Consent** | Users may delete their account at any time. Upon request, all personal data is permanently removed within a reasonable period. Google Calendar integration can be disconnected at any time via account settings. |
 | **Accuracy of Information** | Users must provide accurate and updated information to ensure reliable food redistribution. |
 | **Food Safety Responsibility** | Donors are responsible for complying with local food safety laws and ensuring donations are safe for consumption. FoodFlow acts solely as an intermediary. |
-| **Legal Compliance** | Users agree to comply with all applicable laws and regulations governing food handling, donation, and transportation. |
-| **Platform Monitoring & Enforcement** | Administrators may monitor platform activity through an internal admin dashboard to ensure compliance, investigate misuse, and maintain system integrity. |
+| **Legal Compliance** | Users agree to comply with all applicable laws and regulations governing food handling, donation, transportation, and financial transactions. |
+| **Messaging & Communication** | Messages sent through FoodFlow are stored on FoodFlow servers. Message content must not include illegal, harmful, abusive, or misleading material. Administrators may review flagged content as part of abuse investigations. |
+| **Gamification & Public Data** | Participation in FoodFlow's gamification system (points, badges, achievements) results in activity data being tracked. Leaderboard standings — which may include organization names and impact statistics — are displayed publicly to other platform users. |
+| **Image & File Uploads** | Users who upload images (e.g., donation photos) grant FoodFlow a limited license to store and display those images on the platform. Uploaded content must not violate any applicable laws or third-party rights. |
+| **AI-Powered Features** | FoodFlow uses AI-driven recommendation and matching features. User activity and donation data may be used to generate personalized suggestions. No personally identifiable information is shared externally for AI processing. |
+| **Platform Monitoring & Enforcement** | Administrators may monitor platform activity — including via an internal admin dashboard, audit logs, and user reports — to ensure compliance, investigate misuse, and maintain system integrity. Users may report other users for violations via the built-in reporting feature. |
 
 ---
 
@@ -65,11 +70,17 @@ Users may **not**:
 - Reverse-engineer or decompile the software.
 - Sell, sublicense, or distribute FoodFlow without written authorization.
 - Use the platform for unlawful or misleading activities.
+- Use the messaging system to send spam, harassment, or abusive content.
+- Attempt to manipulate the gamification system (points, badges, leaderboards) through fraudulent activity.
+- Conduct automated scraping, data harvesting, or unauthorized API access.
 
 ### Limitation of liability
 - The software is provided **"as is"** without warranty.
 - The FoodFlow team and Concordia University are not liable for any damages, data loss, or incidents resulting from misuse of the system.
 - FoodFlow does not guarantee the quality, safety, or suitability of donated food and assumes no responsibility for food handling, storage, transport, or consumption.
+- FoodFlow is not liable for payment failures, disputes, or issues arising from third-party payment processing by Stripe.
+- FoodFlow is not responsible for the accuracy, completeness, or reliability of AI-generated recommendations.
+- FoodFlow is not responsible for service interruptions or data loss caused by third-party integrations (Stripe, Google Calendar, Brevo, Google Maps).
 
 ### Termination
 Access or license may be terminated without notice if:
@@ -105,5 +116,5 @@ When referencing or reusing FoodFlow, include the following:
 
 ## 6. Linked Documents
 
-- [Signed IP Opt-Out (Annex A – VPRGS-9)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/admin/VPRGS-9-Annex-A-4_signed.pdf)
+- [Signed IP Opt-Out (Annex A – VPRGS-9)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/VPRGS-9-Annex-A-4_signed.pdf)
 - [MIT License](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/LICENSE)
