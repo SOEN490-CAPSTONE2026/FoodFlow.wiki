@@ -38,6 +38,24 @@ Package Organization:
 
 Reference: https://github.com/airbnb/javascript
 
+Test Files:
+
+- Test files located in `__tests__/` directories alongside components
+- Test file naming: `ComponentName.test.js` (e.g., `SurplusFormModal.test.js`)
+- Mock files in `__mocks__/` directories
+
+Component Organization:
+
+- Feature-based folders (e.g., `components/DonorDashboard/`, `components/AdminDashboard/`)
+- Shared components in `components/shared/`
+- UI components in `components/ui/`
+- Test files co-located with components: `ComponentName/_tests_/ComponentName.test.js`
+
+Context & Hooks:
+
+- Contexts: PascalCase with `Context` suffix (e.g., `AuthContext`, `TimezoneContext`)
+- Custom hooks: camelCase starting with `use` prefix (e.g., `useGamification`, `useCalendarSync`)
+
 
 ## Branch Naming & Commit Messages
 
