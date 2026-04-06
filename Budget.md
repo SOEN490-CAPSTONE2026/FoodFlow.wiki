@@ -69,13 +69,13 @@ As a result, **only 50–65% of paid time is typically productive engineering wo
 
 Using a standard **60% productivity assumption** (Sommerville, 2016; Boehm et al., 2000):
 
-- Productive engineering time: ≈ **1,950 hours**  
+- Productive engineering time: ≈ **2,320 hours**  
 - Equivalent paid hours:  
-Equivalent paid hours = 1,950 / 0.60 ≈ 3,250 paid hours
+Equivalent paid hours = **2,320 / 0.60 ≈ 3,867 paid hours**
 
 At **$30 CAD/hour**, this already yields:
 
-- **≈ $97,500 CAD** in paid development time
+- **≈ $116,000 CAD** in paid development time
 
 ### Role-Based Cost Structure
 
@@ -88,9 +88,9 @@ Professional teams include multiple roles with different rates:
 - project management  
 - DevOps and infrastructure support  
 
-Using a **conservative blended rate** of **$40–45 CAD/hour** for the same ~3,250 paid hours results in:
+Using a **conservative blended rate** of **$40–45 CAD/hour** for the same ~3,867 paid hours results in:
 
-- **≈ $130,000 – $145,000 CAD** in development cost
+- **≈ $155,000 – $174,000 CAD** in development cost
 
 ### Non-Development Professional Costs
 
@@ -180,8 +180,8 @@ This section estimates the **value of FoodFlow if built by paid professionals**,
 - **Team:** 11 students  
 - **Duration:** September–April (~8 months)  
 - **Required workload:** 11.25 hrs/week/student  
-- **Total effort:** ≈ 2,600 person-hours  
-- **Estimated productive work:** ≈ **1,950 hours**
+- **Total effort:** ≈ **2,600 person-hours**  
+- **Estimated productive work:** ≈ **2,320 hours**
 
 ---
 
@@ -189,13 +189,13 @@ This section estimates the **value of FoodFlow if built by paid professionals**,
 
 When realistic productivity, role diversity, and mandatory professional overhead are included:
 
-- **Adjusted paid development cost:** ≈ **$130,000 – $145,000 CAD**  
+- **Adjusted paid development cost:** ≈ **$155,000 – $174,000 CAD**  
 - **Security, legal, compliance, insurance:** ≈ **$50,000 – $60,000 CAD**  
 - **Contingency and launch overhead:** ≈ **$15,000 – $20,000 CAD**
 
 ### Total Professional Project Value
 
-**≈ $210,000 – $230,000 CAD**, which aligns with the original **$223,000 CAD** estimate for a full professional delivery.
+**≈ $220,000 – $250,000 CAD**, which aligns with the previously estimated **≈ $223,000 CAD** range for a full professional delivery.
 
 ---
 
@@ -207,6 +207,5 @@ When realistic productivity, role diversity, and mandatory professional overhead
 
 ## References
 
-1. Sommerville, I. (2016). *Software Engineering* (10th ed.). Pearson Education.
+1. Sommerville, I. (2016). *Software Engineering* (10th ed.). Pearson Education.  
 2. Boehm, B., Abts, C., Brown, A. W., Chulani, S., Clark, B. K., Horowitz, E., Madachy, R., Reifer, D., & Steece, B. (2000). *Software Cost Estimation with COCOMO II*. Prentice Hall.
-
