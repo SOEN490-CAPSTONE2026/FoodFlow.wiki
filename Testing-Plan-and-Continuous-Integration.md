@@ -152,10 +152,34 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 7. **Upload coverage artifacts** – Stores coverage HTML reports for later review.
 
+***
+### 3. Backend Job
+
+__Purpose:__ Test the backend application.\
+__Depends on:__ `setup`\
+__Runs on:__ `ubuntu-latest`
+
+__Steps:__
+
+1. __Checkout code__ – Fetches the repository code.
+
+2. __Set up Java (JDK 17)__ – Configures Java environment for Spring Boot.
+
+3. __Set up PostgreSQL__ – Starts PostgreSQL container for integration tests.
+
+4. __Cache Maven dependencies__ – Uses `~/.m2/repository` caching to speed up builds.
+
+5. __Run backend tests__ – Executes `mvn clean test` to run unit and integration tests.
+
+6. __Generate coverage report__ – Runs `mvn jacoco:report` to create coverage documentation.
+
+7. __Upload coverage artifacts__ – Stores JaCoCo HTML reports for later review.
+
+8. __Verify coverage threshold__ – Ensures minimum 80% coverage is met (build fails if below threshold).
 
 ***
 
-### 3. Prometheus & Grafana Job
+### 4. Prometheus & Grafana Job
 **Purpose:** Validate the monitoring stack (Prometheus and Grafana) using Docker.   
 **Runs on:** `ubuntu-latest`   
 **Steps:**
@@ -179,6 +203,9 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 ### Key Features
 * **Multi-job pipeline:** Separates setup, testing, and monitoring steps for clarity and modularity.
 * **npm caching:** Speeds up builds by reusing cached dependencies.
+* __Maven caching:__ Speeds up backend builds by caching dependencies.
+- __Parallel test execution:__ Backend tests run concurrently for faster feedback.
+- __Automatic retry:__ Flaky tests are automatically retried once to reduce false negatives.
 * **Docker-based monitoring validation:** Ensures Prometheus and Grafana configurations are functional
 * **Health checks:** Loops confirm that containers are healthy before continuing.
 
