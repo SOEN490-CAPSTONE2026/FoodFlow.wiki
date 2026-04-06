@@ -1,4 +1,232 @@
 # Release 3 UAT
+
+User Acceptance Testing (UAT) for Release 3 focused on evaluating the usability of the FoodFlow platform through real interactions with potential users. While earlier testing phases focused mainly on verifying that the main workflows of the platform were functional, this phase aimed to evaluate how real users interact with the platform after several iterations of improvements and feature additions.
+
+The objective of this testing phase was to determine whether users could successfully perform the core tasks required to interact with the system while also collecting feedback about usability, interface clarity, and workflow efficiency.
+
+For this release, testing scenarios were organized according to the different roles present in the platform. Tasks were separated into three categories:
+
+Donor tasks  
+Receiver tasks  
+Administrator tasks  
+
+This structure allowed the platform to be evaluated from multiple perspectives while ensuring that each role’s main responsibilities were properly tested.
+
+# Donor User Acceptance Testing
+
+## Methodology
+
+The donor testing phase evaluated how individuals working in food service environments interact with the FoodFlow platform when performing common donation related tasks.
+
+User testing sessions were conducted with 10 participants working in the food service industry. Participants included restaurant employees, café workers, supermarket staff, and food vendors. These individuals frequently deal with surplus food in their daily work and therefore represent realistic users of the platform.
+
+Testing was conducted through guided sessions using direct observation instead of remote testing links. This approach was chosen because it allowed the researcher to observe how participants actually interacted with the platform while performing the tasks.
+
+Direct observation made it possible to identify moments where users hesitated, struggled to locate features, or misunderstood elements of the interface. Participants were also encouraged to share their thoughts while performing the tasks, which provided useful qualitative insights about the user experience.
+
+Another advantage of this approach was that feedback could be collected immediately after each task while the interaction was still fresh in the participant’s mind. This helped capture practical suggestions based on the participants’ real work environments in the food service industry.
+
+Each testing session lasted between 5 and 15 minutes depending on the participant’s familiarity with digital tools and the time needed to complete the tasks. The average session duration was approximately 9 minutes.
+
+Although the number of participants was limited, usability research shows that even small sample sizes are sufficient to identify most usability issues during early stage product evaluation. The goal of this testing phase was therefore to identify usability barriers and gather practical feedback rather than produce statistically generalizable results.
+
+## Metrics Collected
+
+The following metrics were recorded during the testing sessions.
+
+Task success rate  
+Percentage of users who completed the task successfully
+
+Completion time  
+Time required for participants to complete each task
+
+Satisfaction score  
+Participant rating of the feature on a scale from 1 to 10
+
+Manual corrections  
+Number of edits required after AI generated outputs for the AI donation task
+
+These metrics allowed both quantitative performance evaluation and qualitative usability feedback to be collected.
+
+# Donor Tasks Evaluated
+
+Participants were asked to complete three tasks designed to represent realistic donor interactions with the platform.
+
+| Scenario | Description |
+|--------|--------|
+| Tutorial | Complete the onboarding tutorial for donors |
+| Create Donation with AI | Create a donation using the AI assistant |
+| CSV Export | Export impact dashboard data using the export functionality |
+
+# Task 1 Tutorial
+
+## Test Scenario
+
+Participants accessed the platform as first time donors and completed the onboarding tutorial that introduces the main platform features and navigation.
+
+The goal of this task was to determine whether the tutorial helps new donors understand the platform before attempting to create donations.
+
+## Test Cases
+
+Start the onboarding tutorial
+
+Navigate through the tutorial cards
+
+Understand the main platform features explained in the tutorial
+
+Complete the tutorial without assistance
+
+## Success Criteria
+
+Completion rate at least 85 percent  
+Completion time less than 1 minute  
+Satisfaction score at least 8 out of 10
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 37.12 seconds |
+| Success rate | 90 percent |
+| Satisfaction score | 8.7 / 10 |
+
+## Analysis
+
+The onboarding tutorial was generally perceived as helpful by participants and most users were able to complete it without difficulty. Several participants mentioned that the tutorial gave them a clear understanding of the platform’s purpose before interacting with the rest of the interface. In particular, participants appreciated that the tutorial quickly explained the concept of donating surplus food and how the platform connects donors with receivers.
+
+Many participants stated that they liked the short length of the tutorial and felt that it did not interrupt their workflow. Some participants explicitly mentioned that tutorials on other platforms are often too long and are skipped entirely, whereas the FoodFlow tutorial felt concise enough to read.
+
+However, several usability observations emerged during the sessions. A few participants mentioned that the tutorial cards were slightly small, which made them harder to read on smaller screens. Increasing the card size or spacing between text elements could improve readability.
+
+Participants also commented on the order in which certain features were introduced. For example, some users felt that the tutorial jumped too quickly into the donation workflow before explaining other important sections such as settings or notifications. Participants suggested presenting the overall platform structure first before focusing on specific actions.
+
+Another point of confusion was the Achievements feature. Some users noticed the achievement icons later while exploring the dashboard but did not recall seeing them explained during the tutorial. This led to uncertainty about what achievements represent or how they are earned.
+
+One participant also accidentally clicked the "Skip Tutorial" button early in the process, which required restarting the tutorial during the session. This suggests that the skip option might be too easy to trigger unintentionally.
+
+Overall, participants agreed that the tutorial was useful and helped them understand how the platform works. The main improvements suggested focused on improving readability, slightly reorganizing the tutorial flow, and adding a clearer explanation of some secondary platform features.
+
+# Task 2 Create Donation Using AI
+
+## Test Scenario
+
+Participants created a donation using the AI assisted donation creation feature. The system generates a donation description automatically based on an uploaded image of the food item.
+
+The goal of this task was to evaluate whether the AI feature simplifies the donation creation process and reduces the effort required from donors.
+
+## Test Cases
+
+Open the donation creation interface
+
+Upload an image of a food item
+
+Generate donation information using the AI assistant
+
+Review and edit the generated content
+
+Submit the donation successfully
+
+## Success Criteria
+
+Completion rate at least 90 percent  
+Completion time less than 2 minutes  
+Satisfaction score at least 8 out of 10
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 1 minute 20 seconds |
+| Success rate | 100 percent |
+| Satisfaction score | 7.9 / 10 |
+| Average manual corrections | 4.2 edits per donation |
+
+## Analysis
+
+The AI assisted donation creation feature received the most positive feedback among all donor tasks. All participants were able to successfully create and submit a donation using the AI workflow, and most users immediately understood how the feature worked.
+
+Participants strongly appreciated the ability to generate a donation description automatically from an image of the food item. Several participants commented that writing descriptions manually would normally be tedious and time consuming, especially in busy environments such as restaurants or cafés. The AI feature was therefore seen as a practical tool that could save time during daily operations.
+
+Many participants expressed surprise at how quickly the system generated a structured description of the food item. The automatically generated text was generally considered clear and usable without significant modifications. Several users mentioned that they would likely rely on the AI generated description rather than writing their own.
+
+Despite the overall positive reception, the testing sessions revealed several areas where the AI predictions could be improved. Structured fields generated by the system often required manual adjustments.
+
+The most frequently edited field was the quantity of food. Participants explained that estimating quantity from an image can be difficult because packaging and portion sizes vary significantly between restaurants and suppliers. As a result, users typically adjusted the predicted amount to better reflect the actual quantity available for donation.
+
+Units of measurement were also edited frequently. For example, participants sometimes preferred to express quantities in trays, boxes, or portions rather than generic units generated by the system.
+
+Food category predictions were occasionally inaccurate or too broad. Some participants indicated that they would prefer a clearer classification system that better matches how food items are categorized in professional kitchens or grocery environments.
+
+Temperature classification also required occasional correction. Some participants noted that foods that appear visually similar may actually require different storage conditions depending on preparation methods.
+
+Another issue reported by several participants was related to error handling. When an error occurred during the process, the form sometimes cleared previously entered information. Participants found this behavior frustrating because it forced them to re enter data that had already been completed.
+
+Despite these issues, every participant indicated that they would prefer using the AI assisted workflow rather than manually creating donation listings. Participants consistently described the feature as useful, time saving, and aligned with the practical needs of food service environments.
+
+Overall, the results suggest that the AI feature already provides significant usability benefits but could be further improved by increasing the accuracy of structured predictions and ensuring that user input is preserved when errors occur.
+
+# Task 3 Export Impact Dashboard CSV Report
+
+## Test Scenario
+
+Participants located and used the CSV export functionality from the impact dashboard in order to download reporting data from the platform.
+
+The goal of this task was to evaluate whether donors can easily access reporting tools and understand the exported file.
+
+## Test Cases
+
+Locate the export functionality
+
+Export the reporting file
+
+Open the exported file
+
+Review and understand the report structure
+
+## Success Criteria
+
+Completion time less than 30 seconds  
+Satisfaction score at least 8 out of 10  
+Users should be able to understand the exported report structure easily
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 23.22 seconds |
+| Success rate | 100 percent |
+| Satisfaction score | 7.1 / 10 |
+
+## Analysis
+
+Participants were able to locate and use the CSV export functionality quickly, and all users successfully generated the report during the testing session. The average completion time of approximately 23 seconds indicates that the export feature itself is easy to access and execute.
+
+However, once participants opened the exported file, several usability issues became apparent. Many participants mentioned that the report did not immediately communicate the meaning of the data presented. Some users initially struggled to understand what the different numerical values represented without additional context.
+
+One common observation was that the formatting of the CSV file made it difficult to read. Participants noted that numerical values were not aligned clearly, which made scanning the report visually more difficult. Some rows also appeared inconsistent in spacing and formatting, which reduced readability.
+
+Participants also mentioned that the report lacked explanatory information. For example, several users suggested that adding a short description of each metric or a header explaining the purpose of the report would make the data easier to interpret.
+
+Another recurring comment was related to the visual presentation of the file. Participants felt that the exported report looked unfinished or informal. Several users suggested that adding basic branding elements, such as the FoodFlow name or report title, would make the document appear more professional.
+
+Two participants initially looked for the export functionality in the settings section rather than on the dashboard. This suggests that the feature location may not be immediately intuitive for new users.
+
+Participants also recommended adding contextual metadata such as the export date, the donor account name, or a short explanation of the impact metrics included in the report.
+
+Overall, while the export feature itself functioned efficiently, the usability of the exported report could be significantly improved by enhancing formatting, improving alignment, adding contextual information, and presenting the data in a clearer structure.
+# Integration of Feedback and Iterative Improvements
+
+In addition to the predefined tasks participants were encouraged to share general feedback about the platform interface and usability during the testing sessions.
+
+All feedback collected during the testing sessions was implemented during Release 3. Suggestions related directly to the tested tasks were translated into development tasks and integrated into the platform during subsequent iterations. Each improvement was tracked through the project backlog to ensure that the issues identified during testing were addressed.
+
+Some suggestions were not directly related to the specific tasks but instead concerned the layout and usability of the donor dashboard. These suggestions were incorporated into the donor dashboard redesign epic. During this redesign process iterative checks were performed to verify that the proposed changes effectively addressed the usability issues observed during testing.
+
+Future work will focus on collecting feedback from users after they have used the platform over a longer period of time. Observing how users interact with the system in real situations over time will provide deeper insights into workflow efficiency and potential improvements that may not appear during short testing sessions.
+
+The complete UAT report is available at the following link:
+[Report](https://docs.google.com/document/d/1ZUv8_PCYUv29GhUl73NWGMItBNEpmatggLVWX565QQ8/edit?usp=sharing)
+
 # Release 2 UAT
 
 ## Testing Plan and Metrics
