@@ -116,5 +116,5 @@ When referencing or reusing FoodFlow, include the following:
 
 ## 6. Linked Documents
 
-- [Signed IP Opt-Out (Annex A – VPRGS-9)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/VPRGS-9-Annex-A-4_signed.pdf)
+- [Signed IP Opt-Out (Annex A – VPRGS-9)](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/admin/VPRGS-9-Annex-A-4_signed.pdf)
 - [MIT License](https://github.com/SOEN490-CAPSTONE2026/FoodFlow/blob/main/LICENSE)
