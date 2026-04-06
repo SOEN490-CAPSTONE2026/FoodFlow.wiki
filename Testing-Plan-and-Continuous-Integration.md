@@ -150,7 +150,7 @@ The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically 
 
 6. **Generate coverage report** – Jest automatically generates coverage reports during test execution.
 
-- **Upload coverage artifacts** – Stores coverage HTML reports for later review.
+7. **Upload coverage artifacts** – Stores coverage HTML reports for later review.
 
 
 ***
