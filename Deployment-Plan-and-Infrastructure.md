@@ -275,4 +275,4 @@ The following Prometheus alert rules are configured to detect issues automatical
 
 ## 7. Summary
 
-FoodFlow's deployment approach prioritizes **reliability, scalability, and progressive testing**. Containerization ensures consistency across environments, Railway provides automated cloud deployment with daily backups, the CI/CD pipeline enforces code quality and coverage thresholds on every commit, and proactive monitoring with 13 alert rules ensures issues are caught before they impact users — from internal prototype to final April handoff.
+FoodFlow's deployment approach prioritizes **reliability, scalability, and progressive testing**. Containerization ensures consistency across environments, Railway provides automated cloud deployment with daily backups, the CI/CD pipeline enforces code quality and coverage thresholds on every commit, and proactive monitoring with 13 alert rules ensures issues are caught before they impact users.
