@@ -262,6 +262,7 @@ Participants were asked to complete three tasks designed to represent realistic 
 
 Evaluate whether receivers can effectively locate and claim an available donation using the map view and filter functionality within the FoodFlow platform. 
 
+The goal of this task is to observe how easy receivers can claim a donation and how efficiently they used the filters option. 
 
 ## Test Cases
 
@@ -309,6 +310,7 @@ The donation claiming feature was completed successfully by most participants an
 
 Evaluate the usability and clarity of the donor reporting workflow and determine whether receivers can confidently flag a problematic donation or donor interaction through the platform. 
 
+The goal of this task is to observe how fast receivers find the report option and write  a meaningful report in the form. 
 
 ## Test Cases
 
