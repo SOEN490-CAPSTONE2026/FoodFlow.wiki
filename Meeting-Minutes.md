@@ -804,3 +804,98 @@
 **Action Items:**
 * Prepping for the poster presentation
 
+## Meeting 28
+
+**Date:** March 17th, 2026
+
+**Attendees:**
+
+* Alexandre Payumo - 40249777 
+* Mahad Khattak – 40251021
+* Zineb Alaoui – 40215844
+* Patrick Fuoco - 40228908 
+* Haifaa Janoudi – 40263748
+* Jonathan Della Penta - 40128210
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+
+**Absent:** 
+* Anthony Anania – 40211167
+* Hawa-Afnane Said – 40263400
+* Alexandro Coccimiglio – 40246616
+
+**Note taker:**
+* Haifaa Janoudi – 40263748
+
+**Notes:**
+* Discussed current progress of iteration 12 features
+* Finalized preparing for the poster presentation
+* Discussed the poster design
+
+**Action Items:**
+* Finalize iteration 12 tasks
+
+
+## Meeting 28
+
+**Date:** March 24th, 2026
+
+**Attendees:**
+
+* Alexandre Payumo - 40249777 
+* Mahad Khattak – 40251021
+* Zineb Alaoui – 40215844
+* Haifaa Janoudi – 40263748
+* Jonathan Della Penta - 40128210
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+* Hawa-Afnane Said – 40263400
+* Alexandro Coccimiglio – 40246616
+
+**Absent:** 
+* Anthony Anania – 40211167
+* Patrick Fuoco - 40228908 
+
+**Note taker:**
+* Haifaa Janoudi – 40263748
+
+**Notes:**
+* finalized the project and closed issues
+* Assigned documentation tasks for last release
+
+
+**Action Items:**
+* Finish assigned documentation
+
+## Meeting 29
+
+**Date:** March 31st, 2026
+
+**Attendees:**
+
+* Alexandre Payumo - 40249777 
+* Mahad Khattak – 40251021
+* Zineb Alaoui – 40215844
+* Haifaa Janoudi – 40263748
+* Jonathan Della Penta - 40128210
+* Radeef Chowdhury – 40222514 
+* Marchelino Habchi – 40259668 
+* Hawa-Afnane Said – 40263400
+* Alexandro Coccimiglio – 40246616
+* Patrick Fuoco - 40228908 
+
+**Absent:** 
+* Anthony Anania – 40211167
+
+
+**Note taker:**
+* Haifaa Janoudi – 40263748
+
+**Notes:**
+* Discussed final presentation recording tasks and assigned them
+* Highlighted release 2 grading comments to solve them
+* Concluded the project, last meeting for capstone 
+
+
+**Action Items:**
+* Record presentation and close assigned issues 
