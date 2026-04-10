@@ -31,16 +31,8 @@ Every year, **40% of all food produced globally goes to waste**, amounting to **
 **Frontend Team – Haifaa, Zineb, Hawa**  
 Builds the user interface with React, ensures responsive and accessible design.
 
-**Backend Team – Mahad, Patrick, Radeef, John**  
+**Backend Team – Alex P., Radeef, Mahad, Patrick, Radeef, John, Marchelino, Anthony, Alexandro C.**  
 Implements business logic in Spring Boot, designs REST APIs, and manages database performance.
-
-**Integration / API Gateway Team – Marchelino, Anthony, Alexandro C.**  
-Handles communication between frontend and backend using a unified API Gateway pattern.
-
-**Security Team – Alex P., Radeef**  
-Manages authentication, data protection, and compliance.
-
-*Note: Roles are flexible and may evolve throughout development. Zineb and Patrick will take lead on the AI component in later phases.*
 
 ---
 
