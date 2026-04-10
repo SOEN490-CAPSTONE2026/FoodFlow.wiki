@@ -776,8 +776,6 @@ Workflows:
 ### GitHub Actions Workflow
 ┌─────────────────────────────────────────────────────────────┐ │ GitHub Push/PR │ │ (main or cicd branch) │ └────────────────────┬────────────────────────────────────────┘ │ ▼ ┌─────────────────────────────────────────────────────────────┐ │ SETUP JOB │ │ • Checkout code │ │ • Setup Node.js 20.x │ │ • Cache npm dependencies │ │ • Install frontend dependencies │ └────────────────────┬────────────────────────────────────────┘ │ ┌───────────┴───────────┬─────────────────────┐ │ │ │ ▼ ▼ ▼ ┌─────────────────┐ ┌──────────────────┐ ┌──────────────────┐ │ FRONTEND JOB │ │ BACKEND JOB │ │ MONITORING JOB │ │ │ │ │ │ │ │ • Run Jest tests│ │ • Setup Java 17 │ │ • Start Docker │ │ • Test coverage │ │ • Setup Maven │ │ • Run Prometheus │ │ • 80% minimum │ │ • Run JUnit tests│ │ • Run Grafana │ │ • Payment tests │ │ • JaCoCo 80% min │ │ • Health checks │ │ • i18n tests │ │ • Parallel (4x) │ │ • Alert rules │ │ │ │ • Payment tests │ │ │ │ │ │ • AI mock tests │ │ │ └────────┬────────┘ └────────┬─────────┘ └────────┬─────────┘ │ │ │ └────────────────────┴─────────────────────┘ │ ▼ ┌───────────────────────┐ │ All tests pass? │ └───────┬───────────────┘ │ Yes │ No ┌───────┴────────┐ ▼ ▼ ┌──────────────┐ ┌──────────┐ │ SUCCESS │ │ FAILURE │ │ ✅ Build │ │ ❌ Stop │ │ passes │ │ CI/CD │ └──────────────┘ └──────────┘
 
-```javascript
-
 ---
 
 ## Team Learning & Expertise
