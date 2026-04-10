@@ -12,6 +12,9 @@ Administrator tasks
 
 This structure allowed the platform to be evaluated from multiple perspectives while ensuring that each role’s main responsibilities were properly tested.
 
+
+
+
 # Donor - UAT
 
 ## Methodology
@@ -210,6 +213,204 @@ All of these issues were addressed during Release 3. The export system was impro
 In addition to improving the CSV export, a **PDF export option was introduced**. This allows users to generate a formatted report that is easier to read and share without requiring spreadsheet software. The PDF format also makes it easier for organizations to attach the report to internal documentation or share it with partners and stakeholders.
 
 Branding elements and clearer report headers were also added to improve the professional appearance of exported documents. These improvements significantly increase the usability and clarity of the reporting feature while maintaining the efficiency of the export process.
+
+# Receiver - UAT
+
+## Methodology
+
+User Acceptance Testing was conducted with 10 participants working in or with food-receiving organizations, including food bank volunteers, shelter staff, community kitchen workers, and non-profit coordinators. These individuals are often responsible for sourcing and collecting surplus food and would therefore likely interact with the platform in real-world scenarios. 
+ 
+Testing was conducted through guided sessions, during which participants were asked to complete predefined tasks on the FoodFlow platform. These tasks included claiming a donation using the map and filter features, reporting a donor through the trust and safety workflow, and submitting feedback through the platform's engagement system. 
+ 
+During each session, participants interacted with the platform while the researcher observed their actions and recorded usability metrics manually. Task completion time was measured using a timer, and task success or errors were noted during the interaction. In addition, participants were encouraged to share their feedback while using the platform, and short follow-up questions were asked after each task to capture their perception of the interface and feature usefulness. 
+ 
+Each session lasted between 5 and 15 minutes, depending on the participant's familiarity with digital tools and the time taken to complete the tasks. The average session duration was approximately 10.4 minutes. This approach allowed both quantitative metrics (such as completion time and task success rate) and qualitative insights (participant feedback and observed usability issues) to be collected in a realistic usage context. 
+ 
+Although the number of participants was limited, usability research indicates that small sample sizes are sufficient to identify most usability issues during early-stage product evaluation. The objective of this testing phase was therefore to identify major usability barriers and gather practical feedback from real users rather than achieve statistical generalization. 
+ 
+To ensure consistency across participants, all sessions followed the same testing procedure and task order, and participants were provided with identical instructions before beginning the evaluation. 
+ 
+
+
+## Metrics Collected
+
+The following metrics were recorded during the testing sessions.
+
+**Task success rate:** Percentage of users who completed the task successfully
+
+**Completion time:** Time required for participants to complete each task
+
+**Number of Filter Uses**: Average number of filters applied during the claim task (Task 1 only)
+
+**Misclicks / Navigation Errors:** Number of incorrect interactions before completing the task 
+
+**Suggestions:** Related to the tasks and not related to the tasks as well
+
+# Receiver Tasks Evaluated
+
+Participants were asked to complete three tasks designed to represent realistic receiver interactions with the platform.
+
+| Scenario | Description |
+|--------|--------|
+| Claim a Donation | Find and claim a donation using the map view and filters  |
+| Report a Donor  | Submit a report against a donor through the trust and safety workflow |
+| Leave Feedback | Submit feedback about a received donation |
+
+# Task 1 Claim a Donation
+
+## Test Scenario
+
+Evaluate whether receivers can effectively locate and claim an available donation using the map view and filter functionality within the FoodFlow platform. 
+
+
+## Test Cases
+
+1. Open the donation map view  
+2. Apply one or more filters to narrow down available donations   
+3. Select a donation listing from the map  
+4. Successfully claim the selected donation 
+
+
+
+## Success Criteria
+
+Completion rate at least 90 percent
+Completion time less than 2 minute
+Satisfaction score at least 8 out of 10
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 1 min 44 seconds |
+| Success rate | 90 percent |
+| Satisfaction score | 8.1 / 10 |
+
+## Analysis
+One participant was unable to complete the task independently due to difficulty identifying active donation pins on the map, requiring the researcher to redirect their attention.  
+### Observations and Participant Feedback   
+Most participants were able to locate and claim a donation within the target timeframe. The map view was generally appreciated, and participants found value in browsing donations geographically. However, several usability observations were identified during the sessions: 
+ 
+The food category and distance filters were the most frequently used and described as helpful by the majority of participants. 
+Two participants navigated to the search bar expecting to type food categories rather than using the filter panel. 
+
+Questions asked after the task included: How easy was it to find a donation? (1–5);    
+Were the filters useful?  
+Was the map intuitive?  
+What would you improve?  
+ 
+### UAT Summary 
+The donation claiming feature was completed successfully by most participants and met the target satisfaction score. The map-based interface was appreciated. 
+
+
+# Task 2 Report a Donor
+
+## Test Scenario
+
+Evaluate the usability and clarity of the donor reporting workflow and determine whether receivers can confidently flag a problematic donation or donor interaction through the platform. 
+
+
+## Test Cases
+
+
+Locate the report functionality from a donation listing   
+Type the reason of reporting the donor    
+Provide a description or additional context for the report   
+Submit the report successfully 
+
+
+## Success Criteria
+
+Completion rate at least 85 percent  
+Completion time less than 1 minutes  
+Satisfaction score at least 8 out of 10
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 48.7 seconds |
+| Success rate | 100 percent |
+| Satisfaction score | 7.9 / 10 |
+| Average Error Rate | 0.9 errors per user |
+
+## Analysis
+
+All participants were able to locate and submit a report without assistance. However, several users expressed uncertainty about what would happen after submission. 
+
+### Observations and Participant Feedback   
+While all participants successfully completed the reporting task, the satisfaction score was below the target, reflecting concerns about clarity and confidence in the process. Key observations included: 
+ 
+* Several participants had difficulty locating the report option, as it was embedded within the donation listing and not immediately visible on the screen. 
+* Participants expressed uncertainty about what would happen after submitting a report, as no follow-up or confirmation message was sent. 
+* Two participants accidentally tapped outside the report form, causing it to close and requiring them to restart the process. 
+* Some users felt that a free-text description field alone was insufficient and suggested adding predefined input options. 
+ 
+ 
+### UAT Summary   
+The reporting feature achieved a 100% completion rate and was completed well within the target time. However, the satisfaction score of 7.6/10 indicates that users would benefit from improved clarity around category selection, post-submission confirmation, and overall process transparency.  
+ 
+
+
+# Task 3 Leave Feedback   
+
+## Test Scenario
+
+Evaluate the usability of the feedback submission feature and determine whether receivers are able to share their experience easily and feel that their input is valued by the platform. 
+
+The goal of this task was to evaluate whether receiver can easily access feedback report and leave a meaningful review. 
+
+## Test Cases
+
+
+Locate the feedback feature within the platform   
+Complete the feedback form or rating input   
+Submit feedback successfully   
+Observe confirmation of feedback submission   
+
+
+
+## Success Criteria
+
+Completion time less than 1 minute     
+Satisfaction score at least 8 out of 10  
+Submission rate more than 90%  
+Completion rate more than 80%  
+
+## Test Results
+
+| Metric | Result |
+|------|------|
+| Average completion time | 31.5 seconds |
+| Submission rate | 100 percent |
+| Satisfaction score | 7.8 / 10 |
+| Completion rate | 80% |
+
+
+## Analysis
+
+All participants submitted feedback successfully. However, 2 participants skipped the optional text field and submitted using only the star rating, which reduced the overall completion rate. These participants indicated that the text input was optional, and they were unsure whether it was expected. 
+ 
+### Observations and Participant Feedback 
+The feedback feature was generally easy to use and participants completed it quickly. However, several observations indicated that clarity and engagement with the feature could be improved: 
+ 
+Most participants found the feedback form straightforward and appreciated the short length of the interaction. 
+Some users were unsure whether their feedback would be read or acted upon, which reduced their motivation to leave detailed comments. 
+Two participants initially looked for the feedback option within the Settings section rather than within the donation listing itself. 
+Participants suggested adding a brief prompt or example of text to the text field to encourage more complete responses. 
+ 
+Questions asked after the task included:  
+Was leaving feedback easy?  
+Did you feel your opinion mattered?  
+Would you give feedback again?   
+ 
+### UAT Summary 
+The feedback feature performed well in terms of speed and submission rate, but the satisfaction score of 7.8/10 and partial completion rate suggest that users need more encouragement and clarity. Adding a prompt to the text field and clarifying the scope of feedback would increase the quality of submissions and make users feel more valued by the platform. 
+ 
+
+The complete UAT report is available at the following link:
+[Report](https://docs.google.com/document/d/12u1f2-ZSg7Oj3lDimVruljNrzzo46JoVZ-mrc2h2sdI/edit?tab=t.0)
+
 
 # Integration of Feedback and Iterative Improvements
 
