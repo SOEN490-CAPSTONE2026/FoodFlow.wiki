@@ -116,6 +116,15 @@ Our project uses **GitHub Actions** to automate building, testing, and monitorin
 
 The workflow is defined in `.github/workflows/ci-cd.yml` and runs automatically when code is pushed or a pull request is opened.
 
+### CI Success Rate Clarification
+
+The CI pipeline enforces a strict **minimum code coverage requirement of 80%** for both frontend and backend tests.
+
+As part of our quality policy, **pull requests cannot be merged if coverage drops below this threshold**. When this happens, the CI pipeline intentionally fails in order to prevent lower-quality code from being integrated into the main branch.
+
+Because of this rule, some pipeline runs appear as failed in the CI history. These failures are **expected and intentional**, as they indicate that the coverage threshold was not met rather than a technical problem with the pipeline itself.
+
+This policy ensures that the project maintains strong automated testing practices and prevents coverage regressions over time.
 ***
 
 ### 1. Setup Job
