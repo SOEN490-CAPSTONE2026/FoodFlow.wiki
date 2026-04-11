@@ -12,9 +12,6 @@ Administrator tasks
 
 This structure allowed the platform to be evaluated from multiple perspectives while ensuring that each role’s main responsibilities were properly tested.
 
-
-
-
 # Donor - UAT
 
 ## Methodology
@@ -426,7 +423,19 @@ Future work will focus on collecting feedback from users after they have used th
 
 The complete UAT report is available at the following link:
 [Report](https://docs.google.com/document/d/1ZUv8_PCYUv29GhUl73NWGMItBNEpmatggLVWX565QQ8/edit?usp=sharing)
+---
 
+## Stakeholder Feedback
+
+For Release 3, FoodFlow’s primary stakeholder, **Yovann Pigenet**, was invited to review the platform and provide feedback on the newly implemented features and improvements. His evaluation focused on whether the system’s functionality aligns with real operational needs.
+
+During this review, several major additions were explored, including the redesigned dashboards for donors, receivers, and administrators, the implementation of payment infrastructure supporting the platform’s donation feature, and the AI-assisted donation post creation system. Other improvements reviewed included the expansion of the photo management and verification workflow, the nearby donations map with automatic distance filtering, and the calendar integration designed to simplify pickup coordination between donors and receivers.
+
+Yovann Pigenet confirmed that these improvements strengthen the platform’s usability, reliability, and readiness for broader adoption. He also suggested that the donation feature should clearly explain how contributions support the platform’s operation. He validated the direction of the Release 3 development and confirmed that the platform continues to progress toward a practical and scalable solution for coordinating surplus food redistribution.
+
+Stakeholder observations and recommendations are documented in the [Stakeholder Feedback Report](https://docs.google.com/document/d/1FY1C8Dfnohwtx1aVXEcqJameMZyEO8Lud-w1LUyug3g/edit?usp=sharing)
+
+---
 # Release 2 UAT
 
 ## Testing Plan and Metrics
