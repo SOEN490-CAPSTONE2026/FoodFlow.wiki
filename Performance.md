@@ -29,7 +29,12 @@ FoodFlow addresses performance through comprehensive optimizations across the en
          "JOIN FETCH sp.donor " +
          "WHERE c.receiver.id = :receiverId")
   ```
-
+- **Geo-Proximity Queries**: Native SQL Haversine formula for efficient distance-based post filtering without loading all records:
+  ```
+  -- SurplusPostRepository: findByLocationWithinDistance
+  -- Uses PostgreSQL native math to compute great-circle distance
+  -- Avoids full table scan by combining with status filters
+  ```
 - __Spring Data JPA__: Repository methods generate optimized parameterized queries
 - __No Raw SQL__: All queries use JPA's prepared statement mechanism
 
@@ -47,7 +52,12 @@ FoodFlow addresses performance through comprehensive optimizations across the en
 
 Configured in `WebSocketConfig`:
 
-| Feature | Implementation | Benefit | |---------|---------------|---------| | __Protocol__ | STOMP over WebSocket | Standardized messaging protocol | | __Broker__ | In-memory simple broker | Low latency for `/topic` and `/queue` destinations | | __Fallback__ | SockJS enabled | Browser compatibility when WebSocket unavailable | | __Authentication__ | JWT Handshake Interceptor | Secure connection establishment |
+| Feature | Implementation | Benefit |
+|---------|---------------|---------| 
+| __Protocol__ | STOMP over WebSocket | Standardized messaging protocol | 
+| __Broker__ | In-memory simple broker | Low latency for `/topic` and `/queue` destinations | 
+| __Fallback__ | SockJS enabled | Browser compatibility when WebSocket unavailable | 
+| __Authentication__ | JWT Handshake Interceptor | Secure connection establishment |
 
 #### Messaging Destinations
 
@@ -108,15 +118,50 @@ public Object measureTransactionDuration(ProceedingJoinPoint joinPoint)
 
 __API Metrics__ (via `MetricsConfig`):
 
-| Metric | Type | Description | |--------|------|-------------| | `api.response.time` | Timer | API endpoint response time | | `api.requests.total` | Counter | Total API requests |
+| Metric | Type | Description |
+|--------|------|-------------| 
+| `api.response.time` | Timer | API endpoint response time | 
+| `api.requests.total` | Counter | Total API requests |
+
+__API Metrics__ (via `ApiMetricsInterceptor`):
+
+| Metric | Type | Description | 
+|--------|------|-------------| 
+| `http.server.requests.duration` | Timer | Per-endpoint latency | 
+| `http.server.requests.count` | Counter | Request count tagged by method, URI, status | 
+| `http.server.requests.health` | Counter | Success/Failure ratio per endpoint | 
+| `foodflow.http.error.rate` | Gauge | Live ratio of responses to total requests
 
 __Business Metrics__:
 
-| Metric | Description | |--------|-------------| | `surplus.posts.created` | Posts created counter | | `surplus.posts.claimed` | Posts claimed counter | | `surplus.posts.completed` | Posts completed counter | | `claims.created` | Claims created counter | | `claims.cancelled` | Claims cancelled counter | | `claims.completed` | Claims completed counter | | `messages.sent` | Messages sent counter |
+| Metric | Description | 
+|--------|-------------| 
+| `surplus.posts.created` | Posts created counter | 
+| `surplus.posts.claimed` | Posts claimed counter | 
+| `surplus.posts.completed` | Posts completed counter | 
+| `claims.created` | Claims created counter | 
+| `claims.cancelled` | Claims cancelled counter | 
+| `claims.completed` | Claims completed counter | 
+| `messages.sent` | Messages sent counter | 
+| `messages.received` | Messages received counter |
+
+__Security Metrics__:
+
+| Metric | Description | 
+|--------|-------------| 
+| `auth.failures` | Failed authentication attempts | 
+| `auth.successes` | Successful authentication events | 
+| `security.events` | General security event counter |
 
 __Database Metrics__:
 
-| Metric | Type | Description | |--------|------|-------------| | `database.query.duration` | Timer | SQL query execution time | | `database.transaction.duration` | Timer | Transaction duration |
+| Metric | Type | Description | 
+|--------|------|-------------| 
+| `database.query.duration` | Timer | SQL query execution time | 
+| `database.transaction.duration` | Timer | Transaction duration | 
+| `database.query.execution.time` | Timer (histogram) | Per-query timing tagged by query type |
+
+**Percentile Distribution**: P95 and P99 latency histograms are enabled via `management.metrics.distribution.percentiles=0.95,0.99` for both HTTP and database metrics.
 
 #### Hibernate Query Inspection
 
@@ -125,6 +170,7 @@ __Database Metrics__:
 - Statement-level SQL timing
 - Slow query detection capability
 - Query count monitoring
+- Precise per-query timing with query-type tagging
 
 #### Request Tracking
 
@@ -133,6 +179,8 @@ __Database Metrics__:
 - Request duration logging (ms)
 - Correlation ID for distributed tracing
 - IP address and endpoint logging
+- SLF4J MDC population: `correlationId`, `ipAddress`, `requestPath`, `requestMethod`, `userId`
+- Handles `X-Forwarded-For` / `X-Real-IP` headers for proxy-aware IP resolution
 
 ---
 
@@ -140,11 +188,22 @@ __Database Metrics__:
 
 #### Scheduled Services
 
-`SurplusPostSchedulerService`:
+`SurplusPostSchedulerService` runs five background tasks:
+| Task | Interval | Description | 
+|------|----------|-------------|
+| `updatePostsToReadyForPickup` | Every 5 seconds | Transitions CLAIMED posts to READY_FOR_PICKUP when pickup window opens; generates OTP and notifies receiver |
+| `updatePostsToNotCompleted` | Every 60 seconds | Marks missed pickups as NOT_COMPLETED after window closes; updates claim status accordingly |
+| `markExpiredPosts` | Every 60 seconds | Marks posts as EXPIRED past their effective expiry time |
+| `sendExpiringSoonNotifications` | Every 30 minutes | Sends threshold-based alerts at 48h and 24h before expiry; deduped via `ExpiryNotificationLog` |
+| `sendPickupReminders` | Every 5 minutes | Sends a one-time SMS reminder 55–65 minutes before pickup; tracked in-memory with `ConcurrentHashMap` to prevent duplicates |
 
-- Automatic expiration of outdated posts
 - Background cleanup without blocking user requests
-- Configurable scheduling intervals
+- Configurable scheduling intervals and tolerances:
+  - `pickup.tolerance.early-minutes=15`
+  - `pickup.tolerance.late-minutes=15`
+  - `foodflow.expiry.enable-auto-flagging=true`
+  - `foodflow.expiry.notification.threshold-hours=48,24`
+- Uses injected `Clock` for testability
 
 ---
 
@@ -152,7 +211,29 @@ __Database Metrics__:
 
 #### Prometheus & Grafana
 
-| Component | Configuration | |-----------|---------------| | __Prometheus__ | `monitoring/prometheus.yml` | | __Alerts__ | `monitoring/alerts.yml` | | __Grafana__ | Pre-configured dashboards in `monitoring/grafana/` |
+| Component | Configuration | 
+|-----------|---------------| 
+| __Prometheus__ | `monitoring/prometheus.yml` | 
+| __Alerts__ | `monitoring/alerts.yml` | 
+| __Grafana__ | Pre-configured dashboards in `monitoring/grafana/` |
+
+#### Alert Rules
+`alerts.yml` defines 13 alert rules covering system and business health:
+| Alert | Condition |
+|-------|-----------|
+| `HighErrorRate` | > 5% of requests return 4xx/5xx |
+| `SlowResponseTime` | P95 latency > 2 seconds |
+| `LowDonationCompletionRate` | < 60% of posts reach COMPLETED |
+| `DatabaseConnectionPoolExhaustion` | HikariCP pool > 90% utilised |
+| `DiskSpaceLow` | < 10% free disk space |
+| `HighMemoryUsage` | JVM heap > 85% |
+| `HighAuthFailureRate` | > 10% of login attempts fail |
+| `HighDisputeCreationRate` | > 0.5 disputes/sec sustained for 10 min |
+| `EmailDeliveryFailureRate` | > 10% of emails fail to deliver |
+| `NotificationFailureRate` | > 15% of notifications fail |
+| `LowRecommendationQuality` | < 30% of recommendations score high |
+| `HighClaimCancellationRate` | > 30% of claims are cancelled |
+| `WebSocketConnectionIssues` | > 1 disconnection/sec |
 
 #### Spring Actuator Endpoints
 
@@ -170,11 +251,36 @@ __Database Metrics__:
 - __JWT Tokens__: No server-side session storage required
 - __Horizontal Scalability__: Any instance can handle any request
 
+### 9. Rate Limiting
+
+#### Request Throttling
+
+`RateLimitConfig` enforces configurable rate limits to protect backend resources
+| Scope | Default Limit | Description |
+|-------|---------------|-------------|
+| Per-user | 10 requests/minute | Authenticated user request cap |
+| Per-IP | 30 requests/minute | Anonymous/IP-level cap |
+| OpenAI integration | 100 requests/minute | Upstream API call cap |
+| Burst capacity | 5 requests | Allows short bursts above the rolling limit |
+
+- Toggleable globally via `app.ratelimit.enabled`
+- Configurable without code changes via `application.properties`
 ---
 
 ## Performance Implementation Files
 
-| Component | File Location | |-----------|---------------| | WebSocket Config | `config/WebSocketConfig.java` | | Metrics Config | `config/MetricsConfig.java` | | Hibernate Metrics | `config/HibernateMetricsConfig.java` | | Transaction Timing | `config/TransactionTimingAspect.java` | | Request Correlation | `filter/RequestCorrelationFilter.java` | | Post Scheduler | `service/SurplusPostSchedulerService.java` | | DB Migrations | `resources/db/migrations/*.sql` |
+| Component | File Location | 
+|-----------|---------------| 
+| WebSocket Config | `config/WebSocketConfig.java` | 
+| Metrics Config | `config/MetricsConfig.java` | 
+| Hibernate Metrics | `config/HibernateMetricsConfig.java` | 
+| Query Timing Inspector | `config/QueryTimingInspector.java` | 
+| Transaction Timing | `config/TransactionTimingAspect.java` | 
+| Rate Limit Config | `config/RateLimitConfig.java` | 
+| API Metrics Interceptor | `config/ApiMetricsInterceptor.java` | 
+| Request Correlation | `filter/RequestCorrelationFilter.java` | 
+| Post Scheduler | `service/SurplusPostSchedulerService.java` | 
+| DB Migrations | `resources/db/migrations/*.sql` |
 
 ---
 
