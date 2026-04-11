@@ -40,7 +40,7 @@ Reference: https://github.com/airbnb/javascript
 
 Test Files:
 
-- Test files located in `__tests__/` directories alongside components
+- Test files located in `tests` directory
 - Test file naming: `ComponentName.test.js` (e.g., `SurplusFormModal.test.js`)
 - Mock files in `__mocks__/` directories
 
