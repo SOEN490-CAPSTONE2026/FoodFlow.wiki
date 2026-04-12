@@ -423,8 +423,10 @@ Future work will focus on collecting feedback from users after they have used th
 
 The complete UAT report is available at the following link:
 [Report](https://docs.google.com/document/d/1ZUv8_PCYUv29GhUl73NWGMItBNEpmatggLVWX565QQ8/edit?usp=sharing)
+
 ---
 # Administrator - UAT
+
 ## Methodology
 
 Testing with the administrators assessed how the users who have managerial and moderational functions use the FoodFlow platform during their work.
@@ -434,6 +436,7 @@ The user testing was carried out remotely through **Maze** that is an unmoderate
 The participants received detailed instructions and had to perform tasks without any additional help from the side of the researchers. All information about duration and navigation within the platform was recorded automatically by the Maze system.
 
 Despite some restrictions in obtaining more comprehensive data during the test sessions, the large number of responses provides a strong basis for further analysis.
+
 ---
 
 ## Metrics Collected
@@ -494,6 +497,7 @@ The navigation map shows a simple two-page process, indicating that the task is 
 Nevertheless, tests proved that the action button placed inside the verification queue was not at all identifiable as an interactive element right from the start. Instead, the button has been represented with a mail icon without using any action control, which made some participants fail to recognize it right away as the button needed to trigger the verification process. Such poor visual cue, which makes it difficult for users to understand what the icon represents, can be easily identified as the reason for slower completion time for some users.
 
 These problems were discovered and corrected in Release 3. The action control verification was modified to enhance its readability and clarify its function to system administrators, thus making it less likely that confusion will arise while handling user accounts awaiting approval.
+
 ---
 
 ## Task 2 – Manage Donations
