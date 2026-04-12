@@ -424,6 +424,126 @@ Future work will focus on collecting feedback from users after they have used th
 The complete UAT report is available at the following link:
 [Report](https://docs.google.com/document/d/1ZUv8_PCYUv29GhUl73NWGMItBNEpmatggLVWX565QQ8/edit?usp=sharing)
 ---
+# Administrator - UAT
+## Methodology
+
+Testing with the administrators assessed how the users who have managerial and moderational functions use the FoodFlow platform during their work.
+
+The user testing was carried out remotely through **Maze** that is an unmoderated usability testing tool. The participants were invited to carry out the tasks designed in advance on the working FoodFlow platform. It helped to obtain more extensive data about the users’ behavior and interaction with the FoodFlow platform without the involvement of researchers who facilitated the process.
+
+The participants received detailed instructions and had to perform tasks without any additional help from the side of the researchers. All information about duration and navigation within the platform was recorded automatically by the Maze system.
+
+Despite some restrictions in obtaining more comprehensive data during the test sessions, the large number of responses provides a strong basis for further analysis.
+---
+
+## Metrics Collected
+
+These parameters have been captured while conducting the tests.
+
+- **Success rate:** The number of participants who succeeded at completing their tasks.
+- **Time taken:** The time consumed to complete each task by the participants.
+- **Navigation route:** The screens accessed before accomplishing the task.
+---
+
+## Administrator Tasks Evaluated
+
+Participants were asked to complete two tasks designed to represent realistic administrator interactions with the platform.
+
+| Scenario | Description |
+|---|---|
+| Review and Approve Pending Users | Locate the verification queue and verify a user's email as an administrator |
+| Manage Donations | Navigate to the Donations tab and override the status of a donation |
+
+---
+
+## Task 1 – Review and Approve Pending Users
+
+### Test Scenario
+
+Participants logged in as administrators and navigated to the verification queue to review and verify a pending user's email address.
+
+The goal of this task was to evaluate whether administrators can efficiently locate the user management tools and complete a verification action without unnecessary friction.
+
+### Test Cases
+
+1. Log in using administrator credentials
+2. Navigate to the verification queue tab
+3. Filter by "Email not verified"
+4. Locate the actions button for the target user
+5. Successfully trigger the email verification action
+
+### Success Criteria
+
+- Completion rate at least 85 percent
+- Completion time less than 90 seconds
+
+### Test Results
+
+| Metric | Result |
+|---|---|
+| Number of responses | 10 |
+| Average completion time | 64.6 seconds |
+| Common paths | 1 shared path (all 10 participants) |
+
+### Analysis
+
+As can be seen from the results, all 10 test subjects took the same navigation pathway, thus proving that the pathway to the verification queue is obvious and clear. While an average time of 64.6 seconds falls within the acceptable limit, there appears to be some variation in times required by certain individuals to complete the task. The quickest individuals needed only about 20-30 seconds, whereas a slower participant needed almost four minutes.
+
+The navigation map shows a simple two-page process, indicating that the task is rather shallow and well-defined. The similarity of the common route for all users is a good sign regarding navigability at the page level.
+
+Nevertheless, tests proved that the action button placed inside the verification queue was not at all identifiable as an interactive element right from the start. Instead, the button has been represented with a mail icon without using any action control, which made some participants fail to recognize it right away as the button needed to trigger the verification process. Such poor visual cue, which makes it difficult for users to understand what the icon represents, can be easily identified as the reason for slower completion time for some users.
+
+These problems were discovered and corrected in Release 3. The action control verification was modified to enhance its readability and clarify its function to system administrators, thus making it less likely that confusion will arise while handling user accounts awaiting approval.
+---
+
+## Task 2 – Manage Donations
+
+### Test Scenario
+
+Participants logged in as administrators, navigated to the Donations tab, accessed the actions menu for a specific donation, and changed its status using the Override Status page.
+
+The goal of this task was to evaluate whether administrators can efficiently locate and use donation management controls, including status overrides, without ambiguity.
+
+### Test Cases
+
+1. Log in using administrator credentials
+2. Navigate to the Donations tab
+3. Locate and press the actions button for a donation
+4. Navigate to the Override Status page
+5. Successfully change the status of the donation
+
+### Success Criteria
+
+- Completion rate at least 85 percent
+- Completion time less than 90 seconds
+
+### Test Results
+
+| Metric | Result |
+|---|---|
+| Number of responses | 9 |
+| Average completion time | 40.1 seconds |
+| Common paths | 1 shared path (all 9 participants) |
+
+### Analysis
+
+Regarding the Manage Donations task, the average time required to complete it was 40.1 seconds, with all nine participants taking the same route. Such results reveal the high level of ease of finding the Donations tab as well as understanding the general flow of the task.
+
+Nevertheless, two specific pain points were discovered through the test process, which helped in understanding why some participants took longer to complete their tasks.
+
+One of those was the actions button available inside the Donations tab. Even though the button existed, its appearance made it difficult to identify whether it was an active button or just another label. With the help of the icon, which resembled the image of an eye, some participants could not identify its functionality.
+
+The second source of friction was the page for Override Status. It entailed clicking past two modals before arriving at the point where they could override their status. It did not make immediate sense to them since those that were unfamiliar with what needed to be done spent extra time figuring out how to access the page. This is probably the reason for the outlier value of 116.84 seconds.
+
+These problems were noticed in Release 3, when they were solved. The button for performing actions was redesigned, improving its visual affordance and making it more evident that it is an interactive object. In addition, the user’s navigation route to the Override Status page was optimized, eliminating extra clicks on the way there.
+
+---
+
+## Summary
+
+Both administrative task completions were fully achieved by all participants in an appropriate timeframe. The fact that all the participants took the same path while completing two different tasks clearly indicates that the core navigation for the admin user flows is well-designed.
+
+Nevertheless, outlier times of completing both tasks prove that there are specific interaction areas which may cause frustration among not-so-familiar users. These areas are the mail icon used in the Verification Queue task and a multistep modals process required before going to the Override Status page. Making these interactions more prominent visually and easier to navigate to will eliminate the variability of task completion times.
 
 ## Stakeholder Feedback
 
