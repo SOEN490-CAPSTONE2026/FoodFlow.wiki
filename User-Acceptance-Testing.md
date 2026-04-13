@@ -407,8 +407,6 @@ Would you give feedback again?
 The feedback feature performed well in terms of speed and submission rate, but the satisfaction score of 7.8/10 and partial completion rate suggest that users need more encouragement and clarity. Adding a prompt to the text field and clarifying the scope of feedback would increase the quality of submissions and make users feel more valued by the platform. 
  
 
-The complete UAT report is available at the following link:
-[Report](https://docs.google.com/document/d/12u1f2-ZSg7Oj3lDimVruljNrzzo46JoVZ-mrc2h2sdI/edit?tab=t.0)
 
 
 # Integration of Feedback and Iterative Improvements
@@ -421,8 +419,11 @@ Some suggestions were not directly related to the specific tasks but instead con
 
 Future work will focus on collecting feedback from users after they have used the platform over a longer period of time. Observing how users interact with the system in real situations over time will provide deeper insights into workflow efficiency and potential improvements that may not appear during short testing sessions.
 
-The complete UAT report is available at the following link:
+The complete donor UAT report is available at the following link:
 [Report](https://docs.google.com/document/d/1ZUv8_PCYUv29GhUl73NWGMItBNEpmatggLVWX565QQ8/edit?usp=sharing)
+
+The complete receiver UAT report is available at the following link:
+[Report](https://docs.google.com/document/d/12u1f2-ZSg7Oj3lDimVruljNrzzo46JoVZ-mrc2h2sdI/edit?tab=t.0)
 
 ---
 # Administrator - UAT
