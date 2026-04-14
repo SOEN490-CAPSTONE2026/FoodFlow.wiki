@@ -883,9 +883,9 @@
 * Hawa-Afnane Said – 40263400
 * Alexandro Coccimiglio – 40246616
 * Patrick Fuoco - 40228908 
+* Anthony Anania – 40211167
 
 **Absent:** 
-* Anthony Anania – 40211167
 
 
 **Note taker:**
