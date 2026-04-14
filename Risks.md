@@ -122,3 +122,86 @@ if (user.getAccountStatus() == AccountStatus.DEACTIVATED) {
 ```
 
 The final risk was that our verification system might exclude companies that may be newer or have more informal systems, but be real companies that need help in terms of donations. This is dealt with the same way as the last issue (more precisely, in issue #218, US 10.1 - View and Manage All Users), which is that admins have the final say in terms of what accounts are allowed to operate or not; contact information is entered for each organization, so the admin can manually verify if companies that may seem strange or are unknown are genuine organizations trying to get support.
+
+## Release 3
+
+The biggest risk in Release 3 was payment fraud and possible unauthorized financial transactions occurring, introduced by the new monetary donation system. This is the only system in the software that deals with real money, and so is the riskiest one to date. Many layers of security have been implemented to reduce risks relating to this system.
+
+The Stripe webhook handler has signature verification and idempotency checks, which prevent fraudulent payment status updates (for example, with duplicate requests and such). In StripeWebhookController.java:
+
+```
+@PostMapping("/stripe")
+public ResponseEntity<String> handleStripeWebhook(
+        @RequestBody String payload,
+        @RequestHeader("Stripe-Signature") String sigHeader) {
+    try {
+        // Verify webhook signature
+        Event event = Webhook.constructEvent(payload, sigHeader, webhookSecret);
+        
+        // Check for duplicate events (idempotency)
+        if (webhookEventRepository.existsByStripeEventId(event.getId())) {
+            log.info("Duplicate webhook event ignored: {}", event.getId());
+            return ResponseEntity.ok("Duplicate event");
+        }
+```
+
+With this code, there can't be any spoofing of payment success webhooks nor using of old webhooks. Webhooks are verified cryptographically, duplicate events rejected. This functionality was added in Issue #435, US 23.1 - Payment Processing Infrastructure.
+
+Refund abuse is prevented by ensuring different qualities of the refund request before it goes through to ensure it's valid. Only pending refunds can be processed, refund amounts cannot exceed the original payment that was made, and manual admin approval is required for all refunds. In RefundService.java:
+
+```
+@Transactional
+public RefundResponse approveRefund(Long refundId, User adminUser, String adminNotes) {
+    Refund refund = refundRepository.findById(refundId)
+        .orElseThrow(() -> new RuntimeException("Refund not found"));
+
+    if (refund.getStatus() != RefundStatus.PENDING) {
+        throw new RuntimeException("Only pending refund requests can be approved");
+    }
+
+    Payment payment = refund.getPayment();
+    if (refund.getAmount().compareTo(getRemainingRefundableAmount(payment, refundId, false)) > 0) {
+        throw new RuntimeException("Refund amount cannot exceed payment amount");
+    }
+```
+
+This functionality was added in Issue #435, US 23.1 - Payment Processing Infrastructure and slightly modified in Issue #192 - UI Enhancement - Frontend Team.
+
+Finally, for payments, authorization and access control is present. The following line is present and appears multiple times in both PaymentService.java and RefundService.java, checking if the person sending the request is the true owner, and rejecting the request if not:
+
+```
+if (!payment.getOrganization().getId().equals(user.getOrganization().getId())) {
+    throw new RuntimeException("Unauthorized access to payment");
+}
+```
+
+We also started using many external APIs this release, which make it so that service outages could disrupt the software's flows. We have implemented graceful degradation to minimize their impact, such as there being asynchronous calendar syncing with calendar sync failures not blocking donation claims:
+
+```
+@Async
+public void syncUserPendingEventsAsync(User user) {
+    logger.info("🔄 [ASYNC] Starting calendar sync for user {}...", user.getId());
+    try {
+        syncUserPendingEvents(user);
+        logger.info("✅ [ASYNC] Calendar sync completed for user {}", user.getId());
+    } catch (Exception e) {
+        logger.error("❌ [ASYNC] Error syncing calendar for user {}", user.getId(), e);
+    }
+}
+```
+Async runs calendar operations in background threads. If the API is down, the claim will succeed but the calendar won't create an event for it, with no other drawbacks. This functionality was added in Issue #364, US 15.4 - Calendar Integration for Donor and Receiver
+
+Finally, to prevent race conditions between async operations and database commits, we have TransactionSynchronization used in ClaimService.java: 
+
+```
+if (TransactionSynchronizationManager.isSynchronizationActive()) {
+    TransactionSynchronizationManager.registerSynchronization(new TransactionSynchronization() {
+        @Override
+        public void afterCommit() {
+            logger.info("🚀 Triggering async calendar sync for user {} (after commit)", user.getId());
+            calendarSyncService.syncUserPendingEventsAsync(user);
+        }
+    });
+}
+```
+Using this, the calendar only syncs after a claim transaction is committed, which makes it impossible to have a bug where async threads query uncommitted data. 
