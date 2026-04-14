@@ -189,7 +189,7 @@ public void syncUserPendingEventsAsync(User user) {
     }
 }
 ```
-Async runs calendar operations in background threads. If the API is down, the claim will succeed but the calendar won't create an event for it, with no other drawbacks. This functionality was added in Issue #364, US 15.4 - Calendar Integration for Donor and Receiver
+Async runs calendar operations in background threads. If the API is down, the claim will succeed but the calendar won't create an event for it, with no other drawbacks. This functionality was added in Issue #364, US 15.4 - Calendar Integration for Donor and Receiver.
 
 Finally, to prevent race conditions between async operations and database commits, we have TransactionSynchronization used in ClaimService.java: 
 
@@ -204,4 +204,13 @@ if (TransactionSynchronizationManager.isSynchronizationActive()) {
     });
 }
 ```
-Using this, the calendar only syncs after a claim transaction is committed, which makes it impossible to have a bug where async threads query uncommitted data. 
+Using this, the calendar only syncs after a claim transaction is committed, which makes it impossible to have a bug where async threads query uncommitted data. This feature was also added in Issue #364, US 15.4 - Calendar Integration for Donor and Receiver.
+
+Finally, in EmailService.java, email failures for non-critical notifications are caught without throwing exceptions, with donation flows continuing even if the Brevo email service is unavailable: 
+
+```
+} catch (ApiException ex) {
+            log.error("Error sending new message notification to: {}", toEmail, ex);
+        }
+```
+This was added for Issue #223, US 15.2 - Optional Email/SMS Notifications.
